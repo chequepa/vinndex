@@ -1,5 +1,345 @@
 {
  "_doc": "Introducciones para /varietal/[slug] y /region/[slug]. Las genera scripts/facet-notes.mjs (Claude + búsqueda web, con fuentes verificadas). Clave: \"varietal:<slug>\" o \"region:<slug>\". Se pueden corregir a mano (no se pisan).",
- "notes": {},
- "misses": {}
+ "notes": {
+  "region:mendoza": {
+   "name": "Mendoza",
+   "texto": "Mendoza, en el centro-oeste de Argentina, es el principal polo de la industria vitivinícola del país, y en su capital provincial se concentra la mayoría de las bodegas grandes. Tiene clima continental, con condiciones semiáridas de desierto. En 2008 sumaba más de 144.000 hectáreas de viñedos y aportaba casi dos tercios de la producción nacional de vino. La llegada del ferrocarril Buenos Aires-Mendoza en 1885 impulsó la expansión de sus viñedos. El Malbec es la cepa más importante, seguida en superficie por Tempranillo, Cabernet Sauvignon y Chardonnay, y sus zonas de altura, como Luján de Cuyo y el Valle de Uco, son referentes del Malbec.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Mendoza_wine"
+   ],
+   "at": "2026-12-04T15:44:58.266Z"
+  },
+  "varietal:malbec": {
+   "name": "Malbec",
+   "texto": "El Malbec es una uva tinta originaria de Cahors, en el sudoeste de Francia. Llegó a la Argentina en 1853, cuando la introdujo el agrónomo francés Michel Aimé Pouget. Según el INV, al cierre de 2025 tenía 46.890 hectáreas, el 23,9% de la superficie de vid del país, y era la variedad más cultivada. Está presente en 18 de las 20 provincias vitivinícolas: Mendoza concentra el 84,8%, seguida por San Juan y Salta, y el Valle de Uco y Luján de Cuyo reúnen la mayor parte de la superficie. Entre 1962 y 1995 se arrancó el 83% de sus viñedos, reemplazados por variedades más productivas para vinos genéricos. Después se recuperó como varietal emblema del país, con estilos que cambian según la zona donde se cultiva.",
+   "fuentes": [
+    "https://www.lacapitalmdp.com/malbec-argentina-informe-inv-2026-superficie-produccion-exportaciones/",
+    "https://www.argentina.gob.ar/noticias/malbec-nuestro-emblema-varietal-dentro-y-fuera-de-argentina-1",
+    "https://www.superprof.com.ar/blog/origen-vino-malbec/",
+    "https://www.eldia.com/nota/2023-7-16-3-58-45-vino-malbec-argentino-la-cepa-reina-que-caracteriza-al-pais-y-cautiva-a-la-plata-toda-la-semana"
+   ],
+   "at": "2026-12-04T15:45:31.650Z"
+  },
+  "varietal:cabernet-sauvignon": {
+   "name": "Cabernet Sauvignon",
+   "texto": "El Cabernet Sauvignon es una uva tinta originaria de Burdeos, Francia, donde es la base de los vinos de esa región. En la Argentina se cultiva en 17 provincias vitivinícolas. Según el INV, sumaba 13.006 hectáreas en 2024, lo que la ubica cuarta en superficie, detrás de Malbec, Cereza y Bonarda. Mendoza reúne el 76,8% de esa superficie y San Juan el 8,8%; dentro de Mendoza, Luján de Cuyo y Maipú tienen la mayor superficie, seguidos por departamentos del Valle de Uco. La prensa especializada describe al Cabernet argentino como un punto intermedio entre la potencia de los californianos y el estilo más contenido de Burdeos.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-de-variedad-cabernet-sauvignon-0",
+    "https://www.losandes.com.ar/opinion/al-cabernet-argentino-salud",
+    "https://www.mdzol.com/mdz-divinos/2020/8/31/lo-dice-el-inv-asi-esta-el-cabernet-sauvignon-en-la-argentina-de-hoy-102047.html",
+    "https://vinepair.com/good-wine-reviews/best-cabernet-sauvignon-from-argentina/"
+   ],
+   "at": "2026-12-04T15:45:59.720Z"
+  },
+  "varietal:chardonnay": {
+   "name": "Chardonnay",
+   "texto": "El Chardonnay es una uva blanca originaria de Borgoña. Es la principal variedad blanca de Francia, donde se cultiva sobre todo en Borgoña, Chablis y Champagne. Según el Observatorio Vitivinícola Nacional, en 2025 había 5616 hectáreas de Chardonnay en la Argentina, sobre todo en Mendoza (4606 ha) y San Juan (586 ha). También se elabora en la Patagonia, el NOA y Buenos Aires. El estilo más difundido en el país tiene perfil tropical y paladar amplio, y muchos de estos vinos pasan por roble. En cambio, las zonas frescas del Valle de Uco y de la Patagonia dan vinos de mayor acidez, con notas cítricas y minerales.",
+   "fuentes": [
+    "https://www.infobae.com/tendencias/2026/05/21/dia-del-chardonnay-20-vinos-argentinos-para-brindar-en-su-honor/",
+    "https://lostvalley.com.ar/en/argentine-chardonnay-and-its-own-style/",
+    "https://mendozatoday.com.ar/2025/05/22/dia-internacional-del-chardonnay-un-vino-blanco-noble-y-amigo-de-la-buena-mesa/",
+    "https://vinomanos.com/2018/01/chardonnay-argentino-vino-blanco/"
+   ],
+   "at": "2026-12-04T15:46:35.755Z"
+  },
+  "region:valle-de-uco": {
+   "name": "Valle de Uco",
+   "texto": "El Valle de Uco se ubica a unos 100 km al suroeste de la ciudad de Mendoza, al pie de los Andes, y abarca los departamentos de Tupungato, Tunuyán y San Carlos. Es la zona vitivinícola mendocina más cercana a la montaña: un desierto en altura con viñedos que van de unos 900 a 1.700 metros sobre el nivel del mar. Recibe agua del deshielo andino y sus suelos son aluviales, con presencia de calcáreo en sectores como Gualtallary. El Malbec es la cepa emblema, junto con Cabernet Franc y Chardonnay; entre sus zonas reconocidas figuran Gualtallary, Los Chacayes, Vista Flores y Paraje Altamira.",
+   "fuentes": [
+    "https://zuccardiwines.com/wp-content/uploads/2024/05/Zuccardi-Guia-Terroir-Valle-de-Uco-ESP.pdf",
+    "https://www.wineenthusiast.com/culture/wine/uco-valley-wine/",
+    "https://www.cyberwine.com.ar/guia-del-vino/valle-de-uco:-la-region-que-define-el-vino-argentino-de-altura"
+   ],
+   "at": "2026-12-04T15:46:54.454Z"
+  },
+  "varietal:cabernet-franc": {
+   "name": "Cabernet Franc",
+   "texto": "El Cabernet Franc es una variedad tinta que varias bodegas argentinas usaron durante años en vinos de corte y que hoy también se elabora como varietal. Según datos del INV, su superficie cultivada pasó de 929 hectáreas en 2016 a más de 2.100 en 2025, con Mendoza como principal zona productora. Dentro de esa provincia, muchos de sus vinos provienen del Valle de Uco, con zonas como Gualtallary, Tupungato y Paraje Altamira. Allí se lo asocia con tintos frescos, de fruta roja y notas herbales, y también se lo combina con Malbec en cortes.",
+   "fuentes": [
+    "https://www.forbesargentina.com/lifestyle/por-nos-gusta-tanto-cabernet-franc-cinco-vinos-argentinos-redescubrir-su-encanto-n103940",
+    "http://www.eldestapeweb.com/atr/dia-internacional-cabernet-franc-excusa-perfecta-brindar-cosecha-nocturna-20261128184054",
+    "https://www.decanter.com/wine/grape-varieties/cabernet-franc/six-top-south-american-cabernet-franc-wines-287271/",
+    "https://www.wineenthusiast.com/culture/wine/best-argentina-cabernet-franc-guide/"
+   ],
+   "at": "2026-12-04T15:47:22.324Z"
+  },
+  "varietal:pinot-noir": {
+   "name": "Pinot Noir",
+   "texto": "El Pinot Noir es una variedad tinta que prefiere los climas fríos. En la Argentina, Mendoza tiene la mayor superficie plantada, sobre todo en el Valle de Uco, donde la altura y el clima frío hacen más lenta la maduración y preservan la acidez. En la Patagonia se cultiva en Neuquén, con fuerte presencia en San Patricio del Chañar, y en el Alto Valle de Río Negro, donde están algunos de los viñedos más antiguos del país; en Chubut, el clima extremo da vinos con acidez natural marcada. El estilo patagónico se asocia con fruta roja fresca como cereza y frambuesa, acidez alta y taninos suaves. También hay plantaciones en San Juan, los Valles Calchaquíes y Córdoba.",
+   "fuentes": [
+    "https://www.infobae.com/tendencias/2024/08/02/que-hace-especial-al-pinot-noir-argentino-tres-vinos-que-muestran-su-equilibrio-y-elegancia/",
+    "https://www.7canibales.com/comer-y-beber/pinot-noir-argentino/",
+    "https://www.eldia.com/gourmet/pinot-noir-argentino-la-uva-mas-desafiante-que-gana-terreno-en-el-pais-del-malbec-gourmet-edicion-impresa_1787819160",
+    "https://blog.borderio.com/pinot-noir-patagonia-vs-mendoza-estilos/"
+   ],
+   "at": "2026-12-04T15:47:46.905Z"
+  },
+  "varietal:syrah": {
+   "name": "Syrah",
+   "texto": "El Syrah es una variedad tinta que se cultiva en muchas zonas de Europa, sobre todo en el Ródano francés. También está en países del Nuevo Mundo como Australia, Estados Unidos, Sudáfrica y Argentina. En el país se planta en casi todas las provincias vitivinícolas y ocupaba 10.658 hectáreas a fines de 2024. Mendoza tiene el 71,4% de esa superficie, San Juan el 21,3% y La Rioja el 3,8%. En San Juan se la considera la tinta emblemática de la provincia, con viñedos en los valles de Tulum, Zonda y Pedernal, y la prensa especializada señala una tendencia hacia un estilo más fresco y liviano, sobre todo en viñedos de altura.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-de-variedad-syrah-0",
+    "https://agroempresario.com/publicacion/115881/syrah-en-argentina-superficie-estable-exportaciones-en-alza-y-nuevos-polos-de-crecimiento/?cat=",
+    "https://www.infobae.com/tendencias/2024/07/28/el-regreso-del-syrah-una-de-las-variedades-globales-del-vino-que-quiere-volver-a-ser-protagonista-en-argentina/",
+    "https://blog.borderio.com/san-juan-vs-mendoza-vinos-regiones/"
+   ],
+   "at": "2026-12-04T15:48:16.826Z"
+  },
+  "region:lujan-de-cuyo": {
+   "name": "Luján de Cuyo",
+   "texto": "Luján de Cuyo es un departamento del centro-oeste de la provincia de Mendoza, situado al sur de la ciudad capital, en la parte alta de la cuenca del río Mendoza y sobre el pedemonte andino. Integra la llamada \"primera zona\" y sus viñedos están entre los 850 y casi 1.000 metros sobre el nivel del mar, con clima templado y suelos franco-arenosos y franco-arcillosos, pobres en materia orgánica y de buena permeabilidad. Fue la primera Denominación de Origen del país, dedicada al Malbec, cepa que ocupa más de la mitad de su superficie de viñedos. También se elaboran Cabernet Sauvignon y Chardonnay, en zonas como Vistalba, Las Compuertas, Perdriel, Agrelo y Chacras de Coria.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/lifestyle/por-que-deberiamos-empezar-a-hablar-de-los-malbec-de-mendoza-nid18082022/",
+    "https://www.turismoruta40.com.ar/caminos-del-vino-lujan.html",
+    "https://www.wine-searcher.com/regions-lujan+de+cuyo",
+    "https://www.magzter.com/article/Food-Beverage/Decanter/LUJAN-DE-CUYO"
+   ],
+   "at": "2026-12-04T15:48:36.327Z"
+  },
+  "varietal:merlot": {
+   "name": "Merlot",
+   "texto": "El Merlot es una uva tinta del sudoeste de Francia, en la región de Burdeos, donde se usa en cortes con Cabernet Sauvignon y Cabernet Franc. Según el INV, a julio de 2025 la Argentina tenía 4.158 hectáreas de Merlot en 17 provincias, el 2,1 % del viñedo nacional. Mendoza concentraba el 79,2 % de esa superficie. En Neuquén y Río Negro, la variedad ocupaba más del 12 % de los viñedos de cada provincia. En Mendoza se la asocia al Valle de Uco y a Agrelo, mientras que la Patagonia es otra de sus zonas destacadas. Madura temprano y tiene la piel más fina y menos taninos que el Cabernet Sauvignon. En el país se usó mucho en cortes, aunque cada vez aparecen más vinos varietales.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/sites/default/files/2018/10/01-merlot_2023.pdf",
+    "https://vinosypasiones.com/2026/11/06/merlot-cuatro-etiquetas-cuatro-expresiones/",
+    "http://www.eldia.com/gourmet/merlot-la-elegancia-de-un-vino-que-vuelve-a-seducir-desde-la-copa-y-la-mesa-gourmet_1794447292",
+    "https://www.cronista.com/impresa-general/merlot-una-cepa-que-gana-adeptos/"
+   ],
+   "at": "2026-12-04T15:49:01.243Z"
+  },
+  "varietal:torrontes": {
+   "name": "Torrontés",
+   "texto": "El Torrontés es una uva blanca que se considera autóctona de la Argentina. Según estudios de ADN, el Torrontés Riojano y el Torrontés Sanjuanino provienen de un cruce entre Moscatel de Alejandría y Criolla Chica. De las tres variedades que llevan ese nombre, el Torrontés Riojano es la más plantada y la que se usa en la mayoría de los vinos etiquetados simplemente como Torrontés. Se cultiva en distintas zonas del país, aunque ocupa menos del 4% de la superficie de viñedos. La zona más asociada a la cepa son los Valles Calchaquíes, en Salta, donde está Cafayate. Allí se elaboran vinos blancos muy aromáticos, con notas florales y cítricas, que suelen ser secos aunque su aroma parezca dulce.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-torrontes",
+    "https://en.wikipedia.org/wiki/Torront%C3%A9s",
+    "https://winefolly.com/grapes/torrontes/",
+    "https://www.perfil.com/noticias/canal-e/torrontes-la-unica-cepa-autoctona-argentina-que-busca-ganar-protagonismo-en-el-mercado-mundial.phtml"
+   ],
+   "at": "2026-12-04T15:49:29.233Z"
+  },
+  "region:salta": {
+   "name": "Salta",
+   "texto": "Salta, en el noroeste argentino, concentra su vitivinicultura en los Valles Calchaquíes. Sus viñedos están entre los 1.530 y los 3.111 metros sobre el nivel del mar; el punto más alto está en Payogasta, en el departamento de Cachi. El Valle de Cafayate, al sudoeste de la provincia, reúne el 75% de los viñedos salteños, y le siguen San Carlos, Molinos y Cachi. Cafayate tiene clima caluroso, noches frías, gran amplitud térmica, veranos largos y suelos arenosos y profundos. Según el INV, el Malbec es la cepa más plantada, con el 47,9% de la superficie provincial; el Torrontés Riojano es la variedad emblema, y también se cultivan Cabernet Sauvignon, Tannat y Cabernet Franc.",
+   "fuentes": [
+    "https://winesofargentina.org/es/argentina/regiones/norte/salta",
+    "https://enolife.com.ar/es/el-cultivo-de-malbec-crecio-161-en-argentina-desde-2017-y-lidera-las-ventas-internas-y-la-exportacion/",
+    "http://inversiones.salta.gob.ar/sector-vitivinicola/",
+    "https://www.nicolasorsini.com/valles-calchaquies-y-cafayate/"
+   ],
+   "at": "2026-12-04T15:49:54.927Z"
+  },
+  "varietal:sauvignon-blanc": {
+   "name": "Sauvignon Blanc",
+   "texto": "El Sauvignon Blanc es una uva blanca originaria del sudoeste de Francia. Según el INV, en 2021 había 1.905 hectáreas en la Argentina, el 0,9% de todo el viñedo del país. Mendoza tiene el 75,9% de esa superficie y le siguen San Juan, Neuquén y Salta. Dentro de Mendoza, la mayor concentración está en el Valle de Uco, y también se elabora en Río Negro y en Chapadmalal, cerca del mar. Se la asocia con vinos frescos y aromáticos, de perfil herbal y cítrico, con estilos que se acercan a los de Nueva Zelanda, el Loira o Burdeos.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-de-variedad-sauvignon-blanc-y-su-actualidad-en-argentina",
+    "https://guarda14.losandes.com.ar/noticias/dia-del-sauvignon-blanc-el-crecimiento-una-cepa-que-refleja-la-diversidad-terroirs-argentinos-n5946910",
+    "https://www.decanter.com/argentina-2014-coverage/argentinian-white-wines-beyond-torrontes-374682/",
+    "https://www.forbesargentina.com/lifestyle/dia-sauvignon-blanc-secretos-detras-esta-cepa-cinco-vinos-celebrarla-n52160"
+   ],
+   "at": "2026-12-04T15:50:20.340Z"
+  },
+  "varietal:bonarda": {
+   "name": "Bonarda",
+   "texto": "La Bonarda es una uva tinta originaria de Saboya, en Francia, donde se la conoce como Corbeau o Douce Noir. En Estados Unidos se la llama Charbono. No es la misma variedad que la Bonarda italiana. Según el INV, es la segunda tinta más plantada de la Argentina después del Malbec, con más de 17.000 hectáreas. Mendoza concentra cerca del 84% de la superficie y San Juan alrededor del 12%; dentro de Mendoza, la mayor parte se cultiva en el Este. Se la asocia con vinos de color violáceo intenso, aromas a frutos rojos y negros y taninos suaves, que se elaboran como varietales o se usan en cortes.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-de-variedad-bonarda-0",
+    "https://quetaltudia.com.ar/nota/3456/el-potencial-de-la-uva-bonarda-segunda-variedad-tinta-plantada-en-el-pais",
+    "https://www.memo.com.ar/economia/relevamiento-de-cepas-la-bonarda-es-la-segunda-variedad-tinta-en-argentina/",
+    "https://boxdiario.com.ar/gastronomia/bonarda/"
+   ],
+   "at": "2026-12-04T15:50:44.673Z"
+  },
+  "region:patagonia": {
+   "name": "Patagonia",
+   "texto": "La Patagonia vitivinícola, en el sur de Argentina, incluye sobre todo las provincias de Neuquén y Río Negro. También hay viñedos en La Pampa y Chubut, y entre todas suman menos del 2% de la superficie vitícola del país. El clima es continental árido, con inviernos fríos y veranos secos y soleados. Los suelos son mayormente aluviales, arenosos y pedregosos, y drenan bien. En el Alto Valle de Río Negro la actividad empezó a fines del siglo XIX con inmigrantes europeos, y todavía hay viñas plantadas en 1932. San Patricio del Chañar, en Neuquén, nació a fines de los noventa y hoy tiene la mayor superficie cultivada. Entre las cepas asociadas a la región figuran el Pinot Noir, el Merlot, el Malbec y el Semillón, y también se elaboran espumantes.",
+   "fuentes": [
+    "https://diccionariodelvino.com/patagonia-neuquen-y-rio-negro/",
+    "https://www.infobae.com/tendencias/2026/11/14/vinos-de-la-patagonia-10-etiquetas-que-hay-que-conocer-del-sur-argentino/",
+    "https://www.infobae.com/tendencias/2026/05/10/10-vinos-patagonicos-para-descubrir-varietales-y-blends-que-reflejan-la-esencia-del-sur-argentino/",
+    "https://masp.lmneuquen.com/vitivinicultura/la-patagonia-gana-protagonismo-el-mapa-los-vinos-alta-gama-n1262355"
+   ],
+   "at": "2026-12-04T15:51:11.548Z"
+  },
+  "varietal:petit-verdot": {
+   "name": "Petit Verdot",
+   "texto": "El Petit Verdot es una uva tinta originaria del Médoc, en el sudoeste de Francia, donde se usa en pequeñas proporciones en los cortes de Burdeos. Llegó a la Argentina como uva de corte, valorada por el color, los taninos y la intensidad aromática que aporta, y con el tiempo se empezó a elaborar también como varietal. Según el Instituto Nacional de Vitivinicultura, en 2022 había 639 hectáreas en el país, con Mendoza como principal provincia y San Juan en segundo lugar; también se cultiva en La Rioja, la Patagonia y los Valles Calchaquíes. En los viñedos de altura de Mendoza da tintos concentrados, de perfil especiado y herbal.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/sites/default/files/2018/10/01-petit_verdot_2022.pdf",
+    "https://blog.winesofargentina.com/destacadas/petit-verdot-conquering-curiosity/",
+    "https://winemag.com/2022/05/24/petit-verdot-america-australia-argentina",
+    "https://www.iprofesional.com/vinos/256352-vinos-recomendados-cinco-nuevos-petit-verdot-para-desafiar-la-rutina-y-redescubrir-la-variedad"
+   ],
+   "at": "2026-12-04T15:51:37.837Z"
+  },
+  "region:san-juan": {
+   "name": "San Juan",
+   "texto": "San Juan, al norte de Mendoza, es la segunda provincia vitivinícola de la Argentina. La mayor parte de los viñedos está en el Valle de Tulum y, en menor medida, en los valles de Zonda y Ullum. Estos valles quedan entre la Cordillera de los Andes y la sierra de Pie de Palo, a unos 630 metros sobre el nivel del mar, con clima cálido, lluvias escasas y viento Zonda en primavera. También hay viñedos en valles más altos y frescos, como Pedernal, entre unos 1.280 y 1.500 metros, y Calingasta, entre unos 1.340 y 1.700 metros. Las cepas principales son Syrah y Malbec, y la provincia tiene una tradición de vinos dulces de Moscatel de Alejandría.",
+   "fuentes": [
+    "https://www.catadelvino.com/blog-cata-vino/vinos-de-argentina/san-juan-potencial-vitivinicola-en-argentina",
+    "https://www.catadelvino.com/blog-cata-vino/vinos-de-argentina/conoces-la-zona-vitivinicola-de-san-juan-en-argentina",
+    "https://blog.winesofargentina.com/news/san-juan-argentinia-viticultural/",
+    "https://www.grapeguru.de/en/knowledge/wine-regions/san-juan-argentinien"
+   ],
+   "at": "2026-12-04T15:52:05.469Z"
+  },
+  "varietal:semillon": {
+   "name": "Semillón",
+   "texto": "El Semillón es una uva blanca originaria de Burdeos. Llegó a la Argentina a mediados del siglo XIX, en la misma época que el Malbec, traída por Michel Aimé Pouget. En la década de 1960 llegó a ocupar unas 5.486 hectáreas, pero hoy se conservan entre 600 y 800, en su mayoría viñedos viejos. Según datos del INV, Mendoza concentra la mayor superficie, seguida por Río Negro, San Juan y Neuquén, y en Río Negro Humberto Canale embotelló el primer Semillón argentino en 1976. Se lo asocia con blancos de aromas cítricos, de miel, durazno y damasco, con o sin crianza en madera, sobre todo en el Valle de Uco y la Patagonia.",
+   "fuentes": [
+    "https://www.eldia.com/nota/2019-8-18-8-4-27-semillon-una-uva-para-redescubrir-vivir-bien",
+    "https://gruporadialcentro.com.ar/el-regreso-del-semillon-enologos-argentinos-rescatan-la-historica-uva-blanca-olvidada",
+    "https://www.lanacion.com.ar/sabado/semillon-el-vino-que-vuelve-del-olvido-premiado-por-la-critica-crecen-sus-exportaciones-nid17032023/",
+    "https://blog.winesofargentina.com/news/semillon-whats-the-story/"
+   ],
+   "at": "2026-12-04T15:52:37.055Z"
+  },
+  "varietal:criolla": {
+   "name": "Criolla",
+   "texto": "En la Argentina, «Criolla» es el nombre de un grupo de cepas que se cultivan en América desde hace siglos. Una es la Criolla Chica, que es la Listán Prieto llegada con la colonización española. Otra es la Criolla Grande o Sanjuanina, un cruce de Listán Prieto y Moscatel de Alejandría. Según el INV, la Criolla Grande se cultiva mucho en Cuyo, en parrales y mezclada con Cereza. La Criolla Chica ocupa cerca de 400 hectáreas, con viñedos viejos en zonas como el Valle de Calingasta, en San Juan. Durante mucho tiempo se usaron para vinos de mesa, pero hoy también se hacen como varietales: tintos ligeros, de color moderado, cuerpo liviano y taninos levemente marcados, que se pueden tomar frescos.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-sobre-criolla-grande",
+    "https://vinomanos.com/2024/08/criolla-chica-uva-tinta/",
+    "https://www.infobae.com/tendencias/2025/02/27/el-renacimiento-de-la-uva-criolla-chica-los-detalles-sobre-la-nueva-joya-del-vino-argentino/",
+    "https://enolife.com.ar/es/la-uva-criolla-argentina-ya-juega-en-las-grandes-ligas-el-inv-la-incluyo-como-variedad-de-calidad/"
+   ],
+   "at": "2026-12-04T15:53:06.638Z"
+  },
+  "varietal:tannat": {
+   "name": "Tannat",
+   "texto": "El Tannat es una uva tinta originaria del sudoeste de Francia, de la zona de Madiran, y en Sudamérica se la asocia sobre todo con Uruguay. Según el INV, en 2024 Argentina tenía 830 hectáreas de esta variedad en 17 de sus 20 provincias vitivinícolas, el 0,4% del viñedo nacional. Mendoza reúne el 43,6% de esa superficie, San Juan el 30,6% y Salta el 16,8%. En Salta, Cafayate y los Valles Calchaquíes son una zona de referencia para la cepa. Por su alta concentración de taninos, da vinos de color profundo y mucha estructura, y en los viñedos de altura salteños también suelen tener frescura.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-de-variedad-tannat-en-argentina",
+    "https://www.argentina.gob.ar/noticias/informe-de-variedad-tannat-y-su-actualidad-en-argentina",
+    "https://guarda14.losandes.com.ar/noticias/dia-del-tannat-la-cepa-francesa-que-exploto-en-el-terroir-rioplatense",
+    "https://bonvivir.com/notas-y-tips/tannat-la-nueva-apuesta-calchaqui"
+   ],
+   "at": "2026-12-04T15:53:26.865Z"
+  },
+  "varietal:tempranillo": {
+   "name": "Tempranillo",
+   "texto": "El Tempranillo es una uva tinta de origen español: el 88% de las 231.000 hectáreas plantadas en el mundo está en España. Llegó a la Argentina en el siglo XIX. Según datos del INV de 2019, en el país hay 5.562 hectáreas, casi todas en Mendoza (5.295), con superficies menores en San Juan, La Rioja, Catamarca, Río Negro y Salta. Es una de las primeras variedades tintas en madurar y en las zonas cálidas del país da vinos de color intenso, taninos marcados y aromas de frutas rojas maduras e higos secos. En Maipú y Luján de Cuyo, donde se concentra la mayor parte de la superficie, algunos ejemplares pasan una crianza prolongada en barrica y se elaboran para guardar en botella.",
+   "fuentes": [
+    "https://blog.winesofargentina.com/destacadas/the-sommeliers-perspective-tempranillo-in-argentina/",
+    "http://www.argentinawinetourism.com/turismo_vinos_argentina/03-argentina_vinos_variedades/06-tempranillo_argentina.htm"
+   ],
+   "at": "2026-12-04T15:53:55.879Z"
+  },
+  "varietal:viognier": {
+   "name": "Viognier",
+   "texto": "El Viognier es una uva blanca de origen francés que se hizo conocida en el Valle del Ródano, en el sur de Francia. En la Argentina era casi desconocida hasta los años noventa, cuando el ingeniero agrónomo Roy Mayne la llevó a los viñedos de Bodega Lagarde en Luján de Cuyo, Mendoza. Según el INV, hoy se cultiva en 12 provincias vitivinícolas, y Mendoza y San Juan son las principales zonas de cultivo. En el país se la asocia con blancos aromáticos con notas de durazno, damasco, melón y flores blancas, de estructura marcada y acidez moderada. También se usa en cortes, incluso con uvas tintas.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/sites/default/files/2018/10/01-viognier_2022.pdf",
+    "https://revistawinemarket.com.ar/viognier-la-cepa-blanca-que-huele-a-flores/",
+    "https://aulavirtual.winexpertsdeargentina.com/wp-content/uploads/2022/05/Viognier-1.pdf",
+    "https://www.winemapsalta.com.ar/cepas/viognier-10"
+   ],
+   "at": "2026-12-04T15:54:22.950Z"
+  },
+  "varietal:riesling": {
+   "name": "Riesling",
+   "texto": "El Riesling es una cepa blanca originaria de la región del Rin y tiene una larga historia en la Argentina. Según datos del INV citados por La Nación, su superficie plantada cayó un 27,9% entre 2014 y 2023 y hoy quedan unas 72 hectáreas, casi la mitad en Mendoza. Se cultiva en zonas frescas como el Valle de Uco (Gualtallary) y Luján de Cuyo, en Río Negro y Chubut, y en la costa atlántica bonaerense. En el país se elaboran sobre todo blancos secos, de acidez marcada y aromas de manzana verde y flores, aunque también hay versiones de mayor madurez que con los años pueden mostrar notas de hidrocarburos.",
+   "fuentes": [
+    "https://www.lanacion.com.ar/sabado/la-cepa-alemana-mas-buscada-de-moda-en-el-mundo-en-la-argentina-se-producen-pocos-pero-grandes-vinos-nid13032024/",
+    "https://vinomanos.com/2023/03/riesling-argentinos/",
+    "https://bonvivir.com/notas-y-tips/Riesling-la-uva-mas-nerd-y-deliciosa",
+    "https://www.lmneuquen.com/neuquen/13-marzo-dia-mundial-del-riesling-n1001586"
+   ],
+   "at": "2026-12-04T15:54:52.175Z"
+  },
+  "varietal:sangiovese": {
+   "name": "Sangiovese",
+   "texto": "La Sangiovese es una uva tinta originaria de la Toscana, en Italia, donde es la variedad principal de denominaciones como Chianti y Brunello di Montalcino. Llegó a la Argentina con inmigrantes italianos entre fines del siglo XIX y comienzos del XX. Según datos del INV de 2019, el país tenía 1.437 hectáreas de Sangiovese, 1.409 de ellas en Mendoza. La mayoría son viñedos antiguos, y también hay plantaciones aisladas en La Rioja y San Juan. Durante décadas se usó en cortes tradicionales argentinos. Hoy también se elabora como varietal, con vinos de color de intensidad media y carácter frutado.",
+   "fuentes": [
+    "https://mendoza.italiani.it/sangiovese-de-mendoza-el-rescate-de-una-uva-inmigrante/",
+    "https://en.wikipedia.org/wiki/Sangiovese",
+    "https://www.devinosyvides.com.ar/nota/862-sangiovese-la-sangre-de-jupiter",
+    "https://bonvivir.com/notas-y-tips/sangiovese-el-corazon-de-italia"
+   ],
+   "at": "2026-12-04T15:55:17.271Z"
+  },
+  "varietal:moscatel": {
+   "name": "Moscatel",
+   "texto": "La Moscatel de Alejandría es una uva blanca que en Cuyo también se llama Moscatel Blanco o Moscatel Sanjuanino. Fue una de las primeras variedades en llegar a la Argentina, hace más de 500 años. En 2017 había 2.637 hectáreas en el país, el 1,2% del total de viñedos. San Juan tiene el 73,8% de esa superficie, seguida por La Rioja, donde casi toda está en Chilecito, y por Mendoza, sobre todo en Lavalle y San Martín. En el país se la asocia con el vino moscatel, de perfume floral, que se elabora sobre todo en Mendoza y San Juan y que tradicionalmente se toma con pizza.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/informe-especial-moscatel-de-alejandria",
+    "https://www.argentina.gob.ar/sites/default/files/01-moscatel_de_alejandria_2017_0.pdf",
+    "https://www.diariodecuyo.com.ar/economia/La-clasica-uva-Moscatel-tiene-el-1-de-superficie-20180708-0075.html",
+    "https://es.wikipedia.org/wiki/Vino_moscatel"
+   ],
+   "at": "2026-12-04T15:55:49.449Z"
+  },
+  "varietal:pinot-grigio": {
+   "name": "Pinot Grigio",
+   "texto": "El Pinot Grigio es el nombre italiano del Pinot Gris, que en alemán se llama Grauburgunder. Es un clon del Pinot Noir de origen francés, y el INV la clasifica como una uva rosada fina apta para elaborar vino. En la Argentina tiene poca superficie: según datos del INV, son algo más de 500 hectáreas repartidas en 10 provincias, sobre todo en San Juan y Mendoza. También se destacó su potencial en climas más frescos, como la Patagonia. En el país se la asocia principalmente con vinos blancos, aunque en la IG Los Chacayes también se elaboran rosados, vinos jóvenes, reservas, naturales y espumosos.",
+   "fuentes": [
+    "https://www.argentina.gob.ar/noticias/el-inv-publico-un-informe-sobre-la-variedad-pinot-gris",
+    "https://sebarios.com.ar/dia-internacional-de-pinot-grigio/",
+    "https://www.guarda14.com.ar/noticias/dia-del-pinot-grigio-los-secretos-de-elaborar-uno-de-los-blancos-mas-dificiles",
+    "https://www.vinetur.com/2024050779420/argentina-celebra-el-dia-del-pinot-gris-17-de-mayo.html"
+   ],
+   "at": "2026-12-04T15:56:17.483Z"
+  },
+  "region:la-rioja": {
+   "name": "La Rioja",
+   "texto": "La Rioja, en el noroeste argentino, concentra su viñedo en pequeños valles irrigados del oeste provincial, entre las sierras de Velasco y de Famatina; el departamento de Chilecito reúne más del 70% de la superficie plantada. Los viñedos se ubican aproximadamente entre 700 y 1.800 metros sobre el nivel del mar, desde el valle de Chilecito hasta zonas más altas como Aminga, Chañarmuyo y Angulos. El clima es árido, con sequías prolongadas, y por eso los viñedos dependen del riego. La cepa emblemática es el Torrontés Riojano, originario de la provincia, junto con el Malbec, la Bonarda, el Cabernet Sauvignon y el Syrah.",
+   "fuentes": [
+    "https://blog.winesofargentina.com/destacadas/la-rioja/",
+    "https://blog.winesofargentina.com/destacadas/the-wines-of-la-rioja/",
+    "http://www.argentinawinetourism.com/turismo_vinhos_argentina/02-caminhos_do_vinho_argentina/02-argentina_catamarca_larioja.htm"
+   ],
+   "at": "2026-12-04T15:56:39.994Z"
+  },
+  "varietal:albarino": {
+   "name": "Albariño",
+   "texto": "El Albariño es una uva blanca originaria de Galicia, en el noroeste de España. Tiene piel gruesa y se da mejor en climas frescos con influencia marítima, que conservan su acidez y su intensidad aromática. En la Argentina se cultiva muy poco: según la fuente, hay entre 8 y 11 hectáreas, y son pocas las bodegas que lo elaboran. Viña Las Perdices fue la primera en hacerlo, desde 2011, con uvas de Agrelo (Mendoza) a 980 metros de altitud; también hay plantaciones en Buenos Aires y Entre Ríos. Los vinos locales se describen como blancos frutados y con buena acidez.",
+   "fuentes": [
+    "https://masp.lmneuquen.com/vitivinicultura/albarino-la-uva-galicia-que-conquista-el-mundo-n1135523",
+    "https://blog.winesofargentina.com/destacadas/the-most-original-wines-of-argentina/",
+    "https://marc-kirkpatrick.squarespace.com/blog/2026/1/7/a-tour-of-wine-grapes-albario",
+    "https://winediplomats.com/albarino/"
+   ],
+   "at": "2026-12-04T15:57:34.518Z"
+  },
+  "varietal:barbera": {
+   "name": "Barbera",
+   "texto": "La Barbera es una variedad tinta de origen italiano, del Piamonte. Se la conoce por su color intenso, sus pocos taninos y su acidez alta. Llegó a la Argentina con los inmigrantes italianos de los siglos XIX y XX y se cultiva sobre todo en Mendoza y San Juan. En el país se la usó mayormente como uva de corte, para dar color y complejidad a vinos de otras cepas. Inspecciones encargadas por el INV determinaron que gran parte de lo que se tenía por Barbera era en realidad Bonarda.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Barbera_(uva)",
+    "https://www.jancisrobinson.com/learn/grape-varieties/red/barbera",
+    "https://circuitogastronomico.com/barbera-la-uva-tintorera-que-resigna-su-identidad-para-enaltecer-otras-cepas/",
+    "https://lanocheenvino.com/2018/01/23/uva-barbera/"
+   ],
+   "at": "2026-12-04T15:58:02.376Z"
+  },
+  "varietal:nebbiolo": {
+   "name": "Nebbiolo",
+   "texto": "La Nebbiolo es una uva tinta originaria del Piamonte, en el noroeste de Italia, donde se elaboran con ella los vinos de Barolo y Barbaresco. Llegó a la Argentina con la inmigración italiana. En las décadas de 1930 y 1940 había bastante Nebbiolo en Mendoza, y la comunidad italiana elaboraba con ella spumante rosso. Hoy se cultiva poco en el país: se calculan unas 50 hectáreas, sobre todo en Mendoza y San Juan, con viñedos en zonas como San Rafael, Lunlunta y Las Compuertas. Como tiene acidez marcada y taninos firmes, se la asocia con tintos para guardar en botella.",
+   "fuentes": [
+    "https://vinomanos.com/2021/02/variedades-de-uvas-italianas/",
+    "https://vinomanos.com/2021/09/cepas-italianas/",
+    "https://www.vinosynegocios.com/notas/2025/10/7/cimarrn-wines-co-presenta-la-contienda-nebbiolo-tradicin-y-carcter-en-un-vino-nico",
+    "https://inmendoza.com/ocho-cepas-de-vino-no-tan-conocidas-que-te-van-a-sorprender/"
+   ],
+   "at": "2026-12-04T15:58:30.671Z"
+  },
+  "region:catamarca": {
+   "name": "Catamarca",
+   "texto": "Catamarca, en el noroeste argentino, reúne el 46% de los viñedos de esa región, según Wines of Argentina. Su principal polo vitivinícola es el valle de Tinogasta, a unos 300 km al oeste de la capital provincial. Según datos del INV, ese departamento concentra el 88% de la superficie con vid de la provincia, seguido por Belén. Los viñedos están entre 1.200 y 1.750 metros sobre el nivel del mar, sobre suelos arenosos y con un clima casi desértico. Entre las cepas se destacan Malbec, Syrah, Cabernet Sauvignon, Bonarda y Cereza, y el Torrontés Riojano es la variedad con mayor superficie cultivada.",
+   "fuentes": [
+    "https://blog.winesofargentina.com/destacadas/catamarca-wine/",
+    "https://www.turismo.catamarca.gob.ar/?vh_accommodation=que-hacer-categoria/ruta-de-los-vinos",
+    "https://salpimenta.com.ar/vinos-de-catamarca-una-nueva-region-que-pisa-fuerte/",
+    "http://www.argentinawinetourism.com/turismo_vinos_argentina/02-caminos_del_vino_argentina/02-argentina_catamarca_la_rioja.htm"
+   ],
+   "at": "2026-12-04T15:58:56.939Z"
+  }
+ },
+ "misses": {
+  "varietal:gewurztraminer": {
+   "reason": "no encontrada",
+   "at": "2026-12-04T15:57:03.765Z"
+  }
+ }
 }
