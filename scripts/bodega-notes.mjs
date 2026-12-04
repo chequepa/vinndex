@@ -181,9 +181,13 @@ export function validate(answer, seenUrls) {
 }
 
 let client = null;
-async function ask(c) {
+/**
+ * Una consulta con búsqueda web. Devuelve { cost, answer, seenUrls } o
+ * { cost, error }. La usa también scripts/facet-notes.mjs.
+ */
+export async function ask(c, system = SYSTEM, prompt = userPrompt(c)) {
   client ??= new Anthropic();
-  const messages = [{ role: "user", content: userPrompt(c) }];
+  const messages = [{ role: "user", content: prompt }];
   const seenUrls = new Set();
   let cost = 0;
   let text = "";
@@ -193,7 +197,7 @@ async function ask(c) {
     const msg = await client.messages.create({
       model: MODEL,
       max_tokens: 16000,
-      system: [{ type: "text", text: SYSTEM, cache_control: { type: "ephemeral" } }],
+      system: [{ type: "text", text: system, cache_control: { type: "ephemeral" } }],
       tools: [{ type: "web_search_20260209", name: "web_search", max_uses: 5 }],
       output_config: { effort: EFFORT },
       messages,

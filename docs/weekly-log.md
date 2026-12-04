@@ -169,3 +169,53 @@ el 12/11 y Juan la reactivó el 21/11.
 - snapshot.json: crece ~0,5 MB por semana; revisar cuando pase de 70 MB.
 - ML por API autenticada en vez del listado (el listado sigue bloqueado).
 - SEO sin datos de Search Console desde la nube (falta GOOGLE_SERVICE_ACCOUNT_JSON).
+
+---
+
+## 2026-12-04 (viernes)
+
+### Números
+
+| | valor |
+|---|---|
+| tiendas (snapshot) | 127 · en cero: mercado-libre, cafayate-wines, pueyrredonbebidas |
+| fichas (grupos) | 30.600 · multi-tienda 6.197 |
+| ofertas en fichas | 88.619 |
+| data/snapshot.json | 53,6 MB en el push (estable) |
+| corridas de Actions (7 días) | todas OK (daily-scrape 5 + 1 en curso, sommelier 12, fichas de bodega 5, envíos 1, vinotecas nuevas 1) |
+| catálogo incremental (Claude) | 3 a preguntar, 0 errores |
+| reportes de usuarios / votos | 0 |
+| fichas de bodega | 842 hechas · 318 sin datos confiables · terminadas |
+| gasto de API del ciclo (desde 16/11) | sommelier US$13 · fichas de bodega ~US$100 (estimado) |
+
+### Qué se hizo
+
+- Mergeados #244 (vet semanal, 0 altas) y #245 (relevamiento mensual de
+  envíos gratis, 2026-12).
+- Fichas de bodega terminadas. Nuevo: introducciones con fuentes para las 32
+  páginas de varietal y región (scripts/facet-notes.mjs, mismo método y
+  salvaguardas; corre en el workflow de fichas). Componente compartido
+  components/SourcedNote.tsx.
+
+### Hallazgos
+
+- **cafayate-wines en cero desde el 03/12**: `ENOTFOUND` (el dominio no
+  resuelve). Si sigue así el 11/12, darla de baja.
+- **pueyrredonbebidas en cero desde ~28/11**: la página responde (319 KB) pero
+  sin JSON-LD de productos; probablemente cambió de tema en Tiendanube. Revisar
+  el HTML del listado y, si no tiene arreglo, darla de baja el 11/12.
+- El daily-scrape de hoy arrancó 07:31 UTC (por una vez, a horario).
+
+### Pendiente de Juan
+
+1. Railway → Usage: confirmar que la RAM base bajó a 0,3-0,5 GB (#239). Si no
+   bajó: variable `NODE_OPTIONS=--max-old-space-size=384` en el servicio.
+2. Secrets `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` en GitHub.
+3. Probar el botón de reportes en una ficha de vino.
+
+### Backlog vivo
+
+- Siguiente uso de créditos: introducciones para /ranking/* (63 páginas) y
+  reintentar las 318 bodegas sin datos con un prompt que desambigüe mejor.
+- pueyrredonbebidas / cafayate-wines (ver hallazgos).
+- ML por API autenticada; SEO sin Search Console desde la nube.

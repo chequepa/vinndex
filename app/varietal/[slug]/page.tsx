@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { SourcedNote } from "@/components/SourcedNote";
+import facetNotesJson from "@/data/facet-notes.json";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { notFound, permanentRedirect } from "next/navigation";
@@ -135,6 +137,10 @@ function FacetLayout({
             <span className="font-semibold text-ink">{facet.storeCount}</span>{" "}
             vinotecas.
           </p>
+          {(() => {
+            const n = (facetNotesJson as { notes: Record<string, { texto: string; fuentes: string[] }> }).notes[`varietal:${facet.slug}`];
+            return n ? <SourcedNote texto={n.texto} fuentes={n.fuentes} /> : null;
+          })()}
           {(() => {
             // Top bodegas con este varietal: cuenta de vinos en topGroups
             // por marca, filtra las que tienen página (≥3 vinos) y top 8.
