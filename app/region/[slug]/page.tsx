@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { SourcedNote } from "@/components/SourcedNote";
+import facetNotesJson from "@/data/facet-notes.json";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { notFound } from "next/navigation";
@@ -151,6 +153,10 @@ export default async function RegionPage({ params }: Params) {
             <span className="font-semibold text-ink">{facet.storeCount}</span>{" "}
             vinotecas.
           </p>
+          {(() => {
+            const n = (facetNotesJson as { notes: Record<string, { texto: string; fuentes: string[] }> }).notes[`region:${facet.slug}`];
+            return n ? <SourcedNote texto={n.texto} fuentes={n.fuentes} /> : null;
+          })()}
           {(() => {
             // Top bodegas de esta región: distribución de autoridad
             // /region → /bodega + ayuda al crawler.
