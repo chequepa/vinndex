@@ -113,6 +113,7 @@ Reglas:
 - Sin adjetivos de marketing ("excepcional", "icónica", "de clase mundial").
 - Español rioplatense neutro, tercera persona, 2 a 4 oraciones, entre 50 y 110 palabras.
 - No menciones precios, vinotecas ni este sitio.
+- Si la bodega es extranjera (muchas vinotecas argentinas venden importados), describila igual con su país y región, sin aclarar que "no es argentina".
 - Si el nombre es ambiguo, usá los vinos de ejemplo para identificar la bodega correcta. Si no podés identificarla con certeza o no hay información confiable, no inventes: respondé encontrada=false.
 
 Al final respondé SOLO con un objeto JSON (sin texto antes ni después, sin bloque de código):
