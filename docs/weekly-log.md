@@ -219,3 +219,43 @@ el 12/11 y Juan la reactivó el 21/11.
   reintentar las 318 bodegas sin datos con un prompt que desambigüe mejor.
 - pueyrredonbebidas / cafayate-wines (ver hallazgos).
 - ML por API autenticada; SEO sin Search Console desde la nube.
+
+---
+
+## 2026-12-11 (viernes)
+
+### Números
+
+| | valor |
+|---|---|
+| tiendas (snapshot) | 127 · en cero: sólo mercado-libre (listado bloqueado) |
+| fichas (grupos) | 30.884 · multi-tienda 6.327 |
+| ofertas en fichas | 89.635 |
+| data/snapshot.json | 56,8 MB local (estable) |
+| corridas de Actions (7 días) | todas OK: daily-scrape 6, sommelier 13, fichas 6, vinotecas nuevas 1 |
+| reportes de usuarios / votos | 0 |
+| textos con IA | bodegas: 848 con ficha · 323 sin datos · varietal/región: 31 de 32 |
+| gasto de API del ciclo (16/11 → 16/12) | sommelier US$17 · fichas de bodega ~US$105 · varietal/región US$4 |
+
+### Qué se hizo
+
+- Mergeado #247 (vet semanal, 0 altas).
+- cafayate-wines (538) y pueyrredonbebidas (736) volvieron solas: no se dan de baja.
+- 36 fichas de bodegas extranjeras decían "es una bodega chilena, no
+  argentina": reparación scripteada que saca el "no argentina" y el prompt
+  ahora pide describirlas con su país sin esa aclaración.
+
+### Pendiente de Juan
+
+1. Railway → Usage: confirmar que la RAM base bajó a 0,3-0,5 GB (#239). Si no
+   bajó: variable `NODE_OPTIONS=--max-old-space-size=384` en el servicio.
+2. Secrets `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` en GitHub.
+3. Probar el botón de reportes en una ficha de vino.
+
+### Backlog vivo
+
+- Créditos del ciclo que arranca el 16/12: los rankings (/ranking/*) ya tienen
+  título y descripción propios; un texto con IA ahí aporta poco. Candidatos con
+  más impacto: notas de cata/maridaje por línea de vino para las ~500 fichas
+  con más tráfico (con fuentes, mismo método), o FAQ por varietal.
+- ML por API autenticada; SEO sin Search Console desde la nube.
