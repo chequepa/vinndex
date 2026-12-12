@@ -1,6 +1,6 @@
 {
  "_doc": "Actividad de precios por vinoteca. lastPriceChange = última fecha en que la tienda mostró algún precio distinto (o un producto nuevo) respecto del snapshot anterior; firstSeen = primera vez observada; lastCheck = última corrida que la vio. Lo escribe merge-snapshots.mjs (o build-store-activity.mjs --backfill); lo lee build-groups-v2.mjs para marcar ofertas `stale` (sin movimiento en STALE_DAYS) y lib/storeIndex.ts para sacar esas vinotecas del ranking.",
- "updatedAt": "2026-12-10",
+ "updatedAt": "2026-12-12",
  "stores": {
   "romawine-cj": {
    "firstSeen": "2026-07-05",
@@ -13,17 +13,17 @@
   },
   "ambar-selecto": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 230,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 231,
    "compared": 230,
-   "changedLast": 3,
-   "newLast": 0
+   "changedLast": 0,
+   "newLast": 1
   },
   "winenot": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-05",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 612,
    "compared": 612,
    "changedLast": 0,
@@ -31,38 +31,38 @@
   },
   "vinoteca-oculta": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-05",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 1183,
    "compared": 1183,
-   "changedLast": 0,
+   "changedLast": 1,
    "newLast": 0
   },
   "mercado-de-vinos": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 210,
    "compared": 210,
-   "changedLast": 0,
+   "changedLast": 2,
    "newLast": 0
   },
   "1812-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 1233,
-   "compared": 1227,
-   "changedLast": 3,
-   "newLast": 6
+   "lastCheck": "2026-12-12",
+   "offers": 1229,
+   "compared": 1229,
+   "changedLast": 0,
+   "newLast": 0
   },
   "club-jockey": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 619,
    "compared": 619,
-   "changedLast": 0,
+   "changedLast": 1,
    "newLast": 0
   },
   "orujos-vinos": {
@@ -77,7 +77,7 @@
   "enotek": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 2272,
    "compared": 2272,
    "changedLast": 0,
@@ -85,17 +85,17 @@
   },
   "vinoteca-bodega-901": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 389,
-   "compared": 389,
+   "compared": 386,
    "changedLast": 0,
-   "newLast": 0
+   "newLast": 3
   },
   "vinoteca-vito": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-20",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 202,
    "compared": 202,
    "changedLast": 0,
@@ -103,11 +103,11 @@
   },
   "muniz": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 657,
    "compared": 657,
-   "changedLast": 1,
+   "changedLast": 3,
    "newLast": 0
   },
   "frappe": {
@@ -122,7 +122,7 @@
   "vino-aparte": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 310,
    "compared": 310,
    "changedLast": 0,
@@ -130,11 +130,11 @@
   },
   "la-viteca": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-07",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 309,
    "compared": 309,
-   "changedLast": 0,
+   "changedLast": 2,
    "newLast": 0
   },
   "galo-wines": {
@@ -149,7 +149,7 @@
   "enotica": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 222,
    "compared": 222,
    "changedLast": 0,
@@ -157,17 +157,17 @@
   },
   "gobar": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 467,
    "compared": 467,
-   "changedLast": 10,
+   "changedLast": 11,
    "newLast": 0
   },
   "new-vine": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 697,
    "compared": 697,
    "changedLast": 0,
@@ -175,26 +175,26 @@
   },
   "vea": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 5082,
-   "compared": 5081,
-   "changedLast": 12,
-   "newLast": 1
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 5081,
+   "compared": 5072,
+   "changedLast": 15,
+   "newLast": 9
   },
   "tonel-privado": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 611,
-   "compared": 594,
+   "lastCheck": "2026-12-12",
+   "offers": 608,
+   "compared": 608,
    "changedLast": 0,
-   "newLast": 17
+   "newLast": 0
   },
   "wine-boutique": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-02",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 862,
    "compared": 862,
    "changedLast": 0,
@@ -203,7 +203,7 @@
   "la-barrica": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 1378,
    "compared": 1378,
    "changedLast": 0,
@@ -221,7 +221,7 @@
   "cavas-del-pozo": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 1589,
    "compared": 1589,
    "changedLast": 0,
@@ -230,7 +230,7 @@
   "la-14": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 1103,
    "compared": 1103,
    "changedLast": 0,
@@ -239,7 +239,7 @@
   "alpataco": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-26",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 336,
    "compared": 336,
    "changedLast": 0,
@@ -248,7 +248,7 @@
   "tiempo-de-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 209,
    "compared": 209,
    "changedLast": 0,
@@ -257,20 +257,20 @@
   "lar-de-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 361,
-   "compared": 355,
+   "compared": 361,
    "changedLast": 0,
-   "newLast": 6
+   "newLast": 0
   },
   "carrefour": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 1676,
-   "compared": 1675,
-   "changedLast": 102,
-   "newLast": 1
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 1789,
+   "compared": 1602,
+   "changedLast": 19,
+   "newLast": 187
   },
   "cava-andes": {
    "firstSeen": "2026-07-05",
@@ -280,44 +280,44 @@
   },
   "jumbo": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 4476,
-   "compared": 4473,
-   "changedLast": 15,
-   "newLast": 3
+   "compared": 4474,
+   "changedLast": 25,
+   "newLast": 2
   },
   "disco": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 5082,
-   "compared": 5078,
-   "changedLast": 13,
-   "newLast": 4
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 5081,
+   "compared": 5075,
+   "changedLast": 10,
+   "newLast": 6
   },
   "de-barricas": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 2197,
-   "compared": 2197,
-   "changedLast": 3,
+   "lastCheck": "2026-12-12",
+   "offers": 2196,
+   "compared": 2196,
+   "changedLast": 0,
    "newLast": 0
   },
   "bebiendo-estrellas": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 2830,
-   "compared": 2827,
-   "changedLast": 15,
-   "newLast": 3
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 2831,
+   "compared": 2830,
+   "changedLast": 13,
+   "newLast": 1
   },
   "berpic": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-07",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 578,
    "compared": 578,
    "changedLast": 0,
@@ -325,17 +325,17 @@
   },
   "biendevinos": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 1576,
-   "compared": 1576,
-   "changedLast": 14,
-   "newLast": 0
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 1577,
+   "compared": 1575,
+   "changedLast": 5,
+   "newLast": 2
   },
   "romawine": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 3030,
    "compared": 3030,
    "changedLast": 0,
@@ -344,7 +344,7 @@
   "buar": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 1058,
    "compared": 1058,
    "changedLast": 0,
@@ -353,7 +353,7 @@
   "tinto": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-27",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 555,
    "compared": 555,
    "changedLast": 0,
@@ -362,7 +362,7 @@
   "wine-window": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": null,
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 107,
    "compared": 107,
    "changedLast": 0,
@@ -370,17 +370,17 @@
   },
   "el-lagar": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 1342,
    "compared": 1342,
-   "changedLast": 0,
+   "changedLast": 12,
    "newLast": 0
   },
   "vinnovo": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 542,
    "compared": 542,
    "changedLast": 0,
@@ -397,12 +397,12 @@
   },
   "vineria-san-juan": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
-   "offers": 2062,
-   "compared": 2062,
-   "changedLast": 0,
-   "newLast": 0
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 2063,
+   "compared": 2033,
+   "changedLast": 343,
+   "newLast": 30
   },
   "la-masia": {
    "firstSeen": "2026-07-05",
@@ -415,26 +415,26 @@
   },
   "lo-de-granado": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 875,
    "compared": 875,
-   "changedLast": 0,
+   "changedLast": 2,
    "newLast": 0
   },
   "tienda-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
-   "offers": 194,
-   "compared": 194,
+   "lastCheck": "2026-12-12",
+   "offers": 191,
+   "compared": 191,
    "changedLast": 0,
    "newLast": 0
   },
   "rutini": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 182,
    "compared": 182,
    "changedLast": 0,
@@ -452,7 +452,7 @@
   "vinos-directos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 223,
    "compared": 223,
    "changedLast": 0,
@@ -461,16 +461,16 @@
   "grand-cru": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 576,
+   "lastCheck": "2026-12-12",
+   "offers": 575,
    "compared": 575,
-   "changedLast": 8,
-   "newLast": 1
+   "changedLast": 0,
+   "newLast": 0
   },
   "tinte-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-04",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 385,
    "compared": 385,
    "changedLast": 0,
@@ -479,7 +479,7 @@
   "growler-store": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 1676,
    "compared": 1676,
    "changedLast": 0,
@@ -497,7 +497,7 @@
   "aldos-vinoteca": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-05",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 521,
    "compared": 521,
    "changedLast": 0,
@@ -506,38 +506,38 @@
   "rebellion": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 1705,
    "compared": 1705,
-   "changedLast": 1,
+   "changedLast": 0,
    "newLast": 0
   },
   "cava-naon": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 1998,
-   "compared": 1998,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 1997,
+   "compared": 1997,
    "changedLast": 1,
    "newLast": 0
   },
   "antonino": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 382,
-   "compared": 382,
-   "changedLast": 11,
-   "newLast": 0
+   "compared": 381,
+   "changedLast": 3,
+   "newLast": 1
   },
   "bari": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-06",
-   "lastCheck": "2026-12-10",
-   "offers": 3573,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 3595,
    "compared": 3573,
-   "changedLast": 0,
-   "newLast": 0
+   "changedLast": 19,
+   "newLast": 22
   },
   "tres-cumbres": {
    "firstSeen": "2026-07-05",
@@ -551,16 +551,16 @@
   "luckywine": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 656,
    "compared": 656,
-   "changedLast": 1,
+   "changedLast": 0,
    "newLast": 0
   },
   "carlos-barroca": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 1123,
    "compared": 1123,
    "changedLast": 1,
@@ -568,21 +568,21 @@
   },
   "casa-dionisio-caba": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 1694,
-   "compared": 1659,
-   "changedLast": 13,
-   "newLast": 35
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 1707,
+   "compared": 1694,
+   "changedLast": 3,
+   "newLast": 13
   },
   "central-de-vinos": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 1085,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 1076,
    "compared": 1074,
-   "changedLast": 0,
-   "newLast": 11
+   "changedLast": 7,
+   "newLast": 2
   },
   "vino-el-salvador": {
    "firstSeen": "2026-07-05",
@@ -596,7 +596,7 @@
   "caja-delirio": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-02",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 322,
    "compared": 322,
    "changedLast": 0,
@@ -605,7 +605,7 @@
   "the-buma": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-04",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 283,
    "compared": 283,
    "changedLast": 0,
@@ -614,7 +614,7 @@
   "cafayate-wines": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-05",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 538,
    "compared": 538,
    "changedLast": 0,
@@ -622,35 +622,35 @@
   },
   "vinoteca-lanus": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 403,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 409,
    "compared": 403,
-   "changedLast": 4,
-   "newLast": 0
+   "changedLast": 0,
+   "newLast": 6
   },
   "dia": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 224,
-   "compared": 205,
-   "changedLast": 16,
-   "newLast": 19
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 204,
+   "compared": 203,
+   "changedLast": 0,
+   "newLast": 1
   },
   "luigi-bosca": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 68,
    "compared": 68,
-   "changedLast": 1,
+   "changedLast": 0,
    "newLast": 0
   },
   "tienda-wino": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-20",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 191,
    "compared": 191,
    "changedLast": 0,
@@ -658,44 +658,44 @@
   },
   "aroma-de-vid": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-07",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 1081,
    "compared": 1081,
-   "changedLast": 0,
+   "changedLast": 7,
    "newLast": 0
   },
   "vinos-y-spirits": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-11-27",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 205,
    "compared": 205,
-   "changedLast": 0,
+   "changedLast": 94,
    "newLast": 0
   },
   "monaco-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 285,
    "compared": 285,
-   "changedLast": 3,
+   "changedLast": 0,
    "newLast": 0
   },
   "vinicius": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 649,
-   "compared": 644,
+   "compared": 649,
    "changedLast": 0,
-   "newLast": 5
+   "newLast": 0
   },
   "san-rafael-wines": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-22",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 223,
    "compared": 223,
    "changedLast": 0,
@@ -704,7 +704,7 @@
   "rincon-de-vinos": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 200,
    "compared": 200,
    "changedLast": 0,
@@ -722,7 +722,7 @@
   "varietal": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-04",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 54,
    "compared": 54,
    "changedLast": 0,
@@ -731,7 +731,7 @@
   "monteviejo": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-25",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 62,
    "compared": 62,
    "changedLast": 0,
@@ -740,7 +740,7 @@
   "cava-vrava": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-20",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 48,
    "compared": 48,
    "changedLast": 0,
@@ -749,7 +749,7 @@
   "susana-balbo": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-08",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 119,
    "compared": 119,
    "changedLast": 0,
@@ -758,7 +758,7 @@
   "terruno": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-20",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 10,
    "compared": 10,
    "changedLast": 0,
@@ -766,8 +766,8 @@
   },
   "bianchi": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 31,
    "compared": 31,
    "changedLast": 28,
@@ -785,7 +785,7 @@
   "club-vinoteca": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-21",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 22,
    "compared": 22,
    "changedLast": 0,
@@ -812,16 +812,16 @@
   "bonvino": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 525,
-   "compared": 521,
+   "lastCheck": "2026-12-12",
+   "offers": 522,
+   "compared": 522,
    "changedLast": 0,
-   "newLast": 4
+   "newLast": 0
   },
   "cloe-wines": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 360,
    "compared": 360,
    "changedLast": 0,
@@ -830,7 +830,7 @@
   "che-wine": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-13",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 20,
    "compared": 20,
    "changedLast": 0,
@@ -839,7 +839,7 @@
   "fiducia": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-03",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 134,
    "compared": 134,
    "changedLast": 0,
@@ -848,7 +848,7 @@
   "vino-de-martes": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-10-16",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 73,
    "compared": 73,
    "changedLast": 0,
@@ -857,11 +857,11 @@
   "familia-schroeder": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 32,
-   "compared": 31,
+   "lastCheck": "2026-12-12",
+   "offers": 29,
+   "compared": 29,
    "changedLast": 0,
-   "newLast": 1
+   "newLast": 0
   },
   "mundo-vinos-noe": {
    "firstSeen": "2026-07-05",
@@ -875,16 +875,16 @@
   "santa-barrica": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 172,
-   "compared": 152,
-   "changedLast": 1,
-   "newLast": 20
+   "compared": 172,
+   "changedLast": 0,
+   "newLast": 0
   },
   "casa-tukma": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 9,
    "compared": 9,
    "changedLast": 0,
@@ -893,7 +893,7 @@
   "weinert": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-17",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 32,
    "compared": 32,
    "changedLast": 0,
@@ -901,17 +901,17 @@
   },
   "finca-decero": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-02",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 37,
-   "compared": 37,
-   "changedLast": 0,
-   "newLast": 0
+   "compared": 36,
+   "changedLast": 3,
+   "newLast": 1
   },
   "la-enoteca": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 50,
    "compared": 50,
    "changedLast": 0,
@@ -929,7 +929,7 @@
   "crux-cavas": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 71,
    "compared": 71,
    "changedLast": 0,
@@ -938,7 +938,7 @@
   "vinos-de-rios": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-07",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 70,
    "compared": 70,
    "changedLast": 0,
@@ -946,17 +946,17 @@
   },
   "vinosxcaja": {
    "firstSeen": "2026-07-05",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 718,
-   "compared": 717,
-   "changedLast": 10,
-   "newLast": 1
+   "compared": 718,
+   "changedLast": 6,
+   "newLast": 0
   },
   "chakana": {
    "firstSeen": "2026-07-05",
    "lastPriceChange": "2026-12-03",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 28,
    "compared": 28,
    "changedLast": 0,
@@ -1019,7 +1019,7 @@
   "llego-el-vino": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-10-20",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 97,
    "compared": 97,
    "changedLast": 0,
@@ -1028,7 +1028,7 @@
   "herencia-deli-wine": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-12-02",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 681,
    "compared": 681,
    "changedLast": 0,
@@ -1037,16 +1037,16 @@
   "felice-vinos": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
-   "offers": 205,
-   "compared": 205,
+   "lastCheck": "2026-12-12",
+   "offers": 204,
+   "compared": 204,
    "changedLast": 0,
    "newLast": 0
   },
   "patagonian-wines": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 25,
    "compared": 25,
    "changedLast": 0,
@@ -1055,7 +1055,7 @@
   "tradicion-vinos": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 382,
    "compared": 382,
    "changedLast": 0,
@@ -1064,7 +1064,7 @@
   "vitis-boutique": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-12-05",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 10,
    "compared": 10,
    "changedLast": 0,
@@ -1073,7 +1073,7 @@
   "bodega-norton": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-12-03",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 52,
    "compared": 52,
    "changedLast": 0,
@@ -1082,7 +1082,7 @@
   "escorihuela-gascon": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-11-21",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 45,
    "compared": 45,
    "changedLast": 0,
@@ -1091,7 +1091,7 @@
   "bodega-del-fin-del-mundo": {
    "firstSeen": "2026-10-13",
    "lastPriceChange": "2026-11-03",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 21,
    "compared": 21,
    "changedLast": 0,
@@ -1106,25 +1106,25 @@
   "rogeralmacendebebidas": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 957,
    "compared": 957,
-   "changedLast": 1,
+   "changedLast": 0,
    "newLast": 0
   },
   "megawine": {
    "firstSeen": "2026-11-06",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
    "offers": 934,
    "compared": 934,
-   "changedLast": 7,
+   "changedLast": 5,
    "newLast": 0
   },
   "wineglass": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-09",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 803,
    "compared": 803,
    "changedLast": 0,
@@ -1133,16 +1133,16 @@
   "vinosadomicilio": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-30",
-   "lastCheck": "2026-12-10",
-   "offers": 1545,
-   "compared": 1545,
+   "lastCheck": "2026-12-12",
+   "offers": 1543,
+   "compared": 1543,
    "changedLast": 0,
    "newLast": 0
   },
   "vinotecacorcho": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-04",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 174,
    "compared": 174,
    "changedLast": 0,
@@ -1151,25 +1151,25 @@
   "oestewine": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 312,
-   "compared": 311,
+   "compared": 312,
    "changedLast": 0,
-   "newLast": 1
+   "newLast": 0
   },
   "pueyrredonbebidas": {
    "firstSeen": "2026-11-06",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 736,
-   "compared": 736,
-   "changedLast": 1,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 735,
+   "compared": 735,
+   "changedLast": 5,
    "newLast": 0
   },
   "vinotecaelpasaje": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-06",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 81,
    "compared": 81,
    "changedLast": 0,
@@ -1178,7 +1178,7 @@
   "vinotecacheers": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-06",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 70,
    "compared": 70,
    "changedLast": 0,
@@ -1186,35 +1186,35 @@
   },
   "vidoswines": {
    "firstSeen": "2026-11-06",
-   "lastPriceChange": "2026-12-05",
-   "lastCheck": "2026-12-10",
-   "offers": 241,
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 242,
    "compared": 241,
    "changedLast": 0,
-   "newLast": 0
+   "newLast": 1
   },
   "vinotecamisuvas": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 278,
    "compared": 278,
-   "changedLast": 3,
+   "changedLast": 0,
    "newLast": 0
   },
   "bouquetwines": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 136,
-   "compared": 136,
-   "changedLast": 1,
+   "lastCheck": "2026-12-12",
+   "offers": 135,
+   "compared": 135,
+   "changedLast": 0,
    "newLast": 0
   },
   "autorjorgerubio": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-12-02",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 65,
    "compared": 65,
    "changedLast": 0,
@@ -1223,7 +1223,7 @@
   "bodegabrujerias": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-06",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 22,
    "compared": 22,
    "changedLast": 0,
@@ -1232,7 +1232,7 @@
   "familialujanconesa": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-06",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 36,
    "compared": 36,
    "changedLast": 0,
@@ -1241,7 +1241,7 @@
   "bodega1320": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-06",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 10,
    "compared": 10,
    "changedLast": 0,
@@ -1250,7 +1250,7 @@
   "tercervino": {
    "firstSeen": "2026-11-06",
    "lastPriceChange": "2026-11-06",
-   "lastCheck": "2026-12-10",
+   "lastCheck": "2026-12-12",
    "offers": 200,
    "compared": 200,
    "changedLast": 0,
@@ -1258,21 +1258,21 @@
   },
   "ligier": {
    "firstSeen": "2026-11-06",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 4275,
-   "compared": 4227,
-   "changedLast": 73,
-   "newLast": 48
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 3921,
+   "compared": 3853,
+   "changedLast": 206,
+   "newLast": 68
   },
   "fullescabio": {
    "firstSeen": "2026-11-21",
-   "lastPriceChange": "2026-12-10",
-   "lastCheck": "2026-12-10",
-   "offers": 394,
-   "compared": 393,
-   "changedLast": 0,
-   "newLast": 1
+   "lastPriceChange": "2026-12-12",
+   "lastCheck": "2026-12-12",
+   "offers": 395,
+   "compared": 395,
+   "changedLast": 1,
+   "newLast": 0
   }
  }
 }
