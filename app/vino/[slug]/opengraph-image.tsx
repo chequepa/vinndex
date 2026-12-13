@@ -157,7 +157,7 @@ export default async function VinoOgImage({
                     lineHeight: 1,
                   }}
                 >
-                  {savingsPct}%
+                  {`${savingsPct}%`}
                 </div>
                 <div
                   style={{ fontSize: 18, opacity: 0.7, marginTop: 4 }}
