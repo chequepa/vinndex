@@ -1,22 +1,29 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { Fraunces, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { CompareFloatingButton } from "@/components/Compare";
 import { BasketFloatingButton } from "@/components/Basket";
 import { Analytics } from "@/components/Analytics";
 
-const fraunces = Fraunces({
-  subsets: ["latin"],
+// Fuentes locales (variables, subset latin) en vez de next/font/google: el
+// build en Railway bajaba Inter de Google Fonts y desde el 15/12 Turbopack
+// no la resolvía ("next/font/google queries have exactly one entry"), así
+// que fallaban los deploys diarios y el sitio quedaba con precios viejos.
+// Mismos nombres de variable CSS, así que no cambia ningún estilo.
+const fraunces = localFont({
+  src: [
+    { path: "./fonts/fraunces-latin-wght-normal.woff2", weight: "100 900", style: "normal" },
+    { path: "./fonts/fraunces-latin-wght-italic.woff2", weight: "100 900", style: "italic" },
+  ],
   variable: "--font-fraunces",
-  weight: ["400", "500", "600", "700", "900"],
-  style: ["normal", "italic"],
+  display: "swap",
 });
 
-const inter = Inter({
-  subsets: ["latin"],
+const inter = localFont({
+  src: [{ path: "./fonts/inter-latin-wght-normal.woff2", weight: "100 900", style: "normal" }],
   variable: "--font-inter",
-  weight: ["400", "500", "600", "700", "800", "900"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
