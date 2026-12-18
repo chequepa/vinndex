@@ -3,6 +3,11 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { notFound, permanentRedirect } from "next/navigation";
 import { FavoriteButton } from "@/components/Favorites";
+import { SourcedNote } from "@/components/SourcedNote";
+import wineNotesJson from "@/data/wine-notes.json";
+
+/** Notas escritas por scripts/wine-notes.mjs (Claude + búsqueda web, con fuentes). */
+const wineNotes = (wineNotesJson as { notes: Record<string, { texto: string; fuentes: string[] }> }).notes;
 import { WineImage } from "@/components/WineImage";
 import { ShareButtons } from "@/components/ShareButtons";
 import { ViewTracker } from "@/components/RecentlyViewed";
@@ -1257,6 +1262,16 @@ export default async function Vino({ params }: Params) {
         {priceSeries.length >= 2 && (
           <section className="mt-14 pt-10 border-t border-ink/10">
             <PriceHistoryChart series={priceSeries} />
+          </section>
+        )}
+
+        {wineNotes[group.groupSlug] && (
+          <section className="mt-14 pt-10 border-t border-ink/10">
+            <h2 className="display text-2xl font-semibold text-ink">Sobre este vino</h2>
+            <SourcedNote
+              texto={wineNotes[group.groupSlug].texto}
+              fuentes={wineNotes[group.groupSlug].fuentes}
+            />
           </section>
         )}
 

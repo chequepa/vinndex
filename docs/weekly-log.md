@@ -259,3 +259,44 @@ el 12/11 y Juan la reactivó el 21/11.
   más impacto: notas de cata/maridaje por línea de vino para las ~500 fichas
   con más tráfico (con fuentes, mismo método), o FAQ por varietal.
 - ML por API autenticada; SEO sin Search Console desde la nube.
+
+---
+
+## 2026-12-18 (viernes)
+
+### Números
+
+| | valor |
+|---|---|
+| tiendas (snapshot) | 127 · en cero: sólo mercado-libre |
+| fichas (grupos) | 30.942 · multi-tienda 6.304 |
+| ofertas en fichas | 87.934 |
+| data/snapshot.json | 56,1 MB local (estable) |
+| corridas de Actions (7 días) | todas OK: daily-scrape 7, sommelier 14, fichas 7, vinotecas nuevas 1 |
+| reportes de usuarios / votos | 0 |
+| textos con IA | bodegas 863 (325 sin datos) · varietal/región 31 |
+| gasto de API, ciclo desde 16/12 | US$4,89 (sommelier) al arrancar el repaso |
+
+### Qué se hizo
+
+- Mergeado #249 (vet semanal, 0 altas).
+- Entraron fuera del repaso (otra sesión): 543ed1d (imagen OG sin error de
+  display:flex + MALLOC_ARENA_MAX=2) y 5cbad4e (fuentes Inter/Fraunces con
+  next/font/local, el build ya no depende de Google Fonts).
+- Nuevo: notas con fuentes en las fichas de vino ("Sobre este vino"),
+  scripts/wine-notes.mjs, mismo método y salvaguardas que las fichas de
+  bodega. ~4.000 fichas con 3+ vinotecas, de más a menos comparadas; corre
+  en bodega-notes.yml, 40 por día con tope de US$5 por corrida (variables
+  WINE_NOTES_MAX / WINE_NOTES_RUN_USD).
+
+### Pendiente de Juan
+
+1. Railway → Usage: confirmar que la RAM base bajó (0,3-0,5 GB esperado).
+2. Secrets de Upstash en GitHub.
+3. Probar el botón de reportes en una ficha de vino.
+
+### Backlog vivo
+
+- Revisar el viernes que viene 5 notas de vino al azar (precisión, fuentes) y
+  el ritmo de gasto; si la calidad es buena y sobran créditos, subir a 80/día.
+- ML por API autenticada; SEO sin Search Console desde la nube.
