@@ -65,9 +65,18 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/facet-notes.mjs
 
+      # Notas de las fichas de vino más comparadas (scripts/wine-notes.mjs).
+      # ~4.000 fichas con 3+ vinotecas: 40 por día, tope US$5 por corrida.
+      - name: Notas de vino
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WINE_NOTES_MAX: ${{ vars.WINE_NOTES_MAX || '40' }}
+          WINE_NOTES_RUN_USD: ${{ vars.WINE_NOTES_RUN_USD || '5' }}
+        run: node scripts/wine-notes.mjs
+
       - name: Commit + push si cambió
         run: |
-          git add data/bodega-notes.json data/facet-notes.json
+          git add data/bodega-notes.json data/facet-notes.json data/wine-notes.json
           if git diff --staged --quiet; then
             echo "sin cambios"
             exit 0
