@@ -1,6 +1,6 @@
 {
  "_doc": "Catálogo de vinos v2 — (bodega, línea, varietal) con conocimiento por línea: aliases y qué parajes/tiers NO distinguen. Generado por build-wine-catalog.mjs (minado + validación LLM, cache en catalog-llm-cache.json). CURABLE A MANO: las correcciones humanas sobreviven — el builder sólo agrega entradas nuevas, no pisa existentes.",
- "generatedAt": "2026-12-20T13:11:32.720Z",
+ "generatedAt": "2026-12-21T15:58:33.606Z",
  "wines": [
   {
    "id": "catena-zapata-malbec-argentino-malbec-tinto",
@@ -50,6 +50,19 @@
    "storeCount": 6
   },
   {
+   "id": "el-enemigo-malbec-malbec-tinto",
+   "bodega": "El Enemigo",
+   "linea": "Malbec",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 53,
+   "storeCount": 47
+  },
+  {
    "id": "rutini-trumpeter-malbec-tinto",
    "bodega": "Rutini",
    "linea": "Trumpeter",
@@ -63,19 +76,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 3
-  },
-  {
-   "id": "el-enemigo-malbec-malbec-tinto",
-   "bodega": "El Enemigo",
-   "linea": "Malbec",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 53,
-   "storeCount": 47
   },
   {
    "id": "rutini-coleccion-malbec-tinto",
@@ -283,6 +283,22 @@
    "storeCount": 26
   },
   {
+   "id": "catena-zapata-saint-felicien-cabernet-franc-tinto",
+   "bodega": "Catena Zapata",
+   "linea": "Saint Felicien",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "catena zapata",
+    "felicien saint"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "salentein-reserva-malbec-tinto",
    "bodega": "Salentein",
    "linea": "Reserva",
@@ -313,35 +329,6 @@
    "storeCount": 26
   },
   {
-   "id": "catena-zapata-saint-felicien-cabernet-franc-tinto",
-   "bodega": "Catena Zapata",
-   "linea": "Saint Felicien",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "catena zapata",
-    "felicien saint"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "luca-luca-malbec-tinto",
-   "bodega": "Luca",
-   "linea": "Luca",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 40,
-   "storeCount": 28
-  },
-  {
    "id": "catena-zapata-nicasia-blendmalbec-tinto",
    "bodega": "Catena Zapata",
    "linea": "Nicasia",
@@ -355,6 +342,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 29,
    "storeCount": 22
+  },
+  {
+   "id": "luca-luca-malbec-tinto",
+   "bodega": "Luca",
+   "linea": "Luca",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 40,
+   "storeCount": 28
   },
   {
    "id": "catena-zapata-nicola-bonarda-tinto",
@@ -494,21 +494,6 @@
    "storeCount": 24
   },
   {
-   "id": "salentein-numina-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Numina",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "numina"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 44,
-   "storeCount": 23
-  },
-  {
    "id": "trapiche-gran-medalla-malbec-tinto",
    "bodega": "Trapiche",
    "linea": "Gran Medalla",
@@ -552,6 +537,21 @@
    ],
    "offerCount": 28,
    "storeCount": 21
+  },
+  {
+   "id": "salentein-numina-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Numina",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "numina"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 44,
+   "storeCount": 23
   },
   {
    "id": "catena-zapata-angelica-zapata-malbec-alta-malbec-tinto",
@@ -699,6 +699,21 @@
    "storeCount": 28
   },
   {
+   "id": "salentein-primus-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Primus",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "primus"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 29,
+   "storeCount": 21
+  },
+  {
    "id": "catena-zapata-saint-felicien-cabernet-tinto",
    "bodega": "Catena Zapata",
    "linea": "Saint Felicien",
@@ -746,21 +761,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 46,
    "storeCount": 29
-  },
-  {
-   "id": "salentein-primus-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Primus",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "primus"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 29,
-   "storeCount": 21
   },
   {
    "id": "rutini-felipe-cabernetmalbec-tinto",
@@ -851,21 +851,6 @@
    "storeCount": 2
   },
   {
-   "id": "rutini-trumpeter-chardonnay",
-   "bodega": "Rutini",
-   "linea": "Trumpeter",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "trumpeter"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 2
-  },
-  {
    "id": "catena-zapata-saint-felicien-pinot-noir-tinto",
    "bodega": "Catena Zapata",
    "linea": "Saint Felicien",
@@ -943,6 +928,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 58,
    "storeCount": 23
+  },
+  {
+   "id": "rutini-trumpeter-chardonnay",
+   "bodega": "Rutini",
+   "linea": "Trumpeter",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "trumpeter"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 2
   },
   {
    "id": "san-pedro-de-yacochuya-malbec-malbec-tinto",
@@ -1297,6 +1297,21 @@
    "storeCount": 25
   },
   {
+   "id": "zuccardi-serie-a-bonarda-tinto",
+   "bodega": "Zuccardi",
+   "linea": "Serie A",
+   "varietal": "bonarda",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "serie"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 19,
+   "storeCount": 18
+  },
+  {
    "id": "catena-zapata-saint-felicien-rosado",
    "bodega": "Catena Zapata",
    "linea": "Saint Felicien",
@@ -1432,21 +1447,6 @@
    "storeCount": 20
   },
   {
-   "id": "zuccardi-serie-a-bonarda-tinto",
-   "bodega": "Zuccardi",
-   "linea": "Serie A",
-   "varietal": "bonarda",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "serie"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 19,
-   "storeCount": 18
-  },
-  {
    "id": "pulenta-estate-gran-corte-blend",
    "bodega": "Pulenta Estate",
    "linea": "Gran Corte",
@@ -1462,6 +1462,21 @@
    ],
    "offerCount": 24,
    "storeCount": 19
+  },
+  {
+   "id": "salentein-primus-pinot-noir-tinto",
+   "bodega": "Salentein",
+   "linea": "Primus",
+   "varietal": "pinot noir",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "primus"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 17,
+   "storeCount": 17
   },
   {
    "id": "bodega-yacochuya-coquena-torrontes-torrontes",
@@ -1533,6 +1548,21 @@
    "storeCount": 20
   },
   {
+   "id": "araucana-rio-de-los-ciervos-malbec-tinto",
+   "bodega": "Araucana",
+   "linea": "Río de los Ciervos",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "ciervos rio"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 18,
+   "storeCount": 17
+  },
+  {
    "id": "cruzat-cuvee-espumante-nature",
    "bodega": "Cruzat",
    "linea": "Cuvée",
@@ -1561,21 +1591,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 16,
    "storeCount": 15
-  },
-  {
-   "id": "salentein-primus-pinot-noir-tinto",
-   "bodega": "Salentein",
-   "linea": "Primus",
-   "varietal": "pinot noir",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "primus"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 17,
-   "storeCount": 17
   },
   {
    "id": "bodega-yacochuya-coquena-tannat-tannat-tinto",
@@ -1819,21 +1834,6 @@
    "storeCount": 16
   },
   {
-   "id": "araucana-rio-de-los-ciervos-malbec-tinto",
-   "bodega": "Araucana",
-   "linea": "Río de los Ciervos",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "ciervos rio"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 18,
-   "storeCount": 17
-  },
-  {
    "id": "zuccardi-serie-a-torrontes",
    "bodega": "Zuccardi",
    "linea": "Serie A",
@@ -1874,6 +1874,21 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 17,
+   "storeCount": 16
+  },
+  {
+   "id": "atamisque-serbal-cabernet-franc-tinto",
+   "bodega": "Atamisque",
+   "linea": "Serbal",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "serbal"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 16,
    "storeCount": 16
   },
   {
@@ -1981,32 +1996,21 @@
    "storeCount": 14
   },
   {
-   "id": "atamisque-serbal-cabernet-franc-tinto",
-   "bodega": "Atamisque",
-   "linea": "Serbal",
-   "varietal": "cabernet franc",
+   "id": "el-esteco-don-david-malbec-tinto",
+   "bodega": "El Esteco",
+   "linea": "Don David",
+   "varietal": "malbec",
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "serbal"
+    "david don",
+    "david don est",
+    "david don lt"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 16,
-   "storeCount": 16
-  },
-  {
-   "id": "cuchillo-de-palo-cuchillo-de-palo-cabernet-franc-cabernet-franc-tinto",
-   "bodega": "Cuchillo de Palo",
-   "linea": "Cuchillo de Palo Cabernet Franc",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 14,
-   "storeCount": 14
+   "offerCount": 64,
+   "storeCount": 15
   },
   {
    "id": "escorihuela-escorihuela-gascon-cabernet-tinto",
@@ -2155,21 +2159,17 @@
    "storeCount": 19
   },
   {
-   "id": "el-esteco-don-david-malbec-tinto",
-   "bodega": "El Esteco",
-   "linea": "Don David",
-   "varietal": "malbec",
+   "id": "cuchillo-de-palo-cuchillo-de-palo-cabernet-franc-cabernet-franc-tinto",
+   "bodega": "Cuchillo de Palo",
+   "linea": "Cuchillo de Palo Cabernet Franc",
+   "varietal": "cabernet franc",
    "color": "tinto",
    "dulzor": null,
-   "lineAliases": [
-    "david don",
-    "david don est",
-    "david don lt"
-   ],
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 64,
-   "storeCount": 15
+   "offerCount": 14,
+   "storeCount": 14
   },
   {
    "id": "el-esteco-blend-de-extremos-blendmalbec-tinto",
@@ -2603,22 +2603,19 @@
    "storeCount": 7
   },
   {
-   "id": "rutini-trumpeter",
-   "bodega": "Rutini",
-   "linea": "Trumpeter",
-   "varietal": null,
-   "color": null,
+   "id": "familia-gascon-roble-malbec-tinto",
+   "bodega": "Familia Gascón",
+   "linea": "Roble",
+   "varietal": "malbec",
+   "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "reserve trumpeter",
-    "trumpeter"
+    "roble"
    ],
    "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "reserva"
-   ],
-   "offerCount": 14,
-   "storeCount": 6
+   "tiersNoDistinguen": [],
+   "offerCount": 18,
+   "storeCount": 13
   },
   {
    "id": "susana-balbo-crios-malbec-tinto",
@@ -2691,19 +2688,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 15,
    "storeCount": 14
-  },
-  {
-   "id": "familia-gascon-cabernet-sauvignon-cabernet-tinto",
-   "bodega": "Familia Gascón",
-   "linea": "Cabernet Sauvignon",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 12,
-   "storeCount": 12
   },
   {
    "id": "catena-zapata-dv-catena-la-piramide-cabernet-tinto",
@@ -2834,21 +2818,6 @@
    "storeCount": 11
   },
   {
-   "id": "familia-gascon-roble-malbec-tinto",
-   "bodega": "Familia Gascón",
-   "linea": "Roble",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "roble"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 18,
-   "storeCount": 13
-  },
-  {
    "id": "trapiche-medalla-cabernet-tinto",
    "bodega": "Trapiche",
    "linea": "Medalla",
@@ -2877,6 +2846,24 @@
    "tiersNoDistinguen": [],
    "offerCount": 15,
    "storeCount": 10
+  },
+  {
+   "id": "rutini-trumpeter",
+   "bodega": "Rutini",
+   "linea": "Trumpeter",
+   "varietal": null,
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "reserve trumpeter",
+    "trumpeter"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "reserva"
+   ],
+   "offerCount": 14,
+   "storeCount": 6
   },
   {
    "id": "cuvelier-los-andes-grand-vin-cabernet-franc-tinto",
@@ -3027,6 +3014,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 16,
    "storeCount": 13
+  },
+  {
+   "id": "familia-gascon-cabernet-sauvignon-cabernet-tinto",
+   "bodega": "Familia Gascón",
+   "linea": "Cabernet Sauvignon",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 12,
+   "storeCount": 12
   },
   {
    "id": "otronia-45-rugientes-merlot-merlot-tinto",
@@ -3205,6 +3205,19 @@
    "storeCount": 8
   },
   {
+   "id": "catalpa-catalpa-malbec-tinto",
+   "bodega": "Catalpa",
+   "linea": "Catalpa",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 17,
+   "storeCount": 17
+  },
+  {
    "id": "argento-single-vineyard-malbec-tinto",
    "bodega": "Argento",
    "linea": "Single Vineyard",
@@ -3323,19 +3336,17 @@
    "storeCount": 5
   },
   {
-   "id": "salentein-killka-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Killka",
-   "varietal": "malbec",
-   "color": "tinto",
+   "id": "otronia-otronia-chardonnay-chardonnay",
+   "bodega": "Otronia",
+   "linea": "Otronia Chardonnay",
+   "varietal": "chardonnay",
+   "color": null,
    "dulzor": null,
-   "lineAliases": [
-    "killka"
-   ],
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 15,
-   "storeCount": 14
+   "offerCount": 12,
+   "storeCount": 10
   },
   {
    "id": "zuccardi-poligonos-sauvignon-blanc-blanco",
@@ -3384,19 +3395,6 @@
    "storeCount": 14
   },
   {
-   "id": "luigi-bosca-sauvignon-blanc-sauvignon-blanc-blanco",
-   "bodega": "Luigi Bosca",
-   "linea": "Sauvignon Blanc",
-   "varietal": "sauvignon blanc",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 6
-  },
-  {
    "id": "bodega-bianchi-particular-merlot-merlot-tinto",
    "bodega": "Bodega Bianchi",
    "linea": "Particular Merlot",
@@ -3410,19 +3408,19 @@
    "storeCount": 12
   },
   {
-   "id": "nieto-senetiner-emilia-malbec-tinto",
-   "bodega": "Nieto Senetiner",
-   "linea": "Emilia",
+   "id": "salentein-killka-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Killka",
    "varietal": "malbec",
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "emilia"
+    "killka"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 15,
-   "storeCount": 13
+   "storeCount": 14
   },
   {
    "id": "catena-zapata-nicasia-grand-blend-blend",
@@ -3533,6 +3531,49 @@
    "storeCount": 13
   },
   {
+   "id": "luigi-bosca-sauvignon-blanc-sauvignon-blanc-blanco",
+   "bodega": "Luigi Bosca",
+   "linea": "Sauvignon Blanc",
+   "varietal": "sauvignon blanc",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 7,
+   "storeCount": 6
+  },
+  {
+   "id": "salentein-numina-syrah-tinto",
+   "bodega": "Salentein",
+   "linea": "Numina",
+   "varietal": "syrah",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "numina"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
+   "storeCount": 9
+  },
+  {
+   "id": "nieto-senetiner-emilia-malbec-tinto",
+   "bodega": "Nieto Senetiner",
+   "linea": "Emilia",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "emilia"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 15,
+   "storeCount": 13
+  },
+  {
    "id": "las-perdices-ala-colorada-cabernet-franc-tinto",
    "bodega": "Las Perdices",
    "linea": "Ala Colorada",
@@ -3546,36 +3587,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 5
-  },
-  {
-   "id": "luca-syrah-double-select-syrah-tinto",
-   "bodega": "Luca",
-   "linea": "Syrah Double Select",
-   "varietal": "syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "double select"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 15,
-   "storeCount": 14
-  },
-  {
-   "id": "tikal-jubilo",
-   "bodega": "Tikal",
-   "linea": "Júbilo",
-   "varietal": null,
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "jubilo"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 9
   },
   {
    "id": "domaine-nico-grand-mere-pinot-noir-tinto",
@@ -3625,21 +3636,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 14,
    "storeCount": 10
-  },
-  {
-   "id": "salentein-puramun-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Puramun",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "puramun"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 14,
-   "storeCount": 13
   },
   {
    "id": "el-esteco-blend-de-extremos-blendtorrontes",
@@ -3701,19 +3697,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 20,
    "storeCount": 9
-  },
-  {
-   "id": "catalpa-catalpa-malbec-tinto",
-   "bodega": "Catalpa",
-   "linea": "Catalpa",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 17,
-   "storeCount": 17
   },
   {
    "id": "catalpa-catalpa-cabernet-franc-tinto",
@@ -3862,21 +3845,6 @@
    "storeCount": 8
   },
   {
-   "id": "humberto-canale-estate-malbec-tinto",
-   "bodega": "Humberto Canale",
-   "linea": "Estate",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "estate"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 14,
-   "storeCount": 13
-  },
-  {
    "id": "mil-demonios-samurai-malbec-tinto",
    "bodega": "Mil Demonios",
    "linea": "Samurai",
@@ -3890,19 +3858,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 9,
    "storeCount": 9
-  },
-  {
-   "id": "otronia-otronia-chardonnay-chardonnay",
-   "bodega": "Otronia",
-   "linea": "Otronia Chardonnay",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 12,
-   "storeCount": 10
   },
   {
    "id": "nieto-senetiner-malbec-malbec-tinto",
@@ -4002,21 +3957,6 @@
    "storeCount": 9
   },
   {
-   "id": "escorihuela-gascon-gascon-cabernet-franc-tinto",
-   "bodega": "Escorihuela Gascón",
-   "linea": "Gascon",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "gascon"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 9
-  },
-  {
    "id": "escorihuela-gascon-gascon-sauvignon-blanc-blanco",
    "bodega": "Escorihuela Gascón",
    "linea": "Gascon",
@@ -4062,21 +4002,6 @@
    "storeCount": 11
   },
   {
-   "id": "salentein-numina-syrah-tinto",
-   "bodega": "Salentein",
-   "linea": "Numina",
-   "varietal": "syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "numina"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 9
-  },
-  {
    "id": "la-poderosa-la-poderosa-malbec-malbec-tinto",
    "bodega": "La Poderosa",
    "linea": "La Poderosa Malbec",
@@ -4090,6 +4015,21 @@
    "storeCount": 8
   },
   {
+   "id": "luca-syrah-double-select-syrah-tinto",
+   "bodega": "Luca",
+   "linea": "Syrah Double Select",
+   "varietal": "syrah",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "double select"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 15,
+   "storeCount": 14
+  },
+  {
    "id": "pulenta-estate-gran-pulenta-pinot-noir-tinto",
    "bodega": "Pulenta Estate",
    "linea": "Gran Pulenta",
@@ -4101,6 +4041,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 9,
    "storeCount": 8
+  },
+  {
+   "id": "tikal-jubilo",
+   "bodega": "Tikal",
+   "linea": "Júbilo",
+   "varietal": null,
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "jubilo"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 11,
+   "storeCount": 9
   },
   {
    "id": "zuccardi-poligonos-verdejo",
@@ -4161,6 +4116,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 8,
    "storeCount": 8
+  },
+  {
+   "id": "salentein-puramun-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Puramun",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "puramun"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 14,
+   "storeCount": 13
   },
   {
    "id": "catena-zapata-dv-catena-adrianna-malbec-tinto",
@@ -4391,6 +4361,21 @@
    "storeCount": 11
   },
   {
+   "id": "humberto-canale-estate-malbec-tinto",
+   "bodega": "Humberto Canale",
+   "linea": "Estate",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "estate"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 14,
+   "storeCount": 13
+  },
+  {
    "id": "vina-cobos-vinculum-malbec-tinto",
    "bodega": "Viña Cobos",
    "linea": "Vinculum",
@@ -4435,21 +4420,6 @@
    "storeCount": 2
   },
   {
-   "id": "la-posta-armando-bonarda-tinto",
-   "bodega": "La Posta",
-   "linea": "Armando",
-   "varietal": "bonarda",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "armando"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 13,
-   "storeCount": 12
-  },
-  {
    "id": "rutini-trumpeter-blend",
    "bodega": "Rutini",
    "linea": "Trumpeter",
@@ -4482,21 +4452,6 @@
    ],
    "offerCount": 16,
    "storeCount": 14
-  },
-  {
-   "id": "el-esteco-tardio-torrontes-dulce",
-   "bodega": "El Esteco",
-   "linea": "Tardío",
-   "varietal": "torrontes",
-   "color": null,
-   "dulzor": "dulce",
-   "lineAliases": [
-    "tardio"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 9,
-   "storeCount": 9
   },
   {
    "id": "cadus-appellation-tupungato-malbec-tinto",
@@ -4557,6 +4512,21 @@
    "storeCount": 8
   },
   {
+   "id": "escorihuela-gascon-gascon-cabernet-franc-tinto",
+   "bodega": "Escorihuela Gascón",
+   "linea": "Gascon",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "gascon"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
+   "storeCount": 9
+  },
+  {
    "id": "monteviejo-lindaflor-malbec-tinto",
    "bodega": "Monteviejo",
    "linea": "Lindaflor",
@@ -4583,23 +4553,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 11,
    "storeCount": 10
-  },
-  {
-   "id": "salentein-block-pyros-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Block Pyros",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "block pyros"
-   ],
-   "parajesNoDistinguen": [
-    "single vineyard"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 7
   },
   {
    "id": "salentein-pyros-special-blend",
@@ -4630,21 +4583,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 7,
    "storeCount": 6
-  },
-  {
-   "id": "catena-zapata-saint-felicien-syrah-tinto",
-   "bodega": "Catena Zapata",
-   "linea": "Saint Felicien",
-   "varietal": "syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "felicien saint"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 9
   },
   {
    "id": "pulenta-estate-gran-pulenta-cabernet-tinto",
@@ -4760,6 +4698,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 10,
    "storeCount": 10
+  },
+  {
+   "id": "los-intocables-los-intocables-malbec-malbec-tinto",
+   "bodega": "Los Intocables",
+   "linea": "Los Intocables Malbec",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 8,
+   "storeCount": 8
   },
   {
    "id": "araucana-rio-de-los-ciervos-pinot-noir-tinto",
@@ -5087,6 +5038,21 @@
    "storeCount": 9
   },
   {
+   "id": "la-posta-armando-bonarda-tinto",
+   "bodega": "La Posta",
+   "linea": "Armando",
+   "varietal": "bonarda",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "armando"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 13,
+   "storeCount": 12
+  },
+  {
    "id": "santa-julia-chenin-dulce-natural-chenin-dulce",
    "bodega": "Santa Julia",
    "linea": "Chenin Dulce Natural",
@@ -5163,17 +5129,19 @@
    "storeCount": 10
   },
   {
-   "id": "nieto-senetiner-cabernet-sauvignon-cabernet-tinto",
-   "bodega": "Nieto Senetiner",
-   "linea": "Cabernet Sauvignon",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
+   "id": "el-esteco-tardio-torrontes-dulce",
+   "bodega": "El Esteco",
+   "linea": "Tardío",
+   "varietal": "torrontes",
+   "color": null,
+   "dulzor": "dulce",
+   "lineAliases": [
+    "tardio"
+   ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 2
+   "offerCount": 9,
+   "storeCount": 9
   },
   {
    "id": "mosquita-muerta-blend-de-blancas-blend",
@@ -5266,6 +5234,19 @@
    "storeCount": 4
   },
   {
+   "id": "mendel-cabernet-sauvignon-cabernet-tinto",
+   "bodega": "Mendel",
+   "linea": "Cabernet Sauvignon",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 9,
+   "storeCount": 8
+  },
+  {
    "id": "las-perdices-don-juan",
    "bodega": "Las Perdices",
    "linea": "Don Juan",
@@ -5282,6 +5263,23 @@
    "storeCount": 4
   },
   {
+   "id": "salentein-block-pyros-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Block Pyros",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "block pyros"
+   ],
+   "parajesNoDistinguen": [
+    "single vineyard"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 7,
+   "storeCount": 7
+  },
+  {
    "id": "la-linda-finca-la-linda-malbec-tinto",
    "bodega": "La Linda",
    "linea": "Finca La Linda",
@@ -5295,6 +5293,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 13,
    "storeCount": 11
+  },
+  {
+   "id": "nieto-senetiner-cabernet-sauvignon-cabernet-tinto",
+   "bodega": "Nieto Senetiner",
+   "linea": "Cabernet Sauvignon",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 2
   },
   {
    "id": "escorihuela-gascon-gascon-rosado",
@@ -5316,21 +5327,19 @@
    "storeCount": 5
   },
   {
-   "id": "trapiche-gran-medalla-cabernet-franc-tinto",
-   "bodega": "Trapiche",
-   "linea": "Gran Medalla",
-   "varietal": "cabernet franc",
+   "id": "catena-zapata-saint-felicien-syrah-tinto",
+   "bodega": "Catena Zapata",
+   "linea": "Saint Felicien",
+   "varietal": "syrah",
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "medalla"
+    "felicien saint"
    ],
    "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "gran"
-   ],
+   "tiersNoDistinguen": [],
    "offerCount": 11,
-   "storeCount": 10
+   "storeCount": 9
   },
   {
    "id": "un-mundo-chiquito-malbec-malbec-tinto",
@@ -5359,6 +5368,22 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 3
+  },
+  {
+   "id": "catena-zapata-saint-felicien-sauvignon-blanc-blanco",
+   "bodega": "Catena Zapata",
+   "linea": "Saint Felicien",
+   "varietal": "sauvignon blanc",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "catena zapata",
+    "felicien saint"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
   },
   {
    "id": "zaha-zaha-semillon-semillon",
@@ -5513,19 +5538,6 @@
    "storeCount": 10
   },
   {
-   "id": "los-intocables-los-intocables-malbec-malbec-tinto",
-   "bodega": "Los Intocables",
-   "linea": "Los Intocables Malbec",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 8,
-   "storeCount": 8
-  },
-  {
    "id": "las-perdices-exploracion-albarino",
    "bodega": "Las Perdices",
    "linea": "Exploración",
@@ -5539,21 +5551,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 10,
    "storeCount": 8
-  },
-  {
-   "id": "las-perdices-reserva-pinot-noir-pinot-noir-tinto",
-   "bodega": "Las Perdices",
-   "linea": "Reserva Pinot Noir",
-   "varietal": "pinot noir",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "reserva"
-   ],
-   "offerCount": 5,
-   "storeCount": 5
   },
   {
    "id": "casa-de-herrero-casa-de-herrero-cabernet-franc-cabernet-franc-tinto",
@@ -5608,6 +5605,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 14,
    "storeCount": 10
+  },
+  {
+   "id": "salentein-portillo-cabernet-tinto",
+   "bodega": "Salentein",
+   "linea": "Portillo",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "portillo"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 8,
+   "storeCount": 8
   },
   {
    "id": "catalpa-catalpa-pinot-noir-tinto",
@@ -5798,23 +5810,6 @@
    "storeCount": 7
   },
   {
-   "id": "etchart-terroir-de-altura-malbec-tinto",
-   "bodega": "Etchart",
-   "linea": "Terroir de Altura",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "altura terroir"
-   ],
-   "parajesNoDistinguen": [
-    "cafayate"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 13,
-   "storeCount": 8
-  },
-  {
    "id": "las-perdices-reserva-cabernet-sauvignon-cabernet-tinto",
    "bodega": "Las Perdices",
    "linea": "Reserva Cabernet Sauvignon",
@@ -5916,19 +5911,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 31,
    "storeCount": 10
-  },
-  {
-   "id": "atamisque-malbec-malbec-tinto",
-   "bodega": "Atamisque",
-   "linea": "Malbec",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 4
   },
   {
    "id": "animal-malbec-malbec-tinto",
@@ -6147,19 +6129,6 @@
    "storeCount": 5
   },
   {
-   "id": "mendel-cabernet-sauvignon-cabernet-tinto",
-   "bodega": "Mendel",
-   "linea": "Cabernet Sauvignon",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 9,
-   "storeCount": 8
-  },
-  {
    "id": "rutini-encuentro-barrel-blend-blend",
    "bodega": "Rutini",
    "linea": "Encuentro Barrel Blend",
@@ -6187,6 +6156,23 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 12,
+   "storeCount": 10
+  },
+  {
+   "id": "trapiche-gran-medalla-cabernet-franc-tinto",
+   "bodega": "Trapiche",
+   "linea": "Gran Medalla",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "medalla"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "gran"
+   ],
+   "offerCount": 11,
    "storeCount": 10
   },
   {
@@ -6231,22 +6217,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 11,
    "storeCount": 11
-  },
-  {
-   "id": "catena-zapata-saint-felicien-sauvignon-blanc-blanco",
-   "bodega": "Catena Zapata",
-   "linea": "Saint Felicien",
-   "varietal": "sauvignon blanc",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "catena zapata",
-    "felicien saint"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "chandon-cuvee-reserve-blanc-de-noirs-blanco",
@@ -6386,6 +6356,21 @@
    "storeCount": 8
   },
   {
+   "id": "las-perdices-reserva-pinot-noir-pinot-noir-tinto",
+   "bodega": "Las Perdices",
+   "linea": "Reserva Pinot Noir",
+   "varietal": "pinot noir",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "reserva"
+   ],
+   "offerCount": 5,
+   "storeCount": 5
+  },
+  {
    "id": "veuve-clicquot-brut-ice-jacket-espumante-brut",
    "bodega": "Veuve Clicquot",
    "linea": "Brut Ice Jacket",
@@ -6502,21 +6487,6 @@
    "storeCount": 9
   },
   {
-   "id": "salentein-portillo-cabernet-tinto",
-   "bodega": "Salentein",
-   "linea": "Portillo",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "portillo"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 8,
-   "storeCount": 8
-  },
-  {
    "id": "escorihuela-gascon-gascon-pinot-noir-tinto",
    "bodega": "Escorihuela Gascón",
    "linea": "Gascon",
@@ -6620,19 +6590,6 @@
    "storeCount": 7
   },
   {
-   "id": "domaine-bousquet-reserva-malbec-tinto",
-   "bodega": "Domaine Bousquet",
-   "linea": "Reserva",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 4
-  },
-  {
    "id": "zuccardi-serie-a-chardonnayviognier",
    "bodega": "Zuccardi",
    "linea": "Serie A",
@@ -6646,6 +6603,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 18,
    "storeCount": 6
+  },
+  {
+   "id": "domaine-bousquet-reserva-malbec-tinto",
+   "bodega": "Domaine Bousquet",
+   "linea": "Reserva",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 11,
+   "storeCount": 4
   },
   {
    "id": "mil-demonios-gitano-blend",
@@ -6694,6 +6664,23 @@
    "storeCount": 2
   },
   {
+   "id": "etchart-terroir-de-altura-malbec-tinto",
+   "bodega": "Etchart",
+   "linea": "Terroir de Altura",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "altura terroir"
+   ],
+   "parajesNoDistinguen": [
+    "cafayate"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 13,
+   "storeCount": 8
+  },
+  {
    "id": "bianchi-famiglia-blend-tinto",
    "bodega": "Bianchi",
    "linea": "Famiglia",
@@ -6707,19 +6694,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 7,
    "storeCount": 4
-  },
-  {
-   "id": "domaine-bousquet-reserva-cabernet-tinto",
-   "bodega": "Domaine Bousquet",
-   "linea": "Reserva",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 12,
-   "storeCount": 5
   },
   {
    "id": "mendel-finca-remota-malbec-tinto",
@@ -6786,21 +6760,6 @@
    "storeCount": 7
   },
   {
-   "id": "kaiken-ultra-malbec-tinto",
-   "bodega": "Kaiken",
-   "linea": "Ultra",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "ultra"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 5
-  },
-  {
    "id": "cobos-volturno",
    "bodega": "Cobos",
    "linea": "Volturno",
@@ -6814,6 +6773,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
+  },
+  {
+   "id": "kaiken-ultra-malbec-tinto",
+   "bodega": "Kaiken",
+   "linea": "Ultra",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "ultra"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 5
   },
   {
    "id": "falasco-wines-chateau-subsonico-malbec-tinto",
@@ -6846,21 +6820,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 2
-  },
-  {
-   "id": "nieto-senetiner-emilia-blend-tinto",
-   "bodega": "Nieto Senetiner",
-   "linea": "Emilia",
-   "varietal": "blend",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "emilia"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 8
   },
   {
    "id": "norton-doc-malbec-tinto",
@@ -6907,6 +6866,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 11,
    "storeCount": 7
+  },
+  {
+   "id": "rutini-apartado-gran-cabernet-tinto",
+   "bodega": "Rutini",
+   "linea": "Apartado Gran",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "apartado"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 6
   },
   {
    "id": "pulenta-estate-la-flor-cabernet-tinto",
@@ -6985,6 +6959,21 @@
    "storeCount": 5
   },
   {
+   "id": "nieto-senetiner-emilia-blend-tinto",
+   "bodega": "Nieto Senetiner",
+   "linea": "Emilia",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "emilia"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 11,
+   "storeCount": 8
+  },
+  {
    "id": "sexy-fish-malbec-malbec-tinto",
    "bodega": "Sexy Fish",
    "linea": "Malbec",
@@ -6998,19 +6987,17 @@
    "storeCount": 7
   },
   {
-   "id": "rutini-apartado-gran-cabernet-tinto",
-   "bodega": "Rutini",
-   "linea": "Apartado Gran",
-   "varietal": "cabernet",
+   "id": "atamisque-malbec-malbec-tinto",
+   "bodega": "Atamisque",
+   "linea": "Malbec",
+   "varietal": "malbec",
    "color": "tinto",
    "dulzor": null,
-   "lineAliases": [
-    "apartado"
-   ],
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 6
+   "offerCount": 5,
+   "storeCount": 4
   },
   {
    "id": "argento-single-vineyard-cabernet-franc-tinto",
@@ -7477,19 +7464,6 @@
    "storeCount": 8
   },
   {
-   "id": "casa-de-herrero-casa-de-herrero-pinot-noir-pinot-noir-tinto",
-   "bodega": "Casa de Herrero",
-   "linea": "Casa de Herrero Pinot Noir",
-   "varietal": "pinot noir",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 6
-  },
-  {
    "id": "casillero-del-diablo-casillero-del-diablo-cabernet-sauvignon-cabernet-tinto",
    "bodega": "Casillero del Diablo",
    "linea": "Casillero del Diablo Cabernet Sauvignon",
@@ -7660,6 +7634,19 @@
    "storeCount": 4
   },
   {
+   "id": "norton-reserva-cabernet-tinto",
+   "bodega": "Norton",
+   "linea": "Reserva",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 18,
+   "storeCount": 4
+  },
+  {
    "id": "pascual-toso-alta-cabernet-tinto",
    "bodega": "Pascual Toso",
    "linea": "Alta",
@@ -7673,19 +7660,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 19,
    "storeCount": 13
-  },
-  {
-   "id": "norton-reserva-cabernet-tinto",
-   "bodega": "Norton",
-   "linea": "Reserva",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 18,
-   "storeCount": 4
   },
   {
    "id": "andeluna-altitud-malbec-tinto",
@@ -7780,6 +7754,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 8,
    "storeCount": 6
+  },
+  {
+   "id": "domaine-bousquet-reserva-cabernet-tinto",
+   "bodega": "Domaine Bousquet",
+   "linea": "Reserva",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 12,
+   "storeCount": 5
   },
   {
    "id": "pommery-brut-royal-espumante-brut",
@@ -7891,6 +7878,23 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
+  },
+  {
+   "id": "salentein-pyros-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Pyros",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "pyros"
+   ],
+   "parajesNoDistinguen": [
+    "single vineyard"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
+   "storeCount": 8
   },
   {
    "id": "alta-vista-single-vineyard-alizarine-malbec-tinto",
@@ -8016,6 +8020,21 @@
    "storeCount": 7
   },
   {
+   "id": "norton-cosecha-tardia-tinto-tinto-dulce",
+   "bodega": "Norton",
+   "linea": "Cosecha Tardía Tinto",
+   "varietal": null,
+   "color": "tinto",
+   "dulzor": "dulce",
+   "lineAliases": [
+    "tardia"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 11,
+   "storeCount": 7
+  },
+  {
    "id": "chandon-latitud-33-sauvignon-blanc-blanco",
    "bodega": "Chandon",
    "linea": "Latitud 33",
@@ -8087,21 +8106,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 11,
    "storeCount": 8
-  },
-  {
-   "id": "norton-cosecha-tardia-tinto-tinto-dulce",
-   "bodega": "Norton",
-   "linea": "Cosecha Tardía Tinto",
-   "varietal": null,
-   "color": "tinto",
-   "dulzor": "dulce",
-   "lineAliases": [
-    "tardia"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 7
   },
   {
    "id": "bianchi-iv-generacion-malbec-tinto",
@@ -8332,21 +8336,6 @@
    "storeCount": 7
   },
   {
-   "id": "zuccardi-serie-a-cabernet-tinto",
-   "bodega": "Zuccardi",
-   "linea": "Serie A",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "serie"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 5
-  },
-  {
    "id": "escorihuela-gascon-sangiovese",
    "bodega": "Escorihuela",
    "linea": "Gascón",
@@ -8422,21 +8411,6 @@
    "storeCount": 5
   },
   {
-   "id": "chacra-roka-malbec-tinto",
-   "bodega": "Chacra",
-   "linea": "Roka",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "roka"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 6
-  },
-  {
    "id": "casa-de-herrero-casa-de-herrero-rose-de-pinot-noir-pinot-noir-rosado",
    "bodega": "Casa de Herrero",
    "linea": "Casa de Herrero Rosé de Pinot Noir",
@@ -8463,21 +8437,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 6,
    "storeCount": 6
-  },
-  {
-   "id": "trivento-golden-cabernet-franc-tinto",
-   "bodega": "Trivento",
-   "linea": "Golden",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "golden"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
   },
   {
    "id": "septima-obra-pinot-noir-tinto",
@@ -8553,21 +8512,6 @@
    "storeCount": 2
   },
   {
-   "id": "las-perdices-ala-colorada-ancellotta",
-   "bodega": "Las Perdices",
-   "linea": "Ala Colorada",
-   "varietal": "ancellotta",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "ala colorada"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "los-intocables-los-intocables-cabernet-sauvignon-cabernet-tinto",
    "bodega": "Los Intocables",
    "linea": "Los Intocables Cabernet Sauvignon",
@@ -8613,6 +8557,21 @@
    "storeCount": 6
   },
   {
+   "id": "chacra-roka-malbec-tinto",
+   "bodega": "Chacra",
+   "linea": "Roka",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "roka"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 6
+  },
+  {
    "id": "finca-ambrosia-casa-ambrosia-sauvignon-blanc-blanco",
    "bodega": "Finca Ambrosía",
    "linea": "Casa Ambrosía",
@@ -8622,6 +8581,19 @@
    "lineAliases": [
     "casa"
    ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 6
+  },
+  {
+   "id": "casa-de-herrero-casa-de-herrero-pinot-noir-pinot-noir-tinto",
+   "bodega": "Casa de Herrero",
+   "linea": "Casa de Herrero Pinot Noir",
+   "varietal": "pinot noir",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 6,
@@ -8722,21 +8694,6 @@
    "storeCount": 6
   },
   {
-   "id": "salentein-killka-chardonnay",
-   "bodega": "Salentein",
-   "linea": "Killka",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "killka"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "el-esteco-fincas-notables-tannat-tinto",
    "bodega": "El Esteco",
    "linea": "Fincas Notables",
@@ -8799,21 +8756,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 7,
    "storeCount": 7
-  },
-  {
-   "id": "salentein-killka-sauvignon-blanc-blanco",
-   "bodega": "Salentein",
-   "linea": "Killka",
-   "varietal": "sauvignon blanc",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "killka"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 12,
-   "storeCount": 8
   },
   {
    "id": "escorihuela-gascon-pequenas-producciones-cabernet-franc-tinto",
@@ -8985,21 +8927,6 @@
    "storeCount": 3
   },
   {
-   "id": "nieto-senetiner-emilia-natural-dulce",
-   "bodega": "Nieto Senetiner",
-   "linea": "Emilia Natural",
-   "varietal": null,
-   "color": null,
-   "dulzor": "dulce",
-   "lineAliases": [
-    "emilia natural"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 13,
-   "storeCount": 5
-  },
-  {
    "id": "norton-cosecha-tardia-rosado-rosado-dulce",
    "bodega": "Norton",
    "linea": "Cosecha Tardía Rosado",
@@ -9061,6 +8988,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 15,
    "storeCount": 7
+  },
+  {
+   "id": "nieto-senetiner-emilia-natural-dulce",
+   "bodega": "Nieto Senetiner",
+   "linea": "Emilia Natural",
+   "varietal": null,
+   "color": null,
+   "dulzor": "dulce",
+   "lineAliases": [
+    "emilia natural"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 13,
+   "storeCount": 5
   },
   {
    "id": "catena-zapata-blend-blend",
@@ -9259,6 +9201,21 @@
    "storeCount": 6
   },
   {
+   "id": "finca-la-anita-finca-malbec-rosado",
+   "bodega": "Finca La Anita",
+   "linea": "Finca",
+   "varietal": "malbec",
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 11,
+   "storeCount": 6
+  },
+  {
    "id": "laureano-gomez-reserva-merlot-tinto",
    "bodega": "Laureano Gomez",
    "linea": "Reserva",
@@ -9287,23 +9244,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 9,
    "storeCount": 6
-  },
-  {
-   "id": "salentein-pyros-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Pyros",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "pyros"
-   ],
-   "parajesNoDistinguen": [
-    "single vineyard"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 8
   },
   {
    "id": "achaval-ferrer-quimera",
@@ -9381,21 +9321,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
-  },
-  {
-   "id": "finca-la-anita-finca-malbec-rosado",
-   "bodega": "Finca La Anita",
-   "linea": "Finca",
-   "varietal": "malbec",
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 6
   },
   {
    "id": "nieto-senetiner-emilia-espumante-dulce",
@@ -9855,6 +9780,21 @@
    "storeCount": 5
   },
   {
+   "id": "sophenia-synthesis-malbec-tinto",
+   "bodega": "Sophenia",
+   "linea": "Synthesis",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "synthesis"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 5
+  },
+  {
    "id": "nieto-senetiner-emilia-rosado-brut",
    "bodega": "Nieto Senetiner",
    "linea": "Emilia",
@@ -9896,21 +9836,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 9,
    "storeCount": 8
-  },
-  {
-   "id": "finca-la-anita-finca-malbec-tinto",
-   "bodega": "Finca La Anita",
-   "linea": "Finca",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 9,
-   "storeCount": 7
   },
   {
    "id": "bira-tano",
@@ -10046,6 +9971,21 @@
    "storeCount": 2
   },
   {
+   "id": "zuccardi-serie-a-cabernet-tinto",
+   "bodega": "Zuccardi",
+   "linea": "Serie A",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "serie"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 5
+  },
+  {
    "id": "zuccardi-finca-los-membrillos-semillon",
    "bodega": "Zuccardi",
    "linea": "Finca Los Membrillos",
@@ -10134,6 +10074,21 @@
    "storeCount": 2
   },
   {
+   "id": "trivento-golden-cabernet-franc-tinto",
+   "bodega": "Trivento",
+   "linea": "Golden",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "golden"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
    "id": "alta-vista-atemporal-blanc-blend-blanco",
    "bodega": "Alta Vista",
    "linea": "Atemporal Blanc",
@@ -10162,21 +10117,6 @@
    "storeCount": 8
   },
   {
-   "id": "mumm-leger-espumante",
-   "bodega": "Mumm",
-   "linea": "Léger",
-   "varietal": null,
-   "color": "espumante",
-   "dulzor": null,
-   "lineAliases": [
-    "leger"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 5
-  },
-  {
    "id": "alamos-red-blend-blend-tinto",
    "bodega": "Alamos",
    "linea": "Red Blend",
@@ -10198,6 +10138,21 @@
    "dulzor": null,
    "lineAliases": [
     "libre"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
+   "id": "las-perdices-ala-colorada-ancellotta",
+   "bodega": "Las Perdices",
+   "linea": "Ala Colorada",
+   "varietal": "ancellotta",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "ala colorada"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -10398,6 +10353,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 4
+  },
+  {
+   "id": "finca-la-anita-finca-malbec-tinto",
+   "bodega": "Finca La Anita",
+   "linea": "Finca",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 9,
+   "storeCount": 7
   },
   {
    "id": "mumm-domaine-espumante-extrabrut",
@@ -10641,6 +10611,21 @@
    "storeCount": 5
   },
   {
+   "id": "salentein-killka-chardonnay",
+   "bodega": "Salentein",
+   "linea": "Killka",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "killka"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
    "id": "la-linda-la-linda-red-blend-blend-tinto",
    "bodega": "La Linda",
    "linea": "La Linda Red Blend",
@@ -10648,6 +10633,21 @@
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 5
+  },
+  {
+   "id": "mumm-leger-espumante",
+   "bodega": "Mumm",
+   "linea": "Léger",
+   "varietal": null,
+   "color": "espumante",
+   "dulzor": null,
+   "lineAliases": [
+    "leger"
+   ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 5,
@@ -10725,6 +10725,21 @@
    "storeCount": 6
   },
   {
+   "id": "callia-tardio-rosado-dulce",
+   "bodega": "Callia",
+   "linea": "Tardío",
+   "varietal": null,
+   "color": "rosado",
+   "dulzor": "dulce",
+   "lineAliases": [
+    "tardio"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 6
+  },
+  {
    "id": "lagarde-guarda-cabernet-franc-cabernet-franc-tinto",
    "bodega": "Lagarde",
    "linea": "Guarda Cabernet Franc",
@@ -10753,6 +10768,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
+  },
+  {
+   "id": "salentein-killka-sauvignon-blanc-blanco",
+   "bodega": "Salentein",
+   "linea": "Killka",
+   "varietal": "sauvignon blanc",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "killka"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 12,
+   "storeCount": 8
   },
   {
    "id": "la-linda-la-linda-rose-malbec-rosado",
@@ -10843,23 +10873,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 5
-  },
-  {
-   "id": "salentein-pyros-valley-malbec-tinto",
-   "bodega": "Salentein",
-   "linea": "Pyros Valley",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "pyros valley"
-   ],
-   "parajesNoDistinguen": [
-    "pedernal"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "las-perdices-partridge-espumante-extrabrut",
@@ -11232,21 +11245,6 @@
    "storeCount": 4
   },
   {
-   "id": "nina-gold-malbec-tinto",
-   "bodega": "Nina",
-   "linea": "Gold",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "gold"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 8,
-   "storeCount": 4
-  },
-  {
    "id": "navarro-correas-malbec-malbec-tinto",
    "bodega": "Navarro Correas",
    "linea": "Malbec",
@@ -11403,6 +11401,21 @@
    "storeCount": 6
   },
   {
+   "id": "nina-gold-malbec-tinto",
+   "bodega": "Nina",
+   "linea": "Gold",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "gold"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 8,
+   "storeCount": 4
+  },
+  {
    "id": "finca-ambrosia-vina-unica-malbec-tinto",
    "bodega": "Finca Ambrosía",
    "linea": "Viña Única",
@@ -11465,21 +11478,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 8,
    "storeCount": 5
-  },
-  {
-   "id": "norton-libre-sauvignon-blanc-blanco",
-   "bodega": "Norton",
-   "linea": "Libre",
-   "varietal": "sauvignon blanc",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "libre"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 3
   },
   {
    "id": "mosquita-muerta-pispi-blend",
@@ -11814,21 +11812,6 @@
    "storeCount": 5
   },
   {
-   "id": "rutini-coleccion-merlot-tinto",
-   "bodega": "Rutini",
-   "linea": "Colección",
-   "varietal": "merlot",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "coleccion"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 3
-  },
-  {
    "id": "rutini-dominio-cabernet-francmalbec-tinto",
    "bodega": "Rutini",
    "linea": "Dominio",
@@ -11905,21 +11888,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 6,
-   "storeCount": 5
-  },
-  {
-   "id": "sophenia-synthesis-malbec-tinto",
-   "bodega": "Sophenia",
-   "linea": "Synthesis",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "synthesis"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
    "storeCount": 5
   },
   {
@@ -12644,21 +12612,6 @@
    "storeCount": 6
   },
   {
-   "id": "nina-gold-cabernet-franc-tinto",
-   "bodega": "Nina",
-   "linea": "Gold",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "gold"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "nina-gran-petit-verdot-petit-verdot-tinto",
    "bodega": "Nina",
    "linea": "Gran Petit Verdot",
@@ -12897,6 +12850,21 @@
    "storeCount": 2
   },
   {
+   "id": "los-intocables-los-intocables-double-oak-malbec-malbec-tinto",
+   "bodega": "Los Intocables",
+   "linea": "Los Intocables Double Oak Malbec",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "double oak"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "la-linda-finca-la-linda-chardonnay",
    "bodega": "La Linda",
    "linea": "Finca La Linda",
@@ -12940,19 +12908,21 @@
    "storeCount": 4
   },
   {
-   "id": "callia-tardio-rosado-dulce",
-   "bodega": "Callia",
-   "linea": "Tardío",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": "dulce",
+   "id": "etchart-roble-malbec-tinto",
+   "bodega": "Etchart",
+   "linea": "Roble",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
    "lineAliases": [
-    "tardio"
+    "roble"
    ],
-   "parajesNoDistinguen": [],
+   "parajesNoDistinguen": [
+    "cafayate"
+   ],
    "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 6
+   "offerCount": 5,
+   "storeCount": 5
   },
   {
    "id": "chandon-latitud-33-rosado",
@@ -12983,21 +12953,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 8,
    "storeCount": 8
-  },
-  {
-   "id": "cruzat-pet-nat-chardonnay-chardonnay",
-   "bodega": "Cruzat",
-   "linea": "Pet Nat Chardonnay",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "nat pet"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
   },
   {
    "id": "escorihuela-pequenas-producciones-barbera",
@@ -13045,6 +13000,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 4
+  },
+  {
+   "id": "catena-zapata-domingo-vineyard-cabernet-tinto",
+   "bodega": "Catena Zapata",
+   "linea": "Domingo Vineyard",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "domingo dv"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
   },
   {
    "id": "el-esteco-don-david-reserva-sauvignon-blanc-blanco",
@@ -13167,6 +13137,23 @@
    "storeCount": 6
   },
   {
+   "id": "salentein-pyros-valley-malbec-tinto",
+   "bodega": "Salentein",
+   "linea": "Pyros Valley",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "pyros valley"
+   ],
+   "parajesNoDistinguen": [
+    "pedernal"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "bianchi-famiglia-chardonnay",
    "bodega": "Bianchi",
    "linea": "Famiglia",
@@ -13193,6 +13180,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
+  },
+  {
+   "id": "nina-gold-cabernet-franc-tinto",
+   "bodega": "Nina",
+   "linea": "Gold",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "gold"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
   },
   {
    "id": "trivento-maximum-blend-tinto",
@@ -13389,6 +13391,19 @@
    "storeCount": 2
   },
   {
+   "id": "marques-del-sur-reserva-malbec-tinto",
+   "bodega": "Marques Del Sur",
+   "linea": "Reserva",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 11,
+   "storeCount": 4
+  },
+  {
    "id": "zorzal-eggo-tiza-malbec-tinto",
    "bodega": "Zorzal",
    "linea": "Eggo Tiza",
@@ -13462,19 +13477,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 2
-  },
-  {
-   "id": "marques-del-sur-reserva-malbec-tinto",
-   "bodega": "Marques Del Sur",
-   "linea": "Reserva",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 11,
-   "storeCount": 4
   },
   {
    "id": "santa-julia-alambrado-cabernet-franc-tinto",
@@ -13613,6 +13615,21 @@
    "storeCount": 3
   },
   {
+   "id": "navarro-correas-cabernet-sauvignon-reserva-cabernet-tinto",
+   "bodega": "Navarro Correas",
+   "linea": "Cabernet Sauvignon Reserva",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [
+    "los arboles"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
+   "storeCount": 4
+  },
+  {
    "id": "zuccardi-finca-las-cuchillas-chardonnay",
    "bodega": "Zuccardi",
    "linea": "Finca Las Cuchillas",
@@ -13728,6 +13745,21 @@
    "storeCount": 6
   },
   {
+   "id": "estancia-mendoza-reserva-cabernet-tinto",
+   "bodega": "Estancia Mendoza",
+   "linea": "Reserva",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "reser"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
+   "storeCount": 6
+  },
+  {
    "id": "riccitelli-kung-fu-malbec-tinto",
    "bodega": "Riccitelli",
    "linea": "Kung Fu",
@@ -13809,19 +13841,6 @@
    "storeCount": 2
   },
   {
-   "id": "santa-julia-merlot-merlot-tinto",
-   "bodega": "Santa Julia",
-   "linea": "Merlot",
-   "varietal": "merlot",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 8,
-   "storeCount": 5
-  },
-  {
    "id": "codorniu-maria-espumante-dulce",
    "bodega": "Codorníu",
    "linea": "María",
@@ -13884,21 +13903,6 @@
    ],
    "offerCount": 6,
    "storeCount": 3
-  },
-  {
-   "id": "estancia-mendoza-reserva-cabernet-tinto",
-   "bodega": "Estancia Mendoza",
-   "linea": "Reserva",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "reser"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 6
   },
   {
    "id": "marchiori-barraud-chardonnay-chardonnay",
@@ -13977,6 +13981,19 @@
    "storeCount": 3
   },
   {
+   "id": "santa-julia-merlot-merlot-tinto",
+   "bodega": "Santa Julia",
+   "linea": "Merlot",
+   "varietal": "merlot",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 8,
+   "storeCount": 5
+  },
+  {
    "id": "trapiche-puro-malbec-tinto",
    "bodega": "Trapiche",
    "linea": "Puro",
@@ -14002,6 +14019,36 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 5,
+   "storeCount": 3
+  },
+  {
+   "id": "norton-libre-sauvignon-blanc-blanco",
+   "bodega": "Norton",
+   "linea": "Libre",
+   "varietal": "sauvignon blanc",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "libre"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 3
+  },
+  {
+   "id": "magnolia-finca-magnolia-malbec-tinto",
+   "bodega": "Magnolia",
+   "linea": "Finca Magnolia",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
    "storeCount": 3
   },
   {
@@ -14139,6 +14186,21 @@
    "storeCount": 2
   },
   {
+   "id": "trapiche-origen-malbec-tinto",
+   "bodega": "Trapiche",
+   "linea": "Origen",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "origen"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 7,
+   "storeCount": 4
+  },
+  {
    "id": "laureano-gomez-reserva-pinot-noir-tinto",
    "bodega": "Laureano Gomez",
    "linea": "Reserva",
@@ -14163,6 +14225,22 @@
    "lineAliases": [
     "beta",
     "beta uco"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "sophenia-karma-malbec-tinto",
+   "bodega": "Sophenia",
+   "linea": "Karma",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "karma",
+    "carbonica karma maceracion"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -14259,21 +14337,6 @@
    "storeCount": 4
   },
   {
-   "id": "pulenta-estate-palma-carola-blend-tinto",
-   "bodega": "Pulenta Estate",
-   "linea": "Palma Carola",
-   "varietal": "blend",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "carola palma"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 5
-  },
-  {
    "id": "kaiken-ultra-cabernet-franc-tinto",
    "bodega": "Kaiken",
    "linea": "Ultra",
@@ -14351,6 +14414,21 @@
    "storeCount": 3
   },
   {
+   "id": "pulenta-estate-palma-carola-blend-tinto",
+   "bodega": "Pulenta Estate",
+   "linea": "Palma Carola",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "carola palma"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 7,
+   "storeCount": 5
+  },
+  {
    "id": "angeles-cabernet-sauvignon-sin-roble-cabernet-tinto",
    "bodega": "Ángeles",
    "linea": "Cabernet Sauvignon Sin Roble",
@@ -14359,6 +14437,21 @@
    "dulzor": null,
    "lineAliases": [
     "roble"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 3
+  },
+  {
+   "id": "rutini-coleccion-merlot-tinto",
+   "bodega": "Rutini",
+   "linea": "Colección",
+   "varietal": "merlot",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "coleccion"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -14443,21 +14536,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 6,
    "storeCount": 4
-  },
-  {
-   "id": "enrique-foster-firmado-malbec-tinto",
-   "bodega": "Enrique Foster",
-   "linea": "Firmado",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "firmado"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "bandini-corpore-magno-malbec-tinto",
@@ -15167,6 +15245,21 @@
    "storeCount": 3
   },
   {
+   "id": "enrique-foster-firmado-malbec-tinto",
+   "bodega": "Enrique Foster",
+   "linea": "Firmado",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "firmado"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "diamandes-diamandes-de-uco-malbec-malbec-tinto",
    "bodega": "Diamandes",
    "linea": "Diamandes de Uco Malbec",
@@ -15467,6 +15560,19 @@
    "storeCount": 2
   },
   {
+   "id": "callejon-del-crimen-cabernet-sauvignon-cabernet-tinto",
+   "bodega": "Callejón del Crimen",
+   "linea": "Cabernet Sauvignon",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
    "id": "finca-las-moras-sauvignon-blanc-sauvignon-blanc-blanco",
    "bodega": "Finca Las Moras",
    "linea": "Sauvignon Blanc",
@@ -15482,12 +15588,55 @@
    "storeCount": 5
   },
   {
+   "id": "chandon-latitud-33-chardonnay-blanco",
+   "bodega": "Chandon",
+   "linea": "Latitud 33",
+   "varietal": "chardonnay",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "latitud"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
+   "id": "estancia-mendoza-cabernet-malbec-cabernetmalbec-tinto",
+   "bodega": "Estancia Mendoza",
+   "linea": "Cabernet Malbec",
+   "varietal": "cabernet+malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 5
+  },
+  {
    "id": "cruzat-organico-espumante-nature",
    "bodega": "Cruzat",
    "linea": "Orgánico",
    "varietal": null,
    "color": "espumante",
    "dulzor": "nature",
+   "lineAliases": [
+    "organico"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "la-linda-organico-malbec-tinto",
+   "bodega": "La Linda",
+   "linea": "Orgánico",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
    "lineAliases": [
     "organico"
    ],
@@ -15810,21 +15959,6 @@
    "storeCount": 3
   },
   {
-   "id": "nina-gold-petit-verdot-tinto",
-   "bodega": "Nina",
-   "linea": "Gold",
-   "varietal": "petit verdot",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "gold"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "bodega-falasco-ferus-blanc-de-blancs-blanco",
    "bodega": "Bodega Falasco",
    "linea": "Ferus Blanc de Blancs",
@@ -15868,23 +16002,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 5
-  },
-  {
-   "id": "etchart-tardio-torrontes-dulce",
-   "bodega": "Etchart",
-   "linea": "Tardío",
-   "varietal": "torrontes",
-   "color": null,
-   "dulzor": "dulce",
-   "lineAliases": [
-    "tardio"
-   ],
-   "parajesNoDistinguen": [
-    "cafayate"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
   },
   {
    "id": "otronia-organico-pinot-noir-tinto",
@@ -15966,21 +16083,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 4
-  },
-  {
-   "id": "los-intocables-los-intocables-double-oak-malbec-malbec-tinto",
-   "bodega": "Los Intocables",
-   "linea": "Los Intocables Double Oak Malbec",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "double oak"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "los-intocables-los-intocables-black-cabernet-cabernet-tinto",
@@ -16144,40 +16246,6 @@
    "storeCount": 2
   },
   {
-   "id": "etchart-roble-malbec-tinto",
-   "bodega": "Etchart",
-   "linea": "Roble",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "roble"
-   ],
-   "parajesNoDistinguen": [
-    "cafayate"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 5
-  },
-  {
-   "id": "los-haroldos-gran-corte-blend",
-   "bodega": "Los Haroldos",
-   "linea": "Gran Corte",
-   "varietal": "blend",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "corte"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "gran"
-   ],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "estancia-mendoza-chardonnay-chenin-chardonnaychenin",
    "bodega": "Estancia Mendoza",
    "linea": "Chardonnay Chenin",
@@ -16189,6 +16257,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 5
+  },
+  {
+   "id": "cruzat-pet-nat-chardonnay-chardonnay",
+   "bodega": "Cruzat",
+   "linea": "Pet Nat Chardonnay",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "nat pet"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
   },
   {
    "id": "lagarde-guarda-blend-blend",
@@ -16321,21 +16404,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 5,
    "storeCount": 5
-  },
-  {
-   "id": "catena-zapata-domingo-vineyard-cabernet-tinto",
-   "bodega": "Catena Zapata",
-   "linea": "Domingo Vineyard",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "domingo dv"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "luigi-bosca-de-sangre-blend",
@@ -16576,19 +16644,6 @@
    "storeCount": 3
   },
   {
-   "id": "callejon-del-crimen-cabernet-sauvignon-cabernet-tinto",
-   "bodega": "Callejón del Crimen",
-   "linea": "Cabernet Sauvignon",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "vinyes-ocults-blend-blend",
    "bodega": "Vinyes Ocults",
    "linea": "Blend",
@@ -16613,19 +16668,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
-  },
-  {
-   "id": "nieto-senetiner-brut-rose-rosado",
-   "bodega": "Nieto Senetiner",
-   "linea": "Brut Rosé",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
   },
   {
    "id": "terrazas-de-los-andes-reserva-torrontes",
@@ -16748,21 +16790,6 @@
    "storeCount": 4
   },
   {
-   "id": "chandon-latitud-33-chardonnay-blanco",
-   "bodega": "Chandon",
-   "linea": "Latitud 33",
-   "varietal": "chardonnay",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "latitud"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "alma-alma-mora-syrah-tinto",
    "bodega": "Alma",
    "linea": "Alma Mora",
@@ -16820,19 +16847,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 5,
-   "storeCount": 5
-  },
-  {
-   "id": "estancia-mendoza-cabernet-malbec-cabernetmalbec-tinto",
-   "bodega": "Estancia Mendoza",
-   "linea": "Cabernet Malbec",
-   "varietal": "cabernet+malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
    "storeCount": 5
   },
   {
@@ -16973,21 +16987,6 @@
    "storeCount": 3
   },
   {
-   "id": "putruele-tardio-de-abril-blanco-dulce",
-   "bodega": "Putruele",
-   "linea": "Tardío de Abril",
-   "varietal": null,
-   "color": "blanco",
-   "dulzor": "dulce",
-   "lineAliases": [
-    "abril tardio"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 15,
-   "storeCount": 3
-  },
-  {
    "id": "caelum-gran-reserva-malbec-tinto",
    "bodega": "Caelum",
    "linea": "Gran Reserva",
@@ -17020,6 +17019,19 @@
    "storeCount": 2
   },
   {
+   "id": "san-huberto-reserva-cabernet-tinto",
+   "bodega": "San Huberto",
+   "linea": "Reserva",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 12,
+   "storeCount": 3
+  },
+  {
    "id": "bodega-altar-uco-edad-media-blend-tinto",
    "bodega": "Bodega Altar Uco",
    "linea": "Edad Media",
@@ -17033,19 +17045,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 9,
    "storeCount": 2
-  },
-  {
-   "id": "san-huberto-reserva-cabernet-tinto",
-   "bodega": "San Huberto",
-   "linea": "Reserva",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 12,
-   "storeCount": 3
   },
   {
    "id": "domaine-nico-le-paradis-pinot-noir-tinto",
@@ -17106,36 +17105,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 9,
    "storeCount": 3
-  },
-  {
-   "id": "navarro-correas-cabernet-sauvignon-reserva-cabernet-tinto",
-   "bodega": "Navarro Correas",
-   "linea": "Cabernet Sauvignon Reserva",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [
-    "los arboles"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 4
-  },
-  {
-   "id": "norton-clasico-blend-tinto",
-   "bodega": "Norton",
-   "linea": "Clásico",
-   "varietal": "blend",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "clasico"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 4
   },
   {
    "id": "terrazas-de-los-andes-origen-malbec-tinto",
@@ -17247,6 +17216,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 6,
    "storeCount": 3
+  },
+  {
+   "id": "norton-clasico-blend-tinto",
+   "bodega": "Norton",
+   "linea": "Clásico",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "clasico"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
+   "storeCount": 4
   },
   {
    "id": "marchiori-barraud-hornero-blend",
@@ -17367,19 +17351,6 @@
    "storeCount": 4
   },
   {
-   "id": "canciller-canciller-reserva-malbec-malbec-tinto",
-   "bodega": "Canciller",
-   "linea": "Canciller Reserva Malbec",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "rosell-boher-grand-cuvee",
    "bodega": "Rosell Boher",
    "linea": "Grand Cuvée",
@@ -17487,34 +17458,6 @@
    "storeCount": 3
   },
   {
-   "id": "santa-julia-chardonnay-reserva-chardonnay-blanco",
-   "bodega": "Santa Julia",
-   "linea": "Chardonnay Reserva",
-   "varietal": "chardonnay",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 4
-  },
-  {
-   "id": "magnolia-finca-magnolia-malbec-tinto",
-   "bodega": "Magnolia",
-   "linea": "Finca Magnolia",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "bodega-nieto-senetiner-nieto-senetiner-malbec-tinto",
    "bodega": "Bodega Nieto Senetiner",
    "linea": "Nieto Senetiner",
@@ -17527,6 +17470,19 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 6,
+   "storeCount": 3
+  },
+  {
+   "id": "canciller-canciller-reserva-malbec-malbec-tinto",
+   "bodega": "Canciller",
+   "linea": "Canciller Reserva Malbec",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
    "storeCount": 3
   },
   {
@@ -17655,21 +17611,6 @@
    "storeCount": 4
   },
   {
-   "id": "trapiche-origen-malbec-tinto",
-   "bodega": "Trapiche",
-   "linea": "Origen",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "origen"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 4
-  },
-  {
    "id": "laureano-gomez-reserva-blend",
    "bodega": "Laureano Gomez",
    "linea": "Reserva",
@@ -17763,22 +17704,6 @@
    "storeCount": 2
   },
   {
-   "id": "sophenia-karma-malbec-tinto",
-   "bodega": "Sophenia",
-   "linea": "Karma",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "karma",
-    "carbonica karma maceracion"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "rutini-antologia-xlix",
    "bodega": "Rutini",
    "linea": "Antología XLIX",
@@ -17807,6 +17732,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 2
+  },
+  {
+   "id": "santa-julia-chardonnay-reserva-chardonnay-blanco",
+   "bodega": "Santa Julia",
+   "linea": "Chardonnay Reserva",
+   "varietal": "chardonnay",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 7,
+   "storeCount": 4
   },
   {
    "id": "toro-toro-clasico-blanco",
@@ -17869,19 +17807,17 @@
    "storeCount": 3
   },
   {
-   "id": "trivento-tribu-chardonnay-blanco",
-   "bodega": "Trivento",
-   "linea": "Tribu",
+   "id": "norton-1895-chardonnay-blanco",
+   "bodega": "Norton",
+   "linea": "1895",
    "varietal": "chardonnay",
    "color": "blanco",
    "dulzor": null,
-   "lineAliases": [
-    "tribu"
-   ],
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 3
+   "offerCount": 7,
+   "storeCount": 4
   },
   {
    "id": "viniterra-omnium-chardonnay",
@@ -18364,21 +18300,6 @@
    "storeCount": 3
   },
   {
-   "id": "finca-natalina-autentico-finca-malbec-tinto",
-   "bodega": "Finca Natalina",
-   "linea": "Auténtico Finca",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "autentico finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 9,
-   "storeCount": 5
-  },
-  {
    "id": "fin-del-mundo-special-white-blend-blend-blanco",
    "bodega": "Fin del Mundo",
    "linea": "Special White Blend",
@@ -18574,21 +18495,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "andeluna-pasionado-cuatro-cepas",
-   "bodega": "Andeluna",
-   "linea": "Pasionado Cuatro Cepas",
-   "varietal": null,
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "cepas cuatro pasionado"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
    "storeCount": 2
   },
   {
@@ -18921,6 +18827,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 3
+  },
+  {
+   "id": "finca-las-moras-cabernet-sauvignon-cabernet-tinto",
+   "bodega": "Finca Las Moras",
+   "linea": "Cabernet Sauvignon",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 4
   },
   {
    "id": "bodega-lagarde-proyecto-hermanas-cabernet-francmalbec-tinto",
@@ -19469,18 +19390,16 @@
    "storeCount": 4
   },
   {
-   "id": "alma-alma-mora-chardonnay-blanco",
-   "bodega": "Alma",
-   "linea": "Alma Mora",
-   "varietal": "chardonnay",
+   "id": "estancia-mendoza-chardonnay-chenin-chardonnaychenin-blanco",
+   "bodega": "Estancia Mendoza",
+   "linea": "Chardonnay Chenin",
+   "varietal": "chardonnay+chenin",
    "color": "blanco",
    "dulzor": null,
-   "lineAliases": [
-    "mora"
-   ],
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 5,
+   "offerCount": 4,
    "storeCount": 4
   },
   {
@@ -19496,6 +19415,24 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 4,
+   "storeCount": 4
+  },
+  {
+   "id": "finca-la-anita-gran-corte-blend-tinto",
+   "bodega": "Finca La Anita",
+   "linea": "Gran Corte",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "corte",
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "gran"
+   ],
+   "offerCount": 9,
    "storeCount": 4
   },
   {
@@ -19515,21 +19452,6 @@
    "storeCount": 3
   },
   {
-   "id": "trapiche-origen-cabernet-tinto",
-   "bodega": "TRAPICHE",
-   "linea": "Origen",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "origen"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "el-esteco-don-david-reserva-blend-tinto",
    "bodega": "El Esteco",
    "linea": "Don David Reserva",
@@ -19542,6 +19464,19 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 5,
+   "storeCount": 4
+  },
+  {
+   "id": "estancia-mendoza-malbec-merlot-malbecmerlot-tinto",
+   "bodega": "Estancia Mendoza",
+   "linea": "Malbec Merlot",
+   "varietal": "malbec+merlot",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
    "storeCount": 4
   },
   {
@@ -19697,21 +19632,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 4
-  },
-  {
-   "id": "la-linda-organico-malbec-tinto",
-   "bodega": "La Linda",
-   "linea": "Orgánico",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "organico"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
   },
   {
    "id": "agustin-lanus-sunal-ilogico-criolla",
@@ -20136,6 +20056,21 @@
    "storeCount": 5
   },
   {
+   "id": "nina-gold-petit-verdot-tinto",
+   "bodega": "Nina",
+   "linea": "Gold",
+   "varietal": "petit verdot",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "gold"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
    "id": "nina-natural-rosado",
    "bodega": "Nina",
    "linea": "Natural",
@@ -20299,6 +20234,23 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
+  },
+  {
+   "id": "etchart-tardio-torrontes-dulce",
+   "bodega": "Etchart",
+   "linea": "Tardío",
+   "varietal": "torrontes",
+   "color": null,
+   "dulzor": "dulce",
+   "lineAliases": [
+    "tardio"
+   ],
+   "parajesNoDistinguen": [
+    "cafayate"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
   },
   {
    "id": "san-pedro-de-yacochuya-herenciar",
@@ -20500,21 +20452,6 @@
    "storeCount": 3
   },
   {
-   "id": "finca-las-moras-cabernet-sauvignon-cabernet-tinto",
-   "bodega": "Finca Las Moras",
-   "linea": "Cabernet Sauvignon",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 4
-  },
-  {
    "id": "mumm-brut-nature-espumante-nature",
    "bodega": "Mumm",
    "linea": "Brut Nature",
@@ -20538,6 +20475,23 @@
    "dulzor": "brut",
    "lineAliases": [],
    "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
+   "id": "norton-perdriel-series-cabernet-tinto",
+   "bodega": "Norton",
+   "linea": "Perdriel Series",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "series"
+   ],
+   "parajesNoDistinguen": [
+    "perdriel"
+   ],
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 4
@@ -20721,6 +20675,23 @@
    "storeCount": 6
   },
   {
+   "id": "los-haroldos-gran-corte-blend",
+   "bodega": "Los Haroldos",
+   "linea": "Gran Corte",
+   "varietal": "blend",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "corte"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "gran"
+   ],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "escorihuela-gascon-rosaura-chardonnay",
    "bodega": "Escorihuela Gascón",
    "linea": "Rosaura",
@@ -20855,21 +20826,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
-  },
-  {
-   "id": "lagarde-malbec-organico-malbec-tinto",
-   "bodega": "Lagarde",
-   "linea": "Malbec Orgánico",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "organico"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
   },
   {
    "id": "escorihuela-gascon-pequenas-producciones-chardonnay",
@@ -21302,19 +21258,6 @@
    "storeCount": 3
   },
   {
-   "id": "foster-reserva-malbec-tinto",
-   "bodega": "Foster",
-   "linea": "Reserva",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 2
-  },
-  {
    "id": "santa-julia-tardio-blanco-blanco-dulce",
    "bodega": "Santa Julia",
    "linea": "Tardío Blanco",
@@ -21356,6 +21299,19 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
+  },
+  {
+   "id": "nieto-senetiner-brut-rose-rosado",
+   "bodega": "Nieto Senetiner",
+   "linea": "Brut Rosé",
+   "varietal": null,
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
   },
   {
    "id": "nina-gold-cabernet-tinto",
@@ -21558,6 +21514,21 @@
    "storeCount": 5
   },
   {
+   "id": "alma-alma-mora-chardonnay-blanco",
+   "bodega": "Alma",
+   "linea": "Alma Mora",
+   "varietal": "chardonnay",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "mora"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 4
+  },
+  {
    "id": "rutini-trumpeter-chardonnay-blanco",
    "bodega": "Rutini",
    "linea": "Trumpeter",
@@ -21566,37 +21537,6 @@
    "dulzor": null,
    "lineAliases": [
     "trumpeter"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
-   "id": "trapiche-alaris-chardonnay-blanco",
-   "bodega": "Trapiche",
-   "linea": "Alaris",
-   "varietal": "chardonnay",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "alaris"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
-   "id": "salentein-reserva-corte-de-blancas-blend-blanco",
-   "bodega": "Salentein",
-   "linea": "Reserva Corte de Blancas",
-   "varietal": "blend",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "blancas corte",
-    "blancas"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -21617,6 +21557,22 @@
    ],
    "offerCount": 3,
    "storeCount": 3
+  },
+  {
+   "id": "salentein-reserva-corte-de-blancas-blend-blanco",
+   "bodega": "Salentein",
+   "linea": "Reserva Corte de Blancas",
+   "varietal": "blend",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "blancas corte",
+    "blancas"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
   },
   {
    "id": "norton-libre-gruner",
@@ -21765,21 +21721,33 @@
    "storeCount": 3
   },
   {
-   "id": "finca-la-anita-gran-corte-blend-tinto",
-   "bodega": "Finca La Anita",
-   "linea": "Gran Corte",
-   "varietal": "blend",
+   "id": "eugenio-bustos-leyenda-malbec-tinto",
+   "bodega": "Eugenio Bustos",
+   "linea": "Leyenda",
+   "varietal": "malbec",
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "corte",
-    "finca"
+    "leyenda"
    ],
    "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "gran"
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "trapiche-alaris-tinto-dulce",
+   "bodega": "Trapiche",
+   "linea": "Alaris",
+   "varietal": null,
+   "color": "tinto",
+   "dulzor": "dulce",
+   "lineAliases": [
+    "alaris"
    ],
-   "offerCount": 9,
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
    "storeCount": 4
   },
   {
@@ -21874,20 +21842,19 @@
    "storeCount": 4
   },
   {
-   "id": "amalaya-corte-de-origen-blend-tinto",
-   "bodega": "Amalaya",
-   "linea": "Corte de Origen",
-   "varietal": "blend",
+   "id": "finca-las-moras-fair-for-life-cabernet-tinto",
+   "bodega": "Finca Las Moras",
+   "linea": "Fair For Life",
+   "varietal": "cabernet",
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "corte origen",
-    "origen"
+    "fair for life"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
+   "offerCount": 4,
+   "storeCount": 4
   },
   {
    "id": "la-rural-12-uvas-tinto",
@@ -22009,19 +21976,6 @@
    "storeCount": 3
   },
   {
-   "id": "estancia-mendoza-malbec-merlot-malbecmerlot-tinto",
-   "bodega": "Estancia Mendoza",
-   "linea": "Malbec Merlot",
-   "varietal": "malbec+merlot",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "finca-magnolia-finca-syrah-tinto",
    "bodega": "Finca Magnolia",
    "linea": "Finca",
@@ -22078,21 +22032,6 @@
    "storeCount": 3
   },
   {
-   "id": "misterio-authentic-malbec-tinto",
-   "bodega": "Misterio",
-   "linea": "Authentic",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "authentic"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "ruca-malen-terroir-series-blend",
    "bodega": "Ruca Malen",
    "linea": "Terroir Series",
@@ -22123,14 +22062,44 @@
    "storeCount": 4
   },
   {
-   "id": "trapiche-alaris-rosado-dulce",
-   "bodega": "Trapiche",
-   "linea": "Alaris",
+   "id": "finca-natalina-autentico-finca-rosado",
+   "bodega": "Finca Natalina",
+   "linea": "Auténtico Finca",
    "varietal": null,
    "color": "rosado",
-   "dulzor": "dulce",
+   "dulzor": null,
    "lineAliases": [
-    "alaris"
+    "autentico finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
+   "id": "finca-la-anita-finca-syrah-rosado",
+   "bodega": "Finca La Anita",
+   "linea": "Finca",
+   "varietal": "syrah",
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "finca-magnolia-finca-bonarda-rosado",
+   "bodega": "Finca Magnolia",
+   "linea": "Finca",
+   "varietal": "bonarda",
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "finca"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -22360,6 +22329,21 @@
    "storeCount": 2
   },
   {
+   "id": "putruele-tardio-de-abril-blanco-dulce",
+   "bodega": "Putruele",
+   "linea": "Tardío de Abril",
+   "varietal": null,
+   "color": "blanco",
+   "dulzor": "dulce",
+   "lineAliases": [
+    "abril tardio"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 15,
+   "storeCount": 3
+  },
+  {
    "id": "escorihuela-gascon-miguel-escorihuela-gascon-chardonnay",
    "bodega": "Escorihuela Gascón",
    "linea": "Miguel Escorihuela Gascón",
@@ -22541,6 +22525,21 @@
    "manual": true
   },
   {
+   "id": "colon-fino-cabernet-tinto",
+   "bodega": "Colón",
+   "linea": "Fino",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "fino"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 9,
+   "storeCount": 3
+  },
+  {
    "id": "casa-de-uco-el-salvaje-malbec-tinto",
    "bodega": "Casa de Uco",
    "linea": "El Salvaje",
@@ -22588,19 +22587,6 @@
    "storeCount": 3
   },
   {
-   "id": "lopez-lopez-semillon",
-   "bodega": "Lopez",
-   "linea": "Lopez",
-   "varietal": "semillon",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 10,
-   "storeCount": 3
-  },
-  {
    "id": "new-age-fino-blanco",
    "bodega": "New Age",
    "linea": "Fino",
@@ -22613,21 +22599,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 10,
-   "storeCount": 3
-  },
-  {
-   "id": "colon-fino-cabernet-tinto",
-   "bodega": "Colón",
-   "linea": "Fino",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "fino"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 9,
    "storeCount": 3
   },
   {
@@ -22706,6 +22677,19 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 9,
+   "storeCount": 3
+  },
+  {
+   "id": "lopez-lopez-semillon",
+   "bodega": "Lopez",
+   "linea": "Lopez",
+   "varietal": "semillon",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 10,
    "storeCount": 3
   },
   {
@@ -23388,23 +23372,6 @@
    "storeCount": 3
   },
   {
-   "id": "durigutti-hd-malbec-tinto",
-   "bodega": "Durigutti",
-   "linea": "HD",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "hd"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "reserva"
-   ],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "atilio-avena-clasico-blanco",
    "bodega": "Atilio Avena",
    "linea": "Clásico",
@@ -23603,6 +23570,21 @@
    "storeCount": 4
   },
   {
+   "id": "finca-las-moras-finca-blend-rosado-dulce",
+   "bodega": "Finca Las Moras",
+   "linea": "Finca",
+   "varietal": "blend",
+   "color": "rosado",
+   "dulzor": "dulce",
+   "lineAliases": [
+    "finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 3
+  },
+  {
    "id": "bressia-monteagrelo",
    "bodega": "Bressia",
    "linea": "Monteagrelo",
@@ -23626,22 +23608,6 @@
    "dulzor": null,
    "lineAliases": [],
    "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 3
-  },
-  {
-   "id": "correntoso-single-vineyard-pinot-noir-tinto",
-   "bodega": "Correntoso",
-   "linea": "Single Vineyard",
-   "varietal": "pinot noir",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [
-    "single",
-    "single vineyard"
-   ],
    "tiersNoDistinguen": [],
    "offerCount": 6,
    "storeCount": 3
@@ -23766,6 +23732,23 @@
    "storeCount": 3
   },
   {
+   "id": "durigutti-hd-malbec-tinto",
+   "bodega": "Durigutti",
+   "linea": "HD",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "hd"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "reserva"
+   ],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "trapiche-alaris-torrontes-blanco",
    "bodega": "Trapiche",
    "linea": "Alaris",
@@ -23780,6 +23763,21 @@
    "tiersNoDistinguen": [],
    "offerCount": 4,
    "storeCount": 4
+  },
+  {
+   "id": "trivento-tribu-chardonnay-blanco",
+   "bodega": "Trivento",
+   "linea": "Tribu",
+   "varietal": "chardonnay",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "tribu"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 3
   },
   {
    "id": "crespi-brk-blanco",
@@ -23840,19 +23838,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 6,
    "storeCount": 3
-  },
-  {
-   "id": "norton-1895-chardonnay-blanco",
-   "bodega": "Norton",
-   "linea": "1895",
-   "varietal": "chardonnay",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 4
   },
   {
    "id": "michel-torino-coleccion-torrontes-blanco",
@@ -24531,14 +24516,15 @@
    "storeCount": 3
   },
   {
-   "id": "finca-las-moras-finca-blend-rosado-dulce",
-   "bodega": "Finca Las Moras",
-   "linea": "Finca",
-   "varietal": "blend",
-   "color": "rosado",
-   "dulzor": "dulce",
+   "id": "concha-y-toro-reservado-chardonnay",
+   "bodega": "Concha y Toro",
+   "linea": "Reservado",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
    "lineAliases": [
-    "finca"
+    "reservado",
+    "nacional reservado"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -24647,6 +24633,22 @@
    ],
    "offerCount": 3,
    "storeCount": 2
+  },
+  {
+   "id": "correntoso-single-vineyard-pinot-noir-tinto",
+   "bodega": "Correntoso",
+   "linea": "Single Vineyard",
+   "varietal": "pinot noir",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [
+    "single",
+    "single vineyard"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 3
   },
   {
    "id": "achaval-ferrer-quimera-memento-blend",
@@ -24953,6 +24955,22 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 6,
+   "storeCount": 3
+  },
+  {
+   "id": "valderrobles-borgona",
+   "bodega": "Valderrobles",
+   "linea": "Borgoña",
+   "varietal": null,
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "bgna",
+    "borgona"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
    "storeCount": 3
   },
   {
@@ -25443,6 +25461,21 @@
    "dulzor": null,
    "lineAliases": [
     "matias riccitelli"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "andeluna-pasionado-cuatro-cepas",
+   "bodega": "Andeluna",
+   "linea": "Pasionado Cuatro Cepas",
+   "varietal": null,
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "cepas cuatro pasionado"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -25989,21 +26022,6 @@
    "storeCount": 2
   },
   {
-   "id": "bodega-norton-barrel-select-malbec-tinto",
-   "bodega": "Bodega Norton",
-   "linea": "Barrel Select",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "barrel select"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "renacer-punto-final-cabernet-franc-tinto",
    "bodega": "Renacer",
    "linea": "Punto Final",
@@ -26484,6 +26502,19 @@
    "storeCount": 2
   },
   {
+   "id": "alfa-crux-crux-tempranillo-tempranillo-tinto",
+   "bodega": "Alfa Crux",
+   "linea": "Crux Tempranillo",
+   "varietal": "tempranillo",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
    "id": "familia-schroeder-saurus-select-malbec-tinto",
    "bodega": "Familia Schroeder",
    "linea": "Saurus Select",
@@ -26765,6 +26796,21 @@
    "dulzor": null,
    "lineAliases": [
     "felicien saint"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "trapiche-origen-cabernet-tinto",
+   "bodega": "TRAPICHE",
+   "linea": "Origen",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "origen"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -27892,21 +27938,6 @@
    "storeCount": 3
   },
   {
-   "id": "nieto-senetiner-emilia-cocktail",
-   "bodega": "Nieto Senetiner",
-   "linea": "Emilia Cocktail",
-   "varietal": null,
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "cocktail emilia lima"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "vina-cobos-bramare-malbec-tinto",
    "bodega": "Viña Cobos",
    "linea": "Bramare",
@@ -28180,23 +28211,6 @@
    "storeCount": 3
   },
   {
-   "id": "norton-perdriel-series-cabernet-tinto",
-   "bodega": "Norton",
-   "linea": "Perdriel Series",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "series"
-   ],
-   "parajesNoDistinguen": [
-    "perdriel"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "la-rural-san-felipe-roble-cabernet-tinto",
    "bodega": "La Rural",
    "linea": "San Felipe Roble",
@@ -28308,6 +28322,21 @@
    "dulzor": null,
    "lineAliases": [
     "dolores"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "bodega-norton-barrel-select-malbec-tinto",
+   "bodega": "Bodega Norton",
+   "linea": "Barrel Select",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "barrel select"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -28615,6 +28644,21 @@
    "storeCount": 3
   },
   {
+   "id": "lagarde-malbec-organico-malbec-tinto",
+   "bodega": "Lagarde",
+   "linea": "Malbec Orgánico",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "organico"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "tilia-organico-malbec-tinto",
    "bodega": "Tilia",
    "linea": "Orgánico",
@@ -28645,14 +28689,14 @@
    "storeCount": 2
   },
   {
-   "id": "norton-gruner-veltliner-gruner",
-   "bodega": "Norton",
-   "linea": "Gruner Veltliner",
-   "varietal": "gruner",
-   "color": null,
+   "id": "tilia-organico-cabernet-tinto",
+   "bodega": "Tilia",
+   "linea": "Orgánico",
+   "varietal": "cabernet",
+   "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "veltliner"
+    "organico"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -29301,21 +29345,6 @@
    "storeCount": 3
   },
   {
-   "id": "matervini-alteza-malbec-tinto",
-   "bodega": "Matervini",
-   "linea": "Alteza",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "alteza"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "lamadrid-finca-penon-blend",
    "bodega": "Lamadrid",
    "linea": "Finca Peñón",
@@ -29440,21 +29469,6 @@
    "storeCount": 2
   },
   {
-   "id": "pascual-toso-estate-rosado",
-   "bodega": "Pascual Toso",
-   "linea": "Estate",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "estate"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "alta-vista-vive-blend-tinto",
    "bodega": "Alta Vista",
    "linea": "Vive",
@@ -29513,6 +29527,23 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
+  },
+  {
+   "id": "norton-perdriel-series-cabernet-franc-tinto",
+   "bodega": "Norton",
+   "linea": "Perdriel Series",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "series"
+   ],
+   "parajesNoDistinguen": [
+    "perdriel"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
   },
   {
    "id": "navarro-correas-juan-de-dios-blend-blend",
@@ -29721,19 +29752,6 @@
    "storeCount": 3
   },
   {
-   "id": "las-perdices-las-perdices-espumante-rosado-extrabrut",
-   "bodega": "Las Perdices",
-   "linea": "Las Perdices Espumante",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": "extrabrut",
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "alfa-crux-alfa-crux-blend",
    "bodega": "Alfa Crux",
    "linea": "Alfa Crux",
@@ -29773,6 +29791,19 @@
    "lineAliases": [
     "pinot"
    ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "las-perdices-las-perdices-espumante-rosado-extrabrut",
+   "bodega": "Las Perdices",
+   "linea": "Las Perdices Espumante",
+   "varietal": null,
+   "color": "rosado",
+   "dulzor": "extrabrut",
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 3,
@@ -29839,6 +29870,21 @@
    ],
    "offerCount": 3,
    "storeCount": 3
+  },
+  {
+   "id": "rutini-trumpeter-blend-tinto",
+   "bodega": "Rutini",
+   "linea": "Trumpeter",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "trumpeter"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
   },
   {
    "id": "norton-lote-la-colonia-malbec-tinto",
@@ -30289,20 +30335,21 @@
    "storeCount": 3
   },
   {
-   "id": "salentein-killka-blanco",
-   "bodega": "Salentein",
-   "linea": "Killka",
+   "id": "etchart-dulce-tardio-dulce",
+   "bodega": "Etchart",
+   "linea": "Dulce Tardío",
    "varietal": null,
-   "color": "blanco",
-   "dulzor": null,
+   "color": null,
+   "dulzor": "dulce",
    "lineAliases": [
-    "killka",
-    "killka sauvignon"
+    "tardio vno"
    ],
-   "parajesNoDistinguen": [],
+   "parajesNoDistinguen": [
+    "cafayate"
+   ],
    "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
+   "offerCount": 3,
+   "storeCount": 3
   },
   {
    "id": "trapiche-fond-de-cave-chardonnay-blanco",
@@ -30320,21 +30367,35 @@
    "storeCount": 3
   },
   {
-   "id": "etchart-dulce-tardio-dulce",
-   "bodega": "Etchart",
-   "linea": "Dulce Tardío",
+   "id": "salentein-killka-blanco",
+   "bodega": "Salentein",
+   "linea": "Killka",
    "varietal": null,
-   "color": null,
-   "dulzor": "dulce",
+   "color": "blanco",
+   "dulzor": null,
    "lineAliases": [
-    "tardio vno"
+    "killka",
+    "killka sauvignon"
    ],
-   "parajesNoDistinguen": [
-    "cafayate"
-   ],
+   "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "trapiche-alaris-chardonnay-blanco",
+   "bodega": "Trapiche",
+   "linea": "Alaris",
+   "varietal": "chardonnay",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "alaris"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
   },
   {
    "id": "finca-natalina-finca-sauvignon-blanc-blanco",
@@ -30367,6 +30428,21 @@
    "storeCount": 3
   },
   {
+   "id": "familia-zuccardi-fino-q-chardonnay",
+   "bodega": "Familia Zuccardi",
+   "linea": "Fino Q",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "fino q"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "fond-de-cave-fondo-sauvignon-blanco",
    "bodega": "Fond de Cave",
    "linea": "Fondo Sauvignon",
@@ -30380,21 +30456,6 @@
    "tiersNoDistinguen": [
     "reserva"
    ],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "familia-zuccardi-fino-q-chardonnay",
-   "bodega": "Familia Zuccardi",
-   "linea": "Fino Q",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "fino q"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
   },
@@ -31107,22 +31168,6 @@
    "storeCount": 3
   },
   {
-   "id": "concha-y-toro-reservado-chardonnay",
-   "bodega": "Concha y Toro",
-   "linea": "Reservado",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "reservado",
-    "nacional reservado"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 3
-  },
-  {
    "id": "martins-don-rui-cheninsemillon",
    "bodega": "Martin's",
    "linea": "Don Rui",
@@ -31481,19 +31526,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
-  },
-  {
-   "id": "estancia-mendoza-chardonnay-chenin-chardonnaychenin-blanco",
-   "bodega": "Estancia Mendoza",
-   "linea": "Chardonnay Chenin",
-   "varietal": "chardonnay+chenin",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
   },
   {
    "id": "lurton-fino-tierra-del-fuego-blanco",
@@ -31944,19 +31976,34 @@
    "storeCount": 3
   },
   {
-   "id": "artesano-veraprima-cabernet-franc-tinto",
-   "bodega": "Artesano",
-   "linea": "Veraprima",
-   "varietal": "cabernet franc",
-   "color": "tinto",
+   "id": "finca-las-moras-dada-art-3-especies",
+   "bodega": "Finca Las Moras",
+   "linea": "Dadá Art 3 Especies",
+   "varietal": null,
+   "color": null,
    "dulzor": null,
    "lineAliases": [
-    "veraprima"
+    "art especies"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
+  },
+  {
+   "id": "santa-julia-magna-tinto",
+   "bodega": "Santa Julia",
+   "linea": "Magna",
+   "varietal": null,
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "magna"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
   },
   {
    "id": "finca-natalina-finca-syrah-tinto",
@@ -31987,51 +32034,6 @@
    "storeCount": 3
   },
   {
-   "id": "finca-las-moras-dada-art-3-especies",
-   "bodega": "Finca Las Moras",
-   "linea": "Dadá Art 3 Especies",
-   "varietal": null,
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "art especies"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "eugenio-bustos-leyenda-malbec-tinto",
-   "bodega": "Eugenio Bustos",
-   "linea": "Leyenda",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "leyenda"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "santa-julia-magna-tinto",
-   "bodega": "Santa Julia",
-   "linea": "Magna",
-   "varietal": null,
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "magna"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "trapiche-medalla-blend-tinto",
    "bodega": "TRAPICHE",
    "linea": "Medalla",
@@ -32048,19 +32050,19 @@
    "storeCount": 2
   },
   {
-   "id": "trapiche-alaris-tinto-dulce",
-   "bodega": "Trapiche",
-   "linea": "Alaris",
-   "varietal": null,
+   "id": "artesano-veraprima-cabernet-franc-tinto",
+   "bodega": "Artesano",
+   "linea": "Veraprima",
+   "varietal": "cabernet franc",
    "color": "tinto",
-   "dulzor": "dulce",
+   "dulzor": null,
    "lineAliases": [
-    "alaris"
+    "veraprima"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
+   "offerCount": 3,
+   "storeCount": 3
   },
   {
    "id": "concha-y-toro-edicion-manchester-united-blend-tinto",
@@ -32154,36 +32156,6 @@
    "storeCount": 3
   },
   {
-   "id": "andeluna-pasionado-blend-tinto",
-   "bodega": "Andeluna",
-   "linea": "Pasionado",
-   "varietal": "blend",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "pasionado"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "artesano-prima-vera-malbec-tinto",
-   "bodega": "ARTESANO",
-   "linea": "Prima Vera",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "prima vera"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "mil-demonios-vikingo-blend-tinto",
    "bodega": "Mil Demonios",
    "linea": "Vikingo",
@@ -32209,23 +32181,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [
     "gran"
-   ],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "bodega-la-celia-celia-cabernet-tinto",
-   "bodega": "Bodega La Celia",
-   "linea": "Celia",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "celia"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [
-    "reserva"
    ],
    "offerCount": 3,
    "storeCount": 3
@@ -32257,6 +32212,23 @@
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "bodega-la-celia-celia-cabernet-tinto",
+   "bodega": "Bodega La Celia",
+   "linea": "Celia",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "celia"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [
+    "reserva"
+   ],
    "offerCount": 3,
    "storeCount": 3
   },
@@ -32371,6 +32343,21 @@
    "storeCount": 3
   },
   {
+   "id": "artesano-prima-vera-malbec-tinto",
+   "bodega": "ARTESANO",
+   "linea": "Prima Vera",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "prima vera"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "finca-natalina-finca-cabernetmalbec-tinto",
    "bodega": "Finca Natalina",
    "linea": "Finca",
@@ -32416,21 +32403,6 @@
    "storeCount": 3
   },
   {
-   "id": "finca-las-moras-fair-for-life-cabernet-tinto",
-   "bodega": "Finca Las Moras",
-   "linea": "Fair For Life",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "fair for life"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "argento-estate-reserve-malbec-tinto",
    "bodega": "Argento",
    "linea": "Estate Reserve",
@@ -32461,6 +32433,37 @@
    "storeCount": 3
   },
   {
+   "id": "bianchi-varietal-malbec-tinto",
+   "bodega": "Bianchi",
+   "linea": "Varietal",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "varietal"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "amalaya-corte-de-origen-blend-tinto",
+   "bodega": "Amalaya",
+   "linea": "Corte de Origen",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "corte origen",
+    "origen"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "piatelli-trinita-blend-tinto",
    "bodega": "Piatelli",
    "linea": "Trinita",
@@ -32476,14 +32479,29 @@
    "storeCount": 3
   },
   {
-   "id": "bianchi-varietal-malbec-tinto",
-   "bodega": "Bianchi",
-   "linea": "Varietal",
-   "varietal": "malbec",
+   "id": "familia-schroeder-patagonia-select-pinot-noir-tinto",
+   "bodega": "Familia Schroeder",
+   "linea": "Patagonia Select",
+   "varietal": "pinot noir",
    "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "varietal"
+    "patagonia select"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "escorihuela-gascon-gascon-cabernetmalbecsyrah-tinto",
+   "bodega": "Escorihuela Gascón",
+   "linea": "Gascon",
+   "varietal": "cabernet+malbec+syrah",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "gascon"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -32506,6 +32524,21 @@
    "storeCount": 3
   },
   {
+   "id": "andeluna-pasionado-blend-tinto",
+   "bodega": "Andeluna",
+   "linea": "Pasionado",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "pasionado"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "terra-fino-roble-malbec-tinto",
    "bodega": "Terra",
    "linea": "Fino Roble",
@@ -32521,21 +32554,6 @@
    "storeCount": 2
   },
   {
-   "id": "familia-schroeder-patagonia-select-pinot-noir-tinto",
-   "bodega": "Familia Schroeder",
-   "linea": "Patagonia Select",
-   "varietal": "pinot noir",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "patagonia select"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "bianchi-iv-generacion-blend-tinto",
    "bodega": "Bianchi",
    "linea": "IV Generación",
@@ -32544,21 +32562,6 @@
    "dulzor": null,
    "lineAliases": [
     "generacion"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "escorihuela-gascon-gascon-cabernetmalbecsyrah-tinto",
-   "bodega": "Escorihuela Gascón",
-   "linea": "Gascon",
-   "varietal": "cabernet+malbec+syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "gascon"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -33302,6 +33305,21 @@
    "dulzor": null,
    "lineAliases": [
     "rebel"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "misterio-authentic-malbec-tinto",
+   "bodega": "Misterio",
+   "linea": "Authentic",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "authentic"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -34446,6 +34464,21 @@
    "storeCount": 3
   },
   {
+   "id": "dona-paula-los-cardos-malbec-rosado",
+   "bodega": "Doña Paula",
+   "linea": "Los Cardos",
+   "varietal": "malbec",
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "cardos"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "la-celia-pioneer-cabernet-franc-tinto",
    "bodega": "La Celia",
    "linea": "Pioneer",
@@ -34474,34 +34507,19 @@
    "storeCount": 3
   },
   {
-   "id": "finca-la-anita-finca-syrah-rosado",
-   "bodega": "Finca La Anita",
-   "linea": "Finca",
-   "varietal": "syrah",
+   "id": "trapiche-alaris-rosado-dulce",
+   "bodega": "Trapiche",
+   "linea": "Alaris",
+   "varietal": null,
    "color": "rosado",
-   "dulzor": null,
+   "dulzor": "dulce",
    "lineAliases": [
-    "finca"
+    "alaris"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
-   "id": "piatelli-piattelli-malbec-rosado",
-   "bodega": "Piatelli",
-   "linea": "Piattelli",
-   "varietal": "malbec",
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "piattelli"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
+   "offerCount": 4,
+   "storeCount": 4
   },
   {
    "id": "saurus-saurus-pinot-noir-rose-pinot-noir-rosado",
@@ -34530,21 +34548,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
-  },
-  {
-   "id": "finca-magnolia-finca-bonarda-rosado",
-   "bodega": "Finca Magnolia",
-   "linea": "Finca",
-   "varietal": "bonarda",
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
   },
   {
    "id": "zuccardi-brazos-rosado",
@@ -34585,6 +34588,21 @@
    "dulzor": null,
    "lineAliases": [
     "finca natalina"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "piatelli-piattelli-malbec-rosado",
+   "bodega": "Piatelli",
+   "linea": "Piattelli",
+   "varietal": "malbec",
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "piattelli"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -34801,21 +34819,6 @@
    "storeCount": 4
   },
   {
-   "id": "salentein-est-espumante-extrabrut",
-   "bodega": "Salentein",
-   "linea": "Est",
-   "varietal": null,
-   "color": "espumante",
-   "dulzor": "extrabrut",
-   "lineAliases": [
-    "est"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 3
-  },
-  {
    "id": "partridge-natural-chardonnayviognier-dulce",
    "bodega": "Partridge",
    "linea": "Natural",
@@ -34861,18 +34864,18 @@
    "storeCount": 3
   },
   {
-   "id": "piatelli-piattelli-chardonnay",
-   "bodega": "Piatelli",
-   "linea": "Piattelli",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
+   "id": "salentein-est-espumante-extrabrut",
+   "bodega": "Salentein",
+   "linea": "Est",
+   "varietal": null,
+   "color": "espumante",
+   "dulzor": "extrabrut",
    "lineAliases": [
-    "piattelli"
+    "est"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 3,
+   "offerCount": 6,
    "storeCount": 3
   },
   {
@@ -34884,6 +34887,21 @@
    "dulzor": null,
    "lineAliases": [
     "cocktail emilia lima"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "piatelli-piattelli-chardonnay",
+   "bodega": "Piatelli",
+   "linea": "Piattelli",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "piattelli"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -34936,21 +34954,6 @@
    "storeCount": 3
   },
   {
-   "id": "mumm-cuvee-sweet-espumante",
-   "bodega": "Mumm",
-   "linea": "Cuvée Sweet",
-   "varietal": null,
-   "color": "espumante",
-   "dulzor": null,
-   "lineAliases": [
-    "cuvee sweet"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
-  },
-  {
    "id": "pascual-toso-alta-chardonnay-espumante-nature",
    "bodega": "Pascual Toso",
    "linea": "Alta",
@@ -34959,6 +34962,21 @@
    "dulzor": "nature",
    "lineAliases": [
     "alta"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "mumm-cuvee-sweet-espumante",
+   "bodega": "Mumm",
+   "linea": "Cuvée Sweet",
+   "varietal": null,
+   "color": "espumante",
+   "dulzor": null,
+   "lineAliases": [
+    "cuvee sweet"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -36056,22 +36074,6 @@
    "storeCount": 2
   },
   {
-   "id": "finca-decero-mini-ediciones-tannat-tinto",
-   "bodega": "Finca Decero",
-   "linea": "Mini Ediciones",
-   "varietal": "tannat",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "ediciones mini",
-    "ediciones finca mini"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 9,
-   "storeCount": 2
-  },
-  {
    "id": "sophenia-reserva-cabernet-franc-tinto",
    "bodega": "Sophenia",
    "linea": "Reserva",
@@ -36143,6 +36145,37 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 9,
+   "storeCount": 2
+  },
+  {
+   "id": "finca-decero-mini-ediciones-tannat-tinto",
+   "bodega": "Finca Decero",
+   "linea": "Mini Ediciones",
+   "varietal": "tannat",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "ediciones mini",
+    "ediciones finca mini"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 9,
+   "storeCount": 2
+  },
+  {
+   "id": "casa-de-uco-el-salvaje-blanco",
+   "bodega": "Casa de Uco",
+   "linea": "El Salvaje",
+   "varietal": null,
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "gris organico salvaje"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 8,
    "storeCount": 2
   },
   {
@@ -36285,6 +36318,21 @@
    "storeCount": 2
   },
   {
+   "id": "lopez-casona-lopez-syrah-tinto",
+   "bodega": "Lopez",
+   "linea": "Casona Lopez",
+   "varietal": "syrah",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "casona"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 7,
+   "storeCount": 2
+  },
+  {
    "id": "riccitelli-old-vines-from-patagonia-merlot-tinto",
    "bodega": "Riccitelli",
    "linea": "Old Vines From Patagonia",
@@ -36380,36 +36428,6 @@
    "lineAliases": [
     "iscay viogner",
     "iscay"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 2
-  },
-  {
-   "id": "lopez-casona-lopez-syrah-tinto",
-   "bodega": "Lopez",
-   "linea": "Casona Lopez",
-   "varietal": "syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "casona"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 7,
-   "storeCount": 2
-  },
-  {
-   "id": "negro-fuego-cabernet-francmalbec-tinto",
-   "bodega": "Negro",
-   "linea": "Fuego",
-   "varietal": "cabernet franc+malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "fuego"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -36602,6 +36620,21 @@
    "storeCount": 2
   },
   {
+   "id": "chakana-uco-seleccion-cabernet-tinto",
+   "bodega": "Chakana",
+   "linea": "Uco Selección",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "seleccion uco"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 2
+  },
+  {
    "id": "finca-bandini-dos-cauces-malbec-tinto",
    "bodega": "Finca Bandini",
    "linea": "Dos Cauces",
@@ -36708,21 +36741,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 5,
-   "storeCount": 2
-  },
-  {
-   "id": "balbo-clasico-blanco",
-   "bodega": "Balbo",
-   "linea": "Clásico",
-   "varietal": null,
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "clasico"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
    "storeCount": 2
   },
   {
@@ -36906,22 +36924,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 5,
-   "storeCount": 2
-  },
-  {
-   "id": "el-porvenir-laborum-de-parcela-torrontes",
-   "bodega": "El Porvenir",
-   "linea": "Laborum de Parcela",
-   "varietal": "torrontes",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "finca laborum retiro",
-    "laborum retiro"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
    "storeCount": 2
   },
   {
@@ -37352,6 +37354,21 @@
    "storeCount": 2
   },
   {
+   "id": "negro-fuego-cabernet-francmalbec-tinto",
+   "bodega": "Negro",
+   "linea": "Fuego",
+   "varietal": "cabernet franc+malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "fuego"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 2
+  },
+  {
    "id": "sottano-clasico-merlot-tinto",
    "bodega": "Sottano",
    "linea": "Clásico",
@@ -37622,6 +37639,21 @@
    "storeCount": 2
   },
   {
+   "id": "trapiche-costa-pampa-riesling",
+   "bodega": "Trapiche",
+   "linea": "Costa & Pampa",
+   "varietal": "riesling",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "costa pampa"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 2
+  },
+  {
    "id": "vistalba-progenie-espumante-nature",
    "bodega": "Vistalba",
    "linea": "Progenie",
@@ -37858,21 +37890,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
-  },
-  {
-   "id": "huentala-la-isabel-estate-malbec-tinto",
-   "bodega": "Huentala",
-   "linea": "La Isabel Estate",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "estate isabel"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "alfa-crux-crux-xtra-cabernet-franc-tinto",
@@ -38327,22 +38344,6 @@
    "storeCount": 2
   },
   {
-   "id": "valderrobles-borgona",
-   "bodega": "Valderrobles",
-   "linea": "Borgoña",
-   "varietal": null,
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "bgna",
-    "borgona"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 5,
-   "storeCount": 3
-  },
-  {
    "id": "algodon-wine-estates-estates-bonarda-tinto",
    "bodega": "Algodon Wine Estates",
    "linea": "Estates",
@@ -38457,19 +38458,6 @@
    "lineAliases": [
     "casa"
    ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 2
-  },
-  {
-   "id": "nieto-senetiner-nieto-senetiner-syrah-tinto",
-   "bodega": "Nieto Senetiner",
-   "linea": "Nieto Senetiner",
-   "varietal": "syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 4,
@@ -38606,6 +38594,21 @@
    "color": null,
    "dulzor": null,
    "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "uxmal-alto-uxmal-cabernetmerlot-tinto",
+   "bodega": "Uxmal",
+   "linea": "Alto Uxmal",
+   "varietal": "cabernet+merlot",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "alto"
+   ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 3,
@@ -38759,21 +38762,6 @@
    "dulzor": null,
    "lineAliases": [
     "arena escuela finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
-  },
-  {
-   "id": "casa-de-uco-el-salvaje-tinto",
-   "bodega": "Casa de Uco",
-   "linea": "El Salvaje",
-   "varietal": null,
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "gris organico salvaje"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -39582,21 +39570,6 @@
    "storeCount": 2
   },
   {
-   "id": "finca-la-anita-la-final-malbec-tinto",
-   "bodega": "Finca La Anita",
-   "linea": "La Final",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "final"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
-  },
-  {
    "id": "trivento-golden-reserve",
    "bodega": "Trivento",
    "linea": "Golden Reserve",
@@ -39655,6 +39628,21 @@
    "parajesNoDistinguen": [
     "vineyard"
    ],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "balbo-clasico-tinto",
+   "bodega": "Balbo",
+   "linea": "Clásico",
+   "varietal": null,
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "clasico"
+   ],
+   "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 2
@@ -40390,19 +40378,6 @@
    "storeCount": 2
   },
   {
-   "id": "alfa-crux-crux-tempranillo-tempranillo-tinto",
-   "bodega": "Alfa Crux",
-   "linea": "Crux Tempranillo",
-   "varietal": "tempranillo",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
-  },
-  {
    "id": "yeta-mugron-negro",
    "bodega": "YETA",
    "linea": "mugron negro",
@@ -40561,21 +40536,6 @@
    "dulzor": null,
    "lineAliases": [
     "lecho rio"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
-  },
-  {
-   "id": "vivo-o-muerto-la-verdad-malbec-tinto",
-   "bodega": "Vivo o Muerto",
-   "linea": "La Verdad",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "verdad"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -40906,6 +40866,22 @@
    ],
    "tiersNoDistinguen": [],
    "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "el-porvenir-laborum-de-parcela-torrontes",
+   "bodega": "El Porvenir",
+   "linea": "Laborum de Parcela",
+   "varietal": "torrontes",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "finca laborum retiro",
+    "laborum retiro"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
    "storeCount": 2
   },
   {
@@ -41287,6 +41263,19 @@
    "storeCount": 2
   },
   {
+   "id": "santa-julia-pinot-grigio-pinot-grigio-blanco",
+   "bodega": "Santa Julia",
+   "linea": "Pinot Grigio",
+   "varietal": "pinot grigio",
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
    "id": "renacer-punto-final-organico-malbec-tinto",
    "bodega": "Renacer",
    "linea": "Punto Final Orgánico",
@@ -41299,6 +41288,21 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "huentala-la-isabel-estate-malbec-tinto",
+   "bodega": "Huentala",
+   "linea": "La Isabel Estate",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "estate isabel"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
    "storeCount": 2
   },
   {
@@ -41511,6 +41515,19 @@
    "tiersNoDistinguen": [
     "reserva"
    ],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "alta-vista-premium-torrontes",
+   "bodega": "Alta Vista",
+   "linea": "Premium",
+   "varietal": "torrontes",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 2
   },
@@ -41742,21 +41759,6 @@
    "dulzor": null,
    "lineAliases": [
     "mareadas"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "casa-de-uco-el-salvaje-rosado",
-   "bodega": "Casa de Uco",
-   "linea": "El Salvaje",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "gris organico salvaje"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -43867,6 +43869,21 @@
    "storeCount": 2
   },
   {
+   "id": "finca-la-anita-la-final-malbec-tinto",
+   "bodega": "Finca La Anita",
+   "linea": "La Final",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "final"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
    "id": "martino-fruto-tinto",
    "bodega": "Martino",
    "linea": "Fruto",
@@ -44223,19 +44240,6 @@
    "lineAliases": [
     "sweet"
    ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "finca-las-moras-dada-espumante-extrabrut",
-   "bodega": "Finca Las Moras",
-   "linea": "Dadá",
-   "varietal": null,
-   "color": "espumante",
-   "dulzor": "extrabrut",
-   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
@@ -44615,21 +44619,6 @@
    "storeCount": 2
   },
   {
-   "id": "finca-las-moras-fair-for-life-malbec-tinto",
-   "bodega": "Finca Las Moras",
-   "linea": "Fair For Life",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "fair for life"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
-  },
-  {
    "id": "humanao-joven-malbec-tinto",
    "bodega": "Humanao",
    "linea": "joven",
@@ -44668,6 +44657,21 @@
    "dulzor": null,
    "lineAliases": [
     "lola montes"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "los-haroldos-estate-malbec-tinto",
+   "bodega": "Los Haroldos",
+   "linea": "Estate",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "estate"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -44902,21 +44906,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
-  },
-  {
-   "id": "bodega-pielihueso-tinto-de-los-sauces-tinto",
-   "bodega": "Bodega Pielihueso",
-   "linea": "Tinto de los Sauces",
-   "varietal": null,
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "sauces"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
   },
   {
    "id": "casa-tano-al-compas-nat-pet-sauvignon-blanc-blanco",
@@ -45403,6 +45392,21 @@
    "storeCount": 2
   },
   {
+   "id": "lagarde-organico-rosado",
+   "bodega": "Lagarde",
+   "linea": "organico",
+   "varietal": null,
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "organico"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "dona-paula-alluvia-malbec-tinto",
    "bodega": "Doña Paula",
    "linea": "Alluvia",
@@ -45446,21 +45450,6 @@
    "storeCount": 2
   },
   {
-   "id": "tilia-organico-cabernet-tinto",
-   "bodega": "Tilia",
-   "linea": "Orgánico",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "organico"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "durigutti-hd-cabernet-tinto",
    "bodega": "Durigutti",
    "linea": "HD",
@@ -45469,6 +45458,21 @@
    "dulzor": null,
    "lineAliases": [
     "hd"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "desquiciado-salvaje-cabernet-franc-tinto",
+   "bodega": "Desquiciado",
+   "linea": "salvaje",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "salvaje"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -45498,6 +45502,21 @@
    "color": "blanco",
    "dulzor": null,
    "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "norton-gruner-veltliner-gruner",
+   "bodega": "Norton",
+   "linea": "Gruner Veltliner",
+   "varietal": "gruner",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "veltliner"
+   ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
@@ -45555,6 +45574,21 @@
    "dulzor": null,
    "lineAliases": [
     "alturas"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "nieto-senetiner-emilia-cocktail",
+   "bodega": "Nieto Senetiner",
+   "linea": "Emilia Cocktail",
+   "varietal": null,
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [
+    "cocktail emilia lima"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -45845,21 +45879,6 @@
    "storeCount": 2
   },
   {
-   "id": "la-posta-pizzela-malbec-tinto",
-   "bodega": "La Posta",
-   "linea": "Pizzela",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "pizzela"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "laureano-gomez-tetris-merlot-tinto",
    "bodega": "LAUREANO GOMEZ",
    "linea": "tetris",
@@ -45987,21 +46006,6 @@
    "storeCount": 2
   },
   {
-   "id": "uco-deus-naranjo-naranjo",
-   "bodega": "Uco Deus",
-   "linea": "Naranjo",
-   "varietal": null,
-   "color": "naranjo",
-   "dulzor": null,
-   "lineAliases": [
-    "naranjo"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "miras-crianza-merlot-tinto",
    "bodega": "Miras",
    "linea": "Crianza",
@@ -46090,6 +46094,21 @@
    "tiersNoDistinguen": [
     "gran"
    ],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "uco-deus-naranjo-naranjo",
+   "bodega": "Uco Deus",
+   "linea": "Naranjo",
+   "varietal": null,
+   "color": "naranjo",
+   "dulzor": null,
+   "lineAliases": [
+    "naranjo"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
   },
@@ -46921,6 +46940,21 @@
    "storeCount": 2
   },
   {
+   "id": "matervini-alteza-malbec-tinto",
+   "bodega": "Matervini",
+   "linea": "Alteza",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "alteza"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
    "id": "matervini-finca-malbec-tinto",
    "bodega": "Matervini",
    "linea": "Finca",
@@ -46993,21 +47027,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "trapiche-costa-pampa-riesling",
-   "bodega": "Trapiche",
-   "linea": "Costa & Pampa",
-   "varietal": "riesling",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [
-    "costa pampa"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
    "storeCount": 2
   },
   {
@@ -47316,6 +47335,21 @@
    "storeCount": 3
   },
   {
+   "id": "pascual-toso-estate-rosado",
+   "bodega": "Pascual Toso",
+   "linea": "Estate",
+   "varietal": null,
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "estate"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "pascual-toso-estate-chardonnay",
    "bodega": "Pascual Toso",
    "linea": "Estate",
@@ -47341,23 +47375,6 @@
     "arbolitos bramare"
    ],
    "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "norton-perdriel-series-cabernet-franc-tinto",
-   "bodega": "Norton",
-   "linea": "Perdriel Series",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "series"
-   ],
-   "parajesNoDistinguen": [
-    "perdriel"
-   ],
    "tiersNoDistinguen": [],
    "offerCount": 2,
    "storeCount": 2
@@ -47439,6 +47456,19 @@
    "lineAliases": [
     "canota"
    ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "riccitelli-chardonnay-chardonnay",
+   "bodega": "Riccitelli",
+   "linea": "Chardonnay",
+   "varietal": "chardonnay",
+   "color": null,
+   "dulzor": null,
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
@@ -47629,36 +47659,6 @@
    "dulzor": null,
    "lineAliases": [
     "cedros finca organico"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "chakana-uco-seleccion-malbec-tinto",
-   "bodega": "Chakana",
-   "linea": "Uco Selección",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "seleccion uco"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "chakana-uco-seleccion-blend-tinto",
-   "bodega": "Chakana",
-   "linea": "Uco Selección",
-   "varietal": "blend",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "seleccion uco"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -48174,6 +48174,19 @@
    "storeCount": 2
   },
   {
+   "id": "foster-reserva-malbec-tinto",
+   "bodega": "Foster",
+   "linea": "Reserva",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 5,
+   "storeCount": 2
+  },
+  {
    "id": "araucana-azul-malbec-tinto",
    "bodega": "Araucana",
    "linea": "Azul",
@@ -48246,19 +48259,6 @@
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "santa-julia-pinot-grigio-pinot-grigio-blanco",
-   "bodega": "Santa Julia",
-   "linea": "Pinot Grigio",
-   "varietal": "pinot grigio",
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
    "storeCount": 2
   },
   {
@@ -48564,6 +48564,21 @@
    "dulzor": null,
    "lineAliases": [
     "sweet viogner"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "norton-cosecha-elegido-cabernet-tinto",
+   "bodega": "Norton",
+   "linea": "Cosecha Elegido",
+   "varietal": "cabernet",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "elegido"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -49189,21 +49204,6 @@
    "dulzor": null,
    "lineAliases": [
     "jarillas monte pie"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "rutini-trumpeter-blend-tinto",
-   "bodega": "Rutini",
-   "linea": "Trumpeter",
-   "varietal": "blend",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "trumpeter"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -50425,21 +50425,6 @@
    "storeCount": 2
   },
   {
-   "id": "riccitelli-gualtallary-cabernet-franc-cabernet-franc-tinto",
-   "bodega": "Riccitelli",
-   "linea": "Gualtallary Cabernet Franc",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [
-    "gualtallary"
-   ],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "mauricio-lorca-el-mirador-moscatel",
    "bodega": "Mauricio Lorca",
    "linea": "El Mirador",
@@ -50625,19 +50610,19 @@
    "storeCount": 2
   },
   {
-   "id": "dona-paula-los-cardos-malbec-rosado",
-   "bodega": "Doña Paula",
-   "linea": "Los Cardos",
-   "varietal": "malbec",
-   "color": "rosado",
+   "id": "terrazas-de-los-andes-andes-syrah-tinto",
+   "bodega": "Terrazas de los Andes",
+   "linea": "Andes",
+   "varietal": "syrah",
+   "color": "tinto",
    "dulzor": null,
    "lineAliases": [
-    "cardos"
+    "andes"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 3
+   "offerCount": 2,
+   "storeCount": 2
   },
   {
    "id": "pacheco-pereda-blend-reserva-blend",
@@ -50803,21 +50788,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 3
-  },
-  {
-   "id": "graffigna-centenario-malbec-tinto",
-   "bodega": "Graffigna",
-   "linea": "Centenario",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "centenario"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
   },
   {
    "id": "pascual-toso-sauvignon",
@@ -52300,6 +52270,19 @@
    "storeCount": 5
   },
   {
+   "id": "dada-n1-bonardamalbec-tinto",
+   "bodega": "Dada",
+   "linea": "N°1",
+   "varietal": "bonarda+malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "pacheco-pereda-estirpe-malbec-tinto",
    "bodega": "Pacheco Pereda",
    "linea": "Estirpe",
@@ -52354,6 +52337,19 @@
    "lineAliases": [
     "barrel select"
    ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "nieto-senetiner-nieto-senetiner-merlot-tinto",
+   "bodega": "Nieto Senetiner",
+   "linea": "Nieto Senetiner",
+   "varietal": "merlot",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
@@ -52632,19 +52628,6 @@
    "storeCount": 2
   },
   {
-   "id": "alta-vista-premium-torrontes",
-   "bodega": "Alta Vista",
-   "linea": "Premium",
-   "varietal": "torrontes",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
-  },
-  {
    "id": "norton-altura-semillon",
    "bodega": "Norton",
    "linea": "Altura",
@@ -52781,6 +52764,212 @@
    "storeCount": 2
   },
   {
+   "id": "finca-natalina-autentico-finca-malbec-tinto",
+   "bodega": "Finca Natalina",
+   "linea": "Auténtico Finca",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "autentico finca"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 9,
+   "storeCount": 5
+  },
+  {
+   "id": "balbo-clasico-blanco",
+   "bodega": "Balbo",
+   "linea": "Clásico",
+   "varietal": null,
+   "color": "blanco",
+   "dulzor": null,
+   "lineAliases": [
+    "clasico"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 6,
+   "storeCount": 2
+  },
+  {
+   "id": "nieto-senetiner-nieto-senetiner-syrah-tinto",
+   "bodega": "Nieto Senetiner",
+   "linea": "Nieto Senetiner",
+   "varietal": "syrah",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 2
+  },
+  {
+   "id": "casa-de-uco-el-salvaje-tinto",
+   "bodega": "Casa de Uco",
+   "linea": "El Salvaje",
+   "varietal": null,
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "gris organico salvaje"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "vivo-o-muerto-la-verdad-malbec-tinto",
+   "bodega": "Vivo o Muerto",
+   "linea": "La Verdad",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "verdad"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 2
+  },
+  {
+   "id": "casa-de-uco-el-salvaje-rosado",
+   "bodega": "Casa de Uco",
+   "linea": "El Salvaje",
+   "varietal": null,
+   "color": "rosado",
+   "dulzor": null,
+   "lineAliases": [
+    "gris organico salvaje"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "finca-las-moras-dada-espumante-extrabrut",
+   "bodega": "Finca Las Moras",
+   "linea": "Dadá",
+   "varietal": null,
+   "color": "espumante",
+   "dulzor": "extrabrut",
+   "lineAliases": [],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "finca-las-moras-fair-for-life-malbec-tinto",
+   "bodega": "Finca Las Moras",
+   "linea": "Fair For Life",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "fair for life"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 4,
+   "storeCount": 4
+  },
+  {
+   "id": "bodega-pielihueso-tinto-de-los-sauces-tinto",
+   "bodega": "Bodega Pielihueso",
+   "linea": "Tinto de los Sauces",
+   "varietal": null,
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "sauces"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 3,
+   "storeCount": 3
+  },
+  {
+   "id": "la-posta-pizzela-malbec-tinto",
+   "bodega": "La Posta",
+   "linea": "Pizzela",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "pizzela"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "chakana-uco-seleccion-malbec-tinto",
+   "bodega": "Chakana",
+   "linea": "Uco Selección",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "seleccion uco"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "chakana-uco-seleccion-blend-tinto",
+   "bodega": "Chakana",
+   "linea": "Uco Selección",
+   "varietal": "blend",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "seleccion uco"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "riccitelli-gualtallary-cabernet-franc-cabernet-franc-tinto",
+   "bodega": "Riccitelli",
+   "linea": "Gualtallary Cabernet Franc",
+   "varietal": "cabernet franc",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [],
+   "parajesNoDistinguen": [
+    "gualtallary"
+   ],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
+   "id": "graffigna-centenario-malbec-tinto",
+   "bodega": "Graffigna",
+   "linea": "Centenario",
+   "varietal": "malbec",
+   "color": "tinto",
+   "dulzor": null,
+   "lineAliases": [
+    "centenario"
+   ],
+   "parajesNoDistinguen": [],
+   "tiersNoDistinguen": [],
+   "offerCount": 2,
+   "storeCount": 2
+  },
+  {
    "id": "altar-uco-edad-moderna-cabernet-tinto",
    "bodega": "Altar Uco",
    "linea": "Edad Moderna",
@@ -52826,51 +53015,6 @@
    "storeCount": 3
   },
   {
-   "id": "casa-de-uco-el-salvaje-blanco",
-   "bodega": "Casa de Uco",
-   "linea": "El Salvaje",
-   "varietal": null,
-   "color": "blanco",
-   "dulzor": null,
-   "lineAliases": [
-    "gris organico salvaje"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 8,
-   "storeCount": 2
-  },
-  {
-   "id": "chakana-uco-seleccion-cabernet-tinto",
-   "bodega": "Chakana",
-   "linea": "Uco Selección",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "seleccion uco"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 6,
-   "storeCount": 2
-  },
-  {
-   "id": "uxmal-alto-uxmal-cabernetmerlot-tinto",
-   "bodega": "Uxmal",
-   "linea": "Alto Uxmal",
-   "varietal": "cabernet+merlot",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "alto"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 3,
-   "storeCount": 2
-  },
-  {
    "id": "riccitelli-invader-chenin-blanco",
    "bodega": "Riccitelli",
    "linea": "Invader",
@@ -52902,21 +53046,6 @@
    "storeCount": 2
   },
   {
-   "id": "los-haroldos-estate-malbec-tinto",
-   "bodega": "Los Haroldos",
-   "linea": "Estate",
-   "varietal": "malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "estate"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
    "id": "abremundos-octava-alta-blanco",
    "bodega": "Abremundos",
    "linea": "Octava Alta",
@@ -52925,21 +53054,6 @@
    "dulzor": null,
    "lineAliases": [
     "alta blanc blancs octava"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "desquiciado-salvaje-cabernet-franc-tinto",
-   "bodega": "Desquiciado",
-   "linea": "salvaje",
-   "varietal": "cabernet franc",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "salvaje"
    ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
@@ -52956,62 +53070,6 @@
    "lineAliases": [
     "costa pampa"
    ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "riccitelli-chardonnay-chardonnay",
-   "bodega": "Riccitelli",
-   "linea": "Chardonnay",
-   "varietal": "chardonnay",
-   "color": null,
-   "dulzor": null,
-   "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "norton-cosecha-elegido-cabernet-tinto",
-   "bodega": "Norton",
-   "linea": "Cosecha Elegido",
-   "varietal": "cabernet",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "elegido"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "terrazas-de-los-andes-andes-syrah-tinto",
-   "bodega": "Terrazas de los Andes",
-   "linea": "Andes",
-   "varietal": "syrah",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [
-    "andes"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "dada-n1-bonardamalbec-tinto",
-   "bodega": "Dada",
-   "linea": "N°1",
-   "varietal": "bonarda+malbec",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
@@ -53116,21 +53174,6 @@
    "color": null,
    "dulzor": null,
    "lineAliases": [],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "lagarde-organico-rosado",
-   "bodega": "Lagarde",
-   "linea": "organico",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "organico"
-   ],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
@@ -53361,21 +53404,6 @@
    "tiersNoDistinguen": [],
    "offerCount": 3,
    "storeCount": 2
-  },
-  {
-   "id": "finca-natalina-autentico-finca-rosado",
-   "bodega": "Finca Natalina",
-   "linea": "Auténtico Finca",
-   "varietal": null,
-   "color": "rosado",
-   "dulzor": null,
-   "lineAliases": [
-    "autentico finca"
-   ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 4,
-   "storeCount": 4
   },
   {
    "id": "tomero-reserva-syrah-tinto",
@@ -55304,19 +55332,6 @@
    "lineAliases": [
     "piedras terrazas viejas"
    ],
-   "parajesNoDistinguen": [],
-   "tiersNoDistinguen": [],
-   "offerCount": 2,
-   "storeCount": 2
-  },
-  {
-   "id": "nieto-senetiner-nieto-senetiner-merlot-tinto",
-   "bodega": "Nieto Senetiner",
-   "linea": "Nieto Senetiner",
-   "varietal": "merlot",
-   "color": "tinto",
-   "dulzor": null,
-   "lineAliases": [],
    "parajesNoDistinguen": [],
    "tiersNoDistinguen": [],
    "offerCount": 2,
