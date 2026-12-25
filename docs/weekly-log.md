@@ -300,3 +300,48 @@ el 12/11 y Juan la reactivó el 21/11.
 - Revisar el viernes que viene 5 notas de vino al azar (precisión, fuentes) y
   el ritmo de gasto; si la calidad es buena y sobran créditos, subir a 80/día.
 - ML por API autenticada; SEO sin Search Console desde la nube.
+
+---
+
+## 2026-12-25 (viernes)
+
+### Números
+
+| | valor |
+|---|---|
+| tiendas (snapshot) | 127 · en cero: sólo mercado-libre |
+| fichas (grupos) | 30.729 · multi-tienda 6.157 |
+| ofertas en fichas | 88.668 |
+| data/snapshot.json | 56,3 MB local (estable) |
+| corridas de Actions (7 días) | todas OK: daily-scrape 7, sommelier 21, fichas/notas 6, vinotecas nuevas 1 |
+| textos con IA | bodegas 863 · varietal/región 31 · **notas de vino 303** (16 sin datos: casi todas destilados o nombres ambiguos) |
+| gasto de API, ciclo desde 16/12 | sommelier US$6,5 · notas de vino ~US$40 (estimado, ~US$0,13 c/u) |
+
+### Qué se hizo
+
+- Mergeado #252 (vet semanal, 0 altas).
+- Muestra de 5 notas de vino al azar (DV Catena Cabernet-Malbec, Las Perdices
+  Reserva Pinot Noir, DV Catena L'Esploratore Salta, DV Catena Chardonnay,
+  Terrazas Grand Chardonnay): correctas, con fichas técnicas de las bodegas
+  como fuente principal.
+
+### Hallazgos
+
+- **Los votos "¿es el mismo vino?" llegan**: #251 (Salentein Barrel Blend vs
+  Barrel Selection Malbec-Petit Verdot, 1 voto "no sé") y #253 (Montchenot,
+  1 voto "no"). El GITHUB_TOKEN de Railway funciona: se saca de los
+  pendientes de Juan. Con un voto por par no se decide nada; quedan abiertos.
+- Ritmo de las notas de vino: 40 por día ≈ US$5/día ≈ US$150/mes, que con el
+  sommelier deja el ciclo cerca de los US$190. No se sube.
+
+### Pendiente de Juan
+
+1. Railway → Usage: confirmar que la RAM base bajó (0,3-0,5 GB esperado).
+2. Secrets de Upstash en GitHub.
+
+### Backlog vivo
+
+- Excluir destilados y no-vinos de wine-notes.mjs (fernet, aperol, campari
+  gastan una consulta para nada).
+- Votos: si #251 o #253 juntan 3+ votos con acuerdo, revisar el par.
+- ML por API autenticada; SEO sin Search Console desde la nube.
