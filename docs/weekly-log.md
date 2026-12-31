@@ -389,6 +389,11 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
 - `wine-notes.mjs` ya no pide notas de destilados y aperitivos (item del
   backlog): 317 fichas que el sitio ni muestra. `bodega-notes.yml` pasa a
   Node 22 por el import de lib/junkSlugs.ts.
+- `app/robots.ts`: ocho rastreadores de SEO y buscadores sin público acá dejan
+  de leer /buscar (sus combinaciones de filtros ya eran noindex). /buscar era
+  3,8 de los 9,8 GB servidos del 28 al 30/12. Google, Bing y los asistentes
+  de IA siguen igual. Medir en unos días si lo respetan.
+- Railway: ciclo anterior US$18,88; el actual proyecta US$11,32 (31/12).
 
 ### Pendiente de Juan
 
