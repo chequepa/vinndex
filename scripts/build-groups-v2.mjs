@@ -53,8 +53,9 @@ import { applyManualOverlay, applyCatalogFixes } from "./lib-catalog-manual.mjs"
 import { eanFromSku } from "./lib-ean.mjs";
 import { buildTypoMap, applyTypoMap } from "./lib-typos.mjs";
 import { adjudicatePairs, jevPolicy, pairKey, JEV_MAX_MERGES_PER_RUN, JEV_NAME_MIN, JEV_NAME_MAX_SHARE } from "./lib-jev.mjs";
-import { loadVerdicts as loadSommelierVerdicts, buildIndex as buildSommelierIndex, applySommelier } from "./lib-sommelier.mjs";
+import { loadVerdicts as loadSommelierVerdicts, buildIndex as buildSommelierIndex, applySommelier, sommelierGate } from "./lib-sommelier.mjs";
 import { pickGroupPhoto } from "./lib-photo.mjs";
+import { mergeSameName, mergeColorTwins, nameCore } from "./lib-same-name.mjs";
 
 // ── Compat v1: facets de región y varietal con los MISMOS nombres display
 // que usaba build-groups.mjs — /region/* y /varietal/* filtran por estos
@@ -1361,6 +1362,27 @@ async function main() {
     }
   }
 
+  // ── Mismo nombre, otro formato (lib-same-name.mjs) ──
+  // "Don Nicanor Malbec 750" al lado de "Don Nicanor Malbec": el nombre es
+  // idéntico salvo cómo cada tienda escribe la botella. Corre ANTES del
+  // partidor por precio, que sigue como red. SAME_NAME_APPLY=0 lo apaga.
+  if (process.env.SAME_NAME_APPLY !== "0") {
+    const h = {
+      rawName: (o) => o._displayName ?? o.name,
+      bodegaOf: pickBrand,
+      canonOf: (g) => pickCanonicalName(g.offers),
+      gate: sommelierGate,
+      pricesCompatible,
+    };
+    const st = mergeSameName(groups, h);
+    const tw = mergeColorTwins(groups, h);
+    console.log(`  mismo vino del catálogo con y sin color: ${tw.fusiones} fusiones · ${tw.bloqueadas} bloqueadas`);
+    console.log(
+      `  mismo nombre, otro formato: ${st.fusiones} fusiones · ${st.ambiguas} ambiguas sin tocar · bloqueadas: ${st.porGate} por gate, ${st.porPrecio} por precio · grupos: ${groups.size}`,
+    );
+    if (process.env.SAME_NAME_DEBUG) writeFileSync(process.env.SAME_NAME_DEBUG, [...st.ejemplos, ...tw.ejemplos].join("\n") + "\n");
+  }
+
   // ── Partidor por precio incoherente ──
   // Lo que ninguna guarda de fusión puede ver: un grupo que YA nació
   // mezclado (un alias del catálogo que junta "Saint Felicien" con "Saint
@@ -1861,6 +1883,46 @@ async function main() {
       variants: [...variants.values()].sort((a, b) => (a.volumeMl ?? 0) - (b.volumeMl ?? 0)),
       offers: offersOut,
     });
+  }
+
+  // ── Dos fichas distintas no pueden tener el mismo título ──
+  // El catálogo titula por línea y varietal, y a veces dos vinos de verdad
+  // distintos quedan iguales: el Colomé Malbec de $14.700 salía como "1831
+  // Malbec", al lado del 1831 de $34.000 (31/12). En la búsqueda parecen un
+  // repetido. Cuando chocan, la que ninguna vinoteca llama así pasa al nombre
+  // que más repiten las suyas.
+  {
+    const byTitle = new Map();
+    for (const g of outGroups) {
+      if (!g.brand) continue;
+      const k = `${normalizeBodegaKey(g.brand)}|${g.type ?? ""}|${nameCore(g.canonicalName, g.brand)}`;
+      if (!byTitle.has(k)) byTitle.set(k, []);
+      byTitle.get(k).push(g);
+    }
+    let retitled = 0;
+    for (const gs of byTitle.values()) {
+      if (gs.length < 2) continue;
+      const taken = nameCore(gs[0].canonicalName, gs[0].brand);
+      const honest = gs.map((g) => g.offers.some((o) => nameCore(o.name, g.brand) === taken));
+      // Si ninguna se llama así no hay a cuál creerle: no se toca.
+      if (!honest.includes(true)) continue;
+      gs.forEach((g, i) => {
+        if (honest[i]) return;
+        const bottles = g.offers.filter((o) => o.comparable);
+        if (!bottles.length) return;
+        const alt = pickCanonicalName(bottles)
+          .replace(/\bvino\b(\s+fino\b)?/gi, " ")
+          .replace(/\b(x\s*)?(botella\s+(de\s+)?|bot\.?\s+)?(x\s*)?750\s*(ml|cc)\b\.?/gi, " ")
+          .replace(/\s+/g, " ")
+          .trim();
+        const core = nameCore(alt, g.brand);
+        if (!core || core === taken) return;
+        if (process.env.SAME_NAME_DEBUG) console.log(`    título: "${g.canonicalName}" → "${alt}" [${g.brand}]`);
+        g.canonicalName = alt;
+        retitled++;
+      });
+    }
+    console.log(`  títulos iguales en vinos distintos: ${retitled} corregidos`);
   }
 
   // ── Fichas que el scrape de hoy no vio ──

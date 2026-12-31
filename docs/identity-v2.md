@@ -310,3 +310,19 @@ revisiones más, también con dos pasadas y consenso:
 
 El plan queda en `verdicts.checks` y se aplica sólo con
 `verdicts.checks.apply = true`: modo sombra hasta mirar el resultado.
+
+## Reglas agregadas el 2026-12-31 (mismo nombre, otro formato)
+
+`scripts/lib-same-name.mjs` corre después del sommelier y antes del partidor
+por precio. Reduce cada nombre a su núcleo (sin añada, 750 ml, relleno ni
+bodega) y junta la ficha chica con la grande sólo si todos los nombres de la
+chica existen en la grande y ahí pesan (2 ofertas o 25 %), hay una sola
+candidata, ningún gate lo contradice y el precio está a menos de 1,8×.
+Varietal, nivel, números y otros tamaños son parte del núcleo: no se juntan.
+
+También une el par del catálogo con y sin color cuando ninguna oferta nombra
+otro color y ninguna tienda vende los dos, y corrige el título de una ficha
+cuando otra de la bodega se llama igual y sus tiendas no la llaman así.
+
+Apagar: `SAME_NAME_APPLY=0`. Ver qué hizo: `SAME_NAME_DEBUG=archivo`.
+Casos: `node scripts/test-same-name.mjs`.

@@ -109,6 +109,11 @@ jobs:
       - name: Casos dorados del arrastre (bloqueante)
         run: node scripts/test-lib-carryover.mjs
 
+      # Mismo vino, otro formato del nombre ("Don Nicanor Malbec 750").
+      # Bloqueante por los casos que NO se juntan: varietal, nivel, tamaño.
+      - name: Casos dorados de nombres repetidos (bloqueante)
+        run: node scripts/test-same-name.mjs
+
       # Catálogo incremental: sólo los candidatos NUEVOS van al LLM
       # (cache committeado en data/catalog-llm-cache.json). Si falla o no
       # hay key, se agrupa con el catálogo committeado del último run.

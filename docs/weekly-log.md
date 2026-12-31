@@ -366,3 +366,38 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
 - La foto de la ficha sale de un CDN de plataforma si alguna oferta de la
   botella suelta tiene una (scripts/lib-photo.mjs, 903 fichas cambian con el
   próximo scrape). Pruebas: scripts/test-photo.mjs.
+
+### Vinos repetidos
+
+- Causa: el sommelier separa ofertas por el nombre literal de cada tienda
+  ("Don Nicanor Malbec 750" en ficha propia al lado de "Don Nicanor Malbec").
+- `scripts/lib-same-name.mjs`: junta fichas de la misma bodega con el mismo
+  nombre salvo el formato. No toca varietal, nivel, tamaño ni precio lejano.
+  Casos en scripts/test-same-name.mjs (bloqueante en daily-scrape). Se apaga
+  con `SAME_NAME_APPLY=0`.
+- Dos vinos distintos con el mismo título: la ficha que ninguna tienda llama
+  así toma el nombre que usan las suyas (Colomé Malbec salía "1831 Malbec").
+- "Cabernet-Franc" con guion se leía como Cabernet Sauvignon.
+- Medido en sombra sobre el snapshot del 30/12: 81 fusiones por nombre, 3 por
+  color, 20 títulos corregidos. Pares de fichas de una bodega con el mismo
+  título, con stock: 61 → 15. Lista de 89 casos del 15/12: 80 → 52 abiertos,
+  casi todos vinos distintos de verdad (Reserva / Gran Reserva, Famiglia /
+  Gran Famiglia). 0 URLs viejas sin destino.
+
+### Costo
+
+- `wine-notes.mjs` ya no pide notas de destilados y aperitivos (item del
+  backlog): 317 fichas que el sitio ni muestra. `bodega-notes.yml` pasa a
+  Node 22 por el import de lib/junkSlugs.ts.
+
+### Pendiente de Juan
+
+1. DNS (lo ve el lunes 4/1): permite mudar el servidor de Singapur.
+2. Secrets de Upstash en GitHub.
+
+### Backlog vivo
+
+- Votos: si #251 o #253 juntan 3+ votos con acuerdo, revisar el par.
+- Medir una semana de /_next/image por estado contra el 25 al 30/12
+  (500: 60 a 166 por día; 403: 35 a 196).
+- ML por API autenticada; SEO sin Search Console desde la nube.

@@ -18,6 +18,8 @@ import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { ask, validate } from "./bodega-notes.mjs";
+// El .ts directo: el workflow corre con Node 22, que le saca los tipos solo.
+import { isNonWineGroup } from "../lib/junkSlugs.ts";
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SNAPSHOT_PATH = resolve(ROOT, "data/snapshot.json");
@@ -59,6 +61,8 @@ function loadJson(path, fallback) {
 export function wineCandidates(groups, minStores = MIN_STORES) {
   return groups
     .filter((g) => g.groupSlug && g.canonicalName && (g.storeCount ?? 0) >= minStores)
+    // Fernet, aperol, whisky: no se ven en el sitio y cada consulta se paga.
+    .filter((g) => !isNonWineGroup(g))
     .sort((a, b) => (b.storeCount ?? 0) - (a.storeCount ?? 0) || (b.offerCount ?? 0) - (a.offerCount ?? 0))
     .map((g) => ({
       slug: g.groupSlug,

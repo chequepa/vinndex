@@ -158,6 +158,9 @@ const SHORTHAND_RULES = [
   // quedaba como Brut, otra ficha).
   [new RegExp(`${L}extra\\s*-\\s*brut${R}`, "giu"), "Extra Brut"],
   [new RegExp(`${L}brut\\s*-\\s*nature${R}`, "giu"), "Brut Nature"],
+  // Varietal de dos palabras con guion pegado: "Cabernet-Franc" se leía como
+  // Cabernet Sauvignon de una línea "Franc" (31/12).
+  [new RegExp(`${L}(cabernet|pinot|petit)-(franc|noir|gris|grigio|verdot)${R}`, "giu"), "$1 $2"],
 ];
 export function normalizeShorthand(s) {
   let out = String(s ?? "");

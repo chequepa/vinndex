@@ -42,7 +42,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22 # wine-notes.mjs importa lib/junkSlugs.ts sin compilar
           cache: npm
 
       - name: Install
