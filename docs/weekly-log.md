@@ -367,6 +367,9 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
   botella suelta tiene una (scripts/lib-photo.mjs, 903 fichas cambian con el
   próximo scrape). Pruebas: scripts/test-photo.mjs.
 
+- Primeros 90 minutos (23:00 a 00:30): 2 fallas en 229 pedidos (un 500, un
+  404); la noche anterior a la misma hora, 8 en 193. Muestra chica.
+
 ### Vinos repetidos
 
 - Causa: el sommelier separa ofertas por el nombre literal de cada tienda
@@ -384,6 +387,13 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
   casi todos vinos distintos de verdad (Reserva / Gran Reserva, Famiglia /
   Gran Famiglia). 0 URLs viejas sin destino.
 
+- En vivo desde las 00:32 del 31/12 (scrape lanzado a mano): 30.488 fichas,
+  6.134 multi-tienda; 76 fusiones por nombre, 3 por color, 21 títulos. Títulos
+  repetidos con stock en una bodega: 63 → 14.
+- Las fichas arrastradas (sin precio hoy) entran después de agrupar y se
+  salteaban la regla: ahora redirigen a la ficha viva con el mismo nombre
+  (`carriedToLive`; 2 casos).
+
 ### Costo
 
 - `wine-notes.mjs` ya no pide notas de destilados y aperitivos (item del
@@ -396,8 +406,9 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
 - **CPU por página**: Next arma el árbol de not-found.tsx con cada página, y
   esa vista contaba todas las ofertas y marcas en cada visita. Guardado en
   memoria (snapshotStats y topBrands en lib/snapshot.ts): una ficha pasa de
-  103 a 30 ms en local (p95 121 → 44), mismo HTML en 31 páginas. Antes en
-  producción: 0,15 núcleos de promedio, ficha p50 269 ms, p95 1.418 ms.
+  103 a 30 ms en local (p95 121 → 44), mismo HTML en 31 páginas. En
+  producción: p50 269 → 132 ms, p95 1.418 → 320 ms (70 minutos, de noche;
+  volver a medir). CPU de base para comparar: 0,15 núcleos de promedio.
 - Railway: ciclo anterior US$18,88; el actual proyecta US$11,32 (31/12).
 
 ### Pendiente de Juan

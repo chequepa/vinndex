@@ -55,7 +55,7 @@ import { buildTypoMap, applyTypoMap } from "./lib-typos.mjs";
 import { adjudicatePairs, jevPolicy, pairKey, JEV_MAX_MERGES_PER_RUN, JEV_NAME_MIN, JEV_NAME_MAX_SHARE } from "./lib-jev.mjs";
 import { loadVerdicts as loadSommelierVerdicts, buildIndex as buildSommelierIndex, applySommelier, sommelierGate } from "./lib-sommelier.mjs";
 import { pickGroupPhoto } from "./lib-photo.mjs";
-import { mergeSameName, mergeColorTwins, nameCore } from "./lib-same-name.mjs";
+import { carriedToLive, mergeSameName, mergeColorTwins, nameCore } from "./lib-same-name.mjs";
 
 // ── Compat v1: facets de región y varietal con los MISMOS nombres display
 // que usaba build-groups.mjs — /region/* y /varietal/* filtran por estos
@@ -1949,7 +1949,11 @@ async function main() {
         liveWineKeys: new Set(outGroups.map((g) => g.wineKey)),
         redirectFrom,
       });
-      outGroups.push(...keep);
+      const sameName =
+        process.env.SAME_NAME_APPLY === "0" ? new Map() : carriedToLive(keep, outGroups, sommelierGate);
+      for (const [from, to] of sameName) redirects[from] = to;
+      outGroups.push(...keep.filter((g) => !sameName.has(g.groupSlug)));
+      console.log(`  arrastradas con el nombre de una ficha viva: ${sameName.size} → redirect`);
       console.log(
         `  fichas arrastradas (el scrape no las vio hoy): ${keep.length} de ${carried.length} · ${carried.length - keep.length} ya resueltas por página viva o redirect`,
       );

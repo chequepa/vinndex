@@ -5,7 +5,7 @@
  * Correr: node scripts/test-same-name.mjs
  */
 import assert from "node:assert/strict";
-import { mergeColorTwins, mergeSameName, nameCore } from "./lib-same-name.mjs";
+import { carriedToLive, mergeColorTwins, mergeSameName, nameCore } from "./lib-same-name.mjs";
 import { normalizeShorthand } from "./lib-identity.mjs";
 import { sommelierGate } from "./lib-sommelier.mjs";
 
@@ -121,6 +121,19 @@ assert.equal(twins(plain(), offers(["Amalaya Gran Corte Tinto"], 30000)), 2, "pr
   const a = plain();
   const b = offers(["Amalaya Gran Corte Tinto"], 10000, { storeSlug: a[0].storeSlug });
   assert.equal(twins(a, b), 2, "una tienda vende las dos");
+}
+
+// ── Fichas arrastradas (sin precio hoy) ──
+{
+  const page = (groupSlug, names, brand = "Nieto Senetiner") => ({
+    groupSlug, brand, canonicalName: names[0], offers: offers(names),
+  });
+  const live = [page("don-nicanor-malbec", BIG), page("don-nicanor-cf", ["Don Nicanor Cabernet Franc"])];
+  const to = (...a) => carriedToLive([page("x", ...a)], live, sommelierGate).get("x");
+  assert.equal(to(["Don Nicanor Malbec 750"]), "don-nicanor-malbec");
+  assert.equal(to(["Don Nicanor Malbec 1 litro"]), undefined, "otro tamaño");
+  assert.equal(to(["Don Nicanor Merlot 750"]), undefined, "otro varietal");
+  assert.equal(to(["Don Nicanor Malbec 750"], "Otra"), undefined, "otra bodega");
 }
 
 console.log("test-same-name: OK");

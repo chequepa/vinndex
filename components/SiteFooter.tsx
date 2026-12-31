@@ -70,7 +70,8 @@ function formatUpdatedAt(iso: string): string | null {
   const time = d.toLocaleTimeString("es-AR", {
     hour: "2-digit",
     minute: "2-digit",
-    hour12: false,
+    // h23 y no hour12:false, que a medianoche escribe "24:28".
+    hourCycle: "h23",
     timeZone: "America/Argentina/Buenos_Aires",
   });
   return `${date}, ${time}`;

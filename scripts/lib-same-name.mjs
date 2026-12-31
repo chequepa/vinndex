@@ -253,3 +253,47 @@ export function mergeSameName(groups, h) {
   }
   return stats;
 }
+
+/**
+ * Las fichas arrastradas (el scrape de hoy no las vio) se publican después de
+ * agrupar, así que mergeSameName no las ve: "Don Nicanor Malbec 750", sin
+ * precio, quedaba debajo del Don Nicanor de 14 vinotecas. Si una sola ficha
+ * viva de la bodega tiene todos sus nombres, la arrastrada pasa a redirigir a
+ * ella. Cuando la tienda la vuelva a listar entra a esa ficha como una oferta
+ * más, o recupera su página si resulta ser otro vino (la página viva gana).
+ *
+ * @returns {Map<string,string>} slug arrastrado → slug vivo
+ */
+export function carriedToLive(carried, live, gate) {
+  const coresOf = (g) => {
+    const cores = new Map();
+    for (const o of g.offers) {
+      if (o.pack && o.pack !== 1) continue;
+      const c = nameCore(o.name, g.brand);
+      if (c) cores.set(c, (cores.get(c) ?? 0) + 1);
+    }
+    return cores;
+  };
+  const byCore = new Map();
+  for (const g of live) {
+    if (!g.brand) continue;
+    const entry = { g, cores: coresOf(g) };
+    for (const c of entry.cores.keys()) {
+      const id = `${normalizeBodegaKey(g.brand)}|${c}`;
+      if (!byCore.has(id)) byCore.set(id, []);
+      byCore.get(id).push(entry);
+    }
+  }
+  const out = new Map();
+  for (const g of carried) {
+    if (!g.brand) continue;
+    const cores = coresOf(g);
+    if (!cores.size) continue;
+    const [first] = cores.keys();
+    const found = (byCore.get(`${normalizeBodegaKey(g.brand)}|${first}`) ?? []).filter(
+      (e) => representative(e, { cores }) && !gate(e.g.canonicalName, g.canonicalName),
+    );
+    if (found.length === 1) out.set(g.groupSlug, found[0].g.groupSlug);
+  }
+  return out;
+}
