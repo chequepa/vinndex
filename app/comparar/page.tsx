@@ -126,7 +126,6 @@ function CompareCard({
           width={96}
           height={144}
           className="w-full h-full object-contain"
-          unoptimized
         />
       </div>
 

@@ -245,7 +245,6 @@ export function FavoritesList() {
                     width={80}
                     height={128}
                     className="w-full h-full object-contain"
-                    unoptimized
                   />
                 </div>
                 {g.brand && (

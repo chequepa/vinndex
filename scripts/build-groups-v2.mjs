@@ -54,6 +54,7 @@ import { eanFromSku } from "./lib-ean.mjs";
 import { buildTypoMap, applyTypoMap } from "./lib-typos.mjs";
 import { adjudicatePairs, jevPolicy, pairKey, JEV_MAX_MERGES_PER_RUN, JEV_NAME_MIN, JEV_NAME_MAX_SHARE } from "./lib-jev.mjs";
 import { loadVerdicts as loadSommelierVerdicts, buildIndex as buildSommelierIndex, applySommelier } from "./lib-sommelier.mjs";
+import { pickGroupPhoto } from "./lib-photo.mjs";
 
 // ── Compat v1: facets de región y varietal con los MISMOS nombres display
 // que usaba build-groups.mjs — /region/* y /varietal/* filtran por estos
@@ -1848,7 +1849,7 @@ async function main() {
       varietals,
       type,
       region,
-      imageUrl: offersOut.find((o) => o.imageUrl)?.imageUrl ?? null,
+      imageUrl: pickGroupPhoto(offersOut),
       storeCount: new Set(basis.map((o) => o.storeSlug)).size,
       offerCount: basis.length,
       totalStoreCount: new Set(offersOut.map((o) => o.storeSlug)).size,

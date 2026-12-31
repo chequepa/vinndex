@@ -345,3 +345,24 @@ el 12/11 y Juan la reactivó el 21/11.
   gastan una consulta para nada).
 - Votos: si #251 o #253 juntan 3+ votos con acuerdo, revisar el par.
 - ML por API autenticada; SEO sin Search Console desde la nube.
+
+---
+
+## 2026-12-31 (fuera del repaso)
+
+Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
+
+### Fotos
+
+- **500 del optimizador (60 a 166 por día)**: Node corta cada conexión a los
+  250 ms (`autoSelectFamilyAttemptTimeout`) y de Singapur a Argentina el viaje
+  ronda eso. `instrumentation.ts` lo sube a 2,5 s. Reproducido en Node 20.20.2
+  con un host que tarda 400 ms: default → ETIMEDOUT a los 309 ms; 2.500 → 200.
+- **403 (35 a 196 por día)**: 91% de Almacén Beberbien, que rechaza al
+  servidor. Sus fotos ya no pasan por el optimizador.
+- `components/WineImage.tsx` prueba otro camino antes de dibujar la botella
+  (lib/photo.ts). VTEX y Shopify achican la foto ellos: se piden directo, como
+  Tiendanube. Menos sharp, RAM y egress en Railway.
+- La foto de la ficha sale de un CDN de plataforma si alguna oferta de la
+  botella suelta tiene una (scripts/lib-photo.mjs, 903 fichas cambian con el
+  próximo scrape). Pruebas: scripts/test-photo.mjs.

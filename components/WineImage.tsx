@@ -2,9 +2,10 @@
 
 import Image, { type ImageProps } from "next/image";
 import { useState } from "react";
+import { photoSources } from "@/lib/photo";
 import { BottleFallback } from "./BottleFallback";
 
-type Props = Omit<ImageProps, "src" | "alt" | "onError"> & {
+type Props = Omit<ImageProps, "src" | "alt" | "onError" | "unoptimized"> & {
   src: string | null | undefined;
   /** Nombre del vino · alt del `<img>` y semilla del fallback. */
   name: string;
@@ -12,44 +13,30 @@ type Props = Omit<ImageProps, "src" | "alt" | "onError"> & {
 };
 
 /**
- * Foto de botella con fallback. Las imágenes vienen hotlinkeadas del CDN
- * de cada vinoteca y se caen seguido (producto discontinuado, CDN que
- * rota URLs, 404 del optimizador): sin esto el browser pintaba el ícono
- * de imagen rota con el alt text desbordando la caja. Si no hay URL o
- * la carga falla, mostramos la botella ilustrada de `BottleFallback`,
- * la misma que ya usábamos para los vinos sin foto.
+ * Foto de botella con fallback. Las imágenes vienen del servidor de cada
+ * vinoteca y se caen seguido (producto discontinuado, CDN que rota URLs,
+ * tienda que no le contesta a nuestro servidor). `photoSources` dice por
+ * dónde pedirla y en qué orden; si ningún camino anda, o no hay URL,
+ * mostramos la botella ilustrada de `BottleFallback`, la misma que ya
+ * usábamos para los vinos sin foto.
  */
-/**
- * Las fotos de Tiendanube (~73% del catálogo) ya vienen del CDN de la
- * plataforma en 480 px y webp (`-480-0.webp`), que es el tamaño al que las
- * mostramos. Pasarlas por el optimizador de Next sólo costaba en Railway:
- * bajar la imagen, recodificarla con sharp (RAM y CPU, y el cache en disco
- * se pierde en cada deploy) y reenviarla (egress). Ésas se piden directo al
- * CDN; el resto (VTEX, Shopify, WordPress, que suelen venir en tamaño
- * original) sigue pasando por el optimizador.
- */
-function servedByStoreCdn(src: string): boolean {
-  try {
-    const { hostname, pathname } = new URL(src);
-    return hostname.endsWith(".mitiendanube.com") && /-480-0\.\w+$/.test(pathname);
-  } catch {
-    return false;
-  }
-}
-
-export function WineImage({ src, name, brand, className, unoptimized, ...rest }: Props) {
-  const [failedSrc, setFailedSrc] = useState<string | null>(null);
-  if (!src || failedSrc === src) {
+export function WineImage({ src, name, brand, className, ...rest }: Props) {
+  const [failed, setFailed] = useState<{ src: string; count: number } | null>(null);
+  const attempt = src && failed?.src === src ? failed.count : 0;
+  const source = src ? photoSources(src)[attempt] : undefined;
+  if (!src || !source) {
     return <BottleFallback name={name} brand={brand} />;
   }
   return (
     <Image
       {...rest}
-      unoptimized={unoptimized ?? servedByStoreCdn(src)}
-      src={src}
+      // Otra key por intento: next/image recuerda el estado del <img> anterior.
+      key={attempt}
+      unoptimized={source.direct}
+      src={source.src}
       alt={name}
       className={className ?? "object-contain"}
-      onError={() => setFailedSrc(src)}
+      onError={() => setFailed({ src, count: attempt + 1 })}
     />
   );
 }

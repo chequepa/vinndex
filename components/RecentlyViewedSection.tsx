@@ -88,7 +88,6 @@ export function RecentlyViewedSection({ limit = 6 }: { limit?: number }) {
                     width={120}
                     height={128}
                     className="w-full h-full object-contain"
-                    unoptimized
                   />
                 </div>
                 {g.brand && (

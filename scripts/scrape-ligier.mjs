@@ -109,6 +109,8 @@ export function parseCards(html, store) {
       } catch {
         imageUrl = null;
       }
+      // "/ligier-logo.jpg" es el relleno de los productos sin foto.
+      if (imageUrl && !/^https:\/\//.test(imageUrl)) imageUrl = null;
     }
 
     const skuM = path.match(/-([a-z]{2,3}\d{4,})$/i);
