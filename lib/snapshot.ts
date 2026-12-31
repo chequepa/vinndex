@@ -69,7 +69,16 @@ function loadSnapshot(): Snapshot {
 
 export const snapshot = loadSnapshot();
 
+// Next arma el árbol de not-found.tsx con CADA página, así que lo que llama
+// esa vista corre en todas las visitas. Sin guardar el resultado, contar
+// ofertas y marcas era ~60% del CPU de una ficha (31/12). El snapshot no
+// cambia mientras vive el proceso.
+let statsCache: ReturnType<typeof computeStats> | null = null;
 export function snapshotStats() {
+  return (statsCache ??= computeStats());
+}
+
+function computeStats() {
   let inStock = 0;
   let withPrice = 0;
   let withBrand = 0;
@@ -951,6 +960,8 @@ export function displayBrand(brand: string | null | undefined): string {
   return normalizeBrandCase(brand.trim());
 }
 
+let brandsCache: BrandStat[] | null = null;
+
 /**
  * Top wine brands across all stores.
  *
@@ -960,6 +971,10 @@ export function displayBrand(brand: string | null | undefined): string {
  * by 3-6 supermarkets each.
  */
 export function topBrands(limit = 12): BrandStat[] {
+  return (brandsCache ??= rankBrands()).slice(0, limit);
+}
+
+function rankBrands(): BrandStat[] {
   const byBrand = new Map<
     string,
     { count: number; stores: Set<string>; wineish: number }
@@ -1007,8 +1022,7 @@ export function topBrands(limit = 12): BrandStat[] {
         b.storeCount - a.storeCount ||
         b.count - a.count ||
         a.name.localeCompare(b.name),
-    )
-    .slice(0, limit);
+    );
 }
 
 /**

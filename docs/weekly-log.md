@@ -393,6 +393,11 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
   de leer /buscar (sus combinaciones de filtros ya eran noindex). /buscar era
   3,8 de los 9,8 GB servidos del 28 al 30/12. Google, Bing y los asistentes
   de IA siguen igual. Medir en unos días si lo respetan.
+- **CPU por página**: Next arma el árbol de not-found.tsx con cada página, y
+  esa vista contaba todas las ofertas y marcas en cada visita. Guardado en
+  memoria (snapshotStats y topBrands en lib/snapshot.ts): una ficha pasa de
+  103 a 30 ms en local (p95 121 → 44), mismo HTML en 31 páginas. Antes en
+  producción: 0,15 núcleos de promedio, ficha p50 269 ms, p95 1.418 ms.
 - Railway: ciclo anterior US$18,88; el actual proyecta US$11,32 (31/12).
 
 ### Pendiente de Juan
