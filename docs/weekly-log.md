@@ -422,3 +422,48 @@ Pedido de Juan del 30/12: fotos que fallan, vinos repetidos y otras mejoras.
 - Medir una semana de /_next/image por estado contra el 25 al 30/12
   (500: 60 a 166 por día; 403: 35 a 196).
 - ML por API autenticada; SEO sin Search Console desde la nube.
+
+---
+
+## 2027-01-01 (viernes)
+
+### Números
+
+| | valor |
+|---|---|
+| tiendas (snapshot) | 127 · en cero: mercado-libre y fullescabio (HTTP 401 desde hoy) |
+| fichas (grupos) | 30.496 · multi-tienda 6.137 (bajan por la unificación de repetidos del 31/12) |
+| ofertas en fichas | 87.973 |
+| data/snapshot.json | 55,9 MB local (estable) |
+| corridas de Actions (7 días) | todas OK: daily-scrape 7 + 1 en curso, sommelier 20, fichas/notas 6, vinotecas nuevas 1 |
+| textos con IA | bodegas 863 · varietal/región 31 · notas de vino 561 (34 sin datos) |
+| gasto de API, ciclo desde 16/12 | sommelier US$8,6 · notas de vino ~US$75 (estimado) |
+
+### Qué se hizo
+
+- Mergeado #255 (vet semanal, 0 altas).
+- Entraron el 31/12 desde otra sesión: unificación de vinos repetidos por
+  formato del nombre, redirect de fichas sin precio repetidas a una viva,
+  /buscar cerrado a crawlers de SEO que no traen visitas, página de error sin
+  recalcular en cada visita, y mejoras en las fotos (timeout, CDN directo,
+  mejor elección de foto).
+- Muestra de 4 notas de vino (Bressia Conjuro, DV Catena Blanco Histórico, DV
+  Catena Cabernet La Pirámide...): correctas y con fuentes.
+
+### Hallazgos
+
+- **fullescabio (Shopify) en cero hoy**: `page 1: HTTP 401`. Tenía ~380
+  productos hasta ayer; puede ser la tienda cerrada con contraseña o que
+  restringió products.json. Si sigue así el 08/01, darla de baja.
+- Votos #251 y #253 siguen con 1 voto cada uno: abiertos.
+
+### Pendiente de Juan
+
+1. Railway → Usage: confirmar que la RAM base bajó (0,3-0,5 GB esperado).
+2. Secrets de Upstash en GitHub.
+
+### Backlog vivo
+
+- fullescabio (ver hallazgos).
+- Excluir destilados de wine-notes.mjs.
+- ML por API autenticada; SEO sin Search Console desde la nube.
